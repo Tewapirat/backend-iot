@@ -1,0 +1,328 @@
+2025-05-26 08:54:47 error: uncaughtException: device_log_route_1.DeviceLogRoute is not a constructor
+TypeError: device_log_route_1.DeviceLogRoute is not a constructor
+    at Object.<anonymous> (C:\backend-iot\backend-iot\src\server.ts:16:3)
+    at Module._compile (node:internal/modules/cjs/loader:1529:14)
+    at Module.m._compile (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1618:23)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1613:10)
+    at Object.require.extensions.<computed> [as .ts] (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1621:12)
+    at Module.load (node:internal/modules/cjs/loader:1275:32)
+    at Function.Module._load (node:internal/modules/cjs/loader:1096:12)
+    at Function.executeUserEntryPoint [as runMain] (node:internal/modules/run_main:164:12)
+    at phase4 (C:\backend-iot\backend-iot\node_modules\ts-node\src\bin.ts:649:14)
+    at bootstrap (C:\backend-iot\backend-iot\node_modules\ts-node\src\bin.ts:95:10)
+2025-05-26 08:55:07 error: uncaughtException: device_log_route_1.DeviceLogRoute is not a constructor
+TypeError: device_log_route_1.DeviceLogRoute is not a constructor
+    at Object.<anonymous> (C:\backend-iot\backend-iot\src\server.ts:16:3)
+    at Module._compile (node:internal/modules/cjs/loader:1529:14)
+    at Module.m._compile (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1618:23)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1613:10)
+    at Object.require.extensions.<computed> [as .ts] (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1621:12)
+    at Module.load (node:internal/modules/cjs/loader:1275:32)
+    at Function.Module._load (node:internal/modules/cjs/loader:1096:12)
+    at Function.executeUserEntryPoint [as runMain] (node:internal/modules/run_main:164:12)
+    at phase4 (C:\backend-iot\backend-iot\node_modules\ts-node\src\bin.ts:649:14)
+    at bootstrap (C:\backend-iot\backend-iot\node_modules\ts-node\src\bin.ts:95:10)
+2025-05-26 08:55:08 error: uncaughtException: device_log_route_1.DeviceLogRoute is not a constructor
+TypeError: device_log_route_1.DeviceLogRoute is not a constructor
+    at Object.<anonymous> (C:\backend-iot\backend-iot\src\server.ts:16:3)
+    at Module._compile (node:internal/modules/cjs/loader:1529:14)
+    at Module.m._compile (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1618:23)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1613:10)
+    at Object.require.extensions.<computed> [as .ts] (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1621:12)
+    at Module.load (node:internal/modules/cjs/loader:1275:32)
+    at Function.Module._load (node:internal/modules/cjs/loader:1096:12)
+    at Function.executeUserEntryPoint [as runMain] (node:internal/modules/run_main:164:12)
+    at phase4 (C:\backend-iot\backend-iot\node_modules\ts-node\src\bin.ts:649:14)
+    at bootstrap (C:\backend-iot\backend-iot\node_modules\ts-node\src\bin.ts:95:10)
+2025-05-26 08:55:10 error: uncaughtException: device_log_route_1.DeviceLogRoute is not a constructor
+TypeError: device_log_route_1.DeviceLogRoute is not a constructor
+    at Object.<anonymous> (C:\backend-iot\backend-iot\src\server.ts:16:3)
+    at Module._compile (node:internal/modules/cjs/loader:1529:14)
+    at Module.m._compile (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1618:23)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1613:10)
+    at Object.require.extensions.<computed> [as .ts] (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1621:12)
+    at Module.load (node:internal/modules/cjs/loader:1275:32)
+    at Function.Module._load (node:internal/modules/cjs/loader:1096:12)
+    at Function.executeUserEntryPoint [as runMain] (node:internal/modules/run_main:164:12)
+    at phase4 (C:\backend-iot\backend-iot\node_modules\ts-node\src\bin.ts:649:14)
+    at bootstrap (C:\backend-iot\backend-iot\node_modules\ts-node\src\bin.ts:95:10)
+2025-05-26 08:56:04 error: uncaughtException: DeviceLogRoute is not defined
+ReferenceError: DeviceLogRoute is not defined
+    at Object.<anonymous> (C:\backend-iot\backend-iot\src\server.ts:16:7)
+    at Module._compile (node:internal/modules/cjs/loader:1529:14)
+    at Module.m._compile (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1618:23)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1613:10)
+    at Object.require.extensions.<computed> [as .ts] (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1621:12)
+    at Module.load (node:internal/modules/cjs/loader:1275:32)
+    at Function.Module._load (node:internal/modules/cjs/loader:1096:12)
+    at Function.executeUserEntryPoint [as runMain] (node:internal/modules/run_main:164:12)
+    at phase4 (C:\backend-iot\backend-iot\node_modules\ts-node\src\bin.ts:649:14)
+    at bootstrap (C:\backend-iot\backend-iot\node_modules\ts-node\src\bin.ts:95:10)
+2025-05-26 08:56:11 error: uncaughtException: DeviceLogRoute is not defined
+ReferenceError: DeviceLogRoute is not defined
+    at Object.<anonymous> (C:\backend-iot\backend-iot\src\server.ts:16:7)
+    at Module._compile (node:internal/modules/cjs/loader:1529:14)
+    at Module.m._compile (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1618:23)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1613:10)
+    at Object.require.extensions.<computed> [as .ts] (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1621:12)
+    at Module.load (node:internal/modules/cjs/loader:1275:32)
+    at Function.Module._load (node:internal/modules/cjs/loader:1096:12)
+    at Function.executeUserEntryPoint [as runMain] (node:internal/modules/run_main:164:12)
+    at phase4 (C:\backend-iot\backend-iot\node_modules\ts-node\src\bin.ts:649:14)
+    at bootstrap (C:\backend-iot\backend-iot\node_modules\ts-node\src\bin.ts:95:10)
+2025-05-26 08:56:14 error: uncaughtException: DeviceLogRoute is not defined
+ReferenceError: DeviceLogRoute is not defined
+    at Object.<anonymous> (C:\backend-iot\backend-iot\src\server.ts:16:7)
+    at Module._compile (node:internal/modules/cjs/loader:1529:14)
+    at Module.m._compile (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1618:23)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1613:10)
+    at Object.require.extensions.<computed> [as .ts] (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1621:12)
+    at Module.load (node:internal/modules/cjs/loader:1275:32)
+    at Function.Module._load (node:internal/modules/cjs/loader:1096:12)
+    at Function.executeUserEntryPoint [as runMain] (node:internal/modules/run_main:164:12)
+    at phase4 (C:\backend-iot\backend-iot\node_modules\ts-node\src\bin.ts:649:14)
+    at bootstrap (C:\backend-iot\backend-iot\node_modules\ts-node\src\bin.ts:95:10)
+2025-05-26 09:01:22 error: [GET] /api/v1/log >> StatusCode:: 404, Message:: Authentication token missing
+2025-05-26 09:05:13 error: [GET] /api/v1/log >> StatusCode:: 409, Message:: device_id must be a string,device_id should not be empty
+2025-05-26 09:07:16 error: [GET] /api/v1/log >> StatusCode:: 409, Message:: device_id must be a string,device_id should not be empty
+2025-05-26 09:10:42 error: [GET] /api/v1/log >> StatusCode:: 409, Message:: device_id must be a string,device_id should not be empty
+2025-05-26 09:11:03 error: [GET] /api/v1/log >> StatusCode:: 404, Message:: Authentication token missing
+2025-05-26 09:11:13 error: [GET] /api/v1/log/644dcc32a7b0 >> StatusCode:: 404, Message:: Authentication token missing
+2025-05-26 09:13:25 error: uncaughtException: Unexpected token ';'
+C:\backend-iot\backend-iot\src\device-log\device-log.controller.ts:46
+                const ;
+                      ^
+
+SyntaxError: Unexpected token ';'
+    at wrapSafe (node:internal/modules/cjs/loader:1472:18)
+    at Module._compile (node:internal/modules/cjs/loader:1501:20)
+    at Module.m._compile (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1618:23)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1613:10)
+    at Object.require.extensions.<computed> [as .ts] (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1621:12)
+    at Module.load (node:internal/modules/cjs/loader:1275:32)
+    at Function.Module._load (node:internal/modules/cjs/loader:1096:12)
+    at Module.require (node:internal/modules/cjs/loader:1298:19)
+    at require (node:internal/modules/helpers:182:18)
+    at Object.<anonymous> (C:\backend-iot\backend-iot\src\device-log\device-log.route.ts:4:1)
+2025-05-26 09:13:30 error: uncaughtException: ⨯ Unable to compile TypeScript:
+[96msrc/device-log/device-log.controller.ts[0m:[93m52[0m:[93m15[0m - [91merror[0m[90m TS1389: [0m'delete' is not allowed as a variable declaration name.
+
+[7m52[0m         const delete
+[7m  [0m [91m              ~~~~~~[0m
+[96msrc/device-log/device-log.controller.ts[0m:[93m54[0m:[93m3[0m - [91merror[0m[90m TS1109: [0mExpression expected.
+
+[7m54[0m   } catch (error) {
+[7m  [0m [91m  ~[0m
+
+TSError: ⨯ Unable to compile TypeScript:
+[96msrc/device-log/device-log.controller.ts[0m:[93m52[0m:[93m15[0m - [91merror[0m[90m TS1389: [0m'delete' is not allowed as a variable declaration name.
+
+[7m52[0m         const delete
+[7m  [0m [91m              ~~~~~~[0m
+[96msrc/device-log/device-log.controller.ts[0m:[93m54[0m:[93m3[0m - [91merror[0m[90m TS1109: [0mExpression expected.
+
+[7m54[0m   } catch (error) {
+[7m  [0m [91m  ~[0m
+
+    at createTSError (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:859:12)
+    at reportTSError (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:863:19)
+    at C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1379:34
+    at Object.compile (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1458:13)
+    at Module.m._compile (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1617:30)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1613:10)
+    at Object.require.extensions.<computed> [as .ts] (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1621:12)
+    at Module.load (node:internal/modules/cjs/loader:1275:32)
+    at Function.Module._load (node:internal/modules/cjs/loader:1096:12)
+    at Module.require (node:internal/modules/cjs/loader:1298:19)
+2025-05-26 09:13:31 error: uncaughtException: ⨯ Unable to compile TypeScript:
+[96msrc/device-log/device-log.controller.ts[0m:[93m52[0m:[93m15[0m - [91merror[0m[90m TS1389: [0m'delete' is not allowed as a variable declaration name.
+
+[7m52[0m         const delete
+[7m  [0m [91m              ~~~~~~[0m
+[96msrc/device-log/device-log.controller.ts[0m:[93m54[0m:[93m3[0m - [91merror[0m[90m TS1109: [0mExpression expected.
+
+[7m54[0m   } catch (error) {
+[7m  [0m [91m  ~[0m
+
+TSError: ⨯ Unable to compile TypeScript:
+[96msrc/device-log/device-log.controller.ts[0m:[93m52[0m:[93m15[0m - [91merror[0m[90m TS1389: [0m'delete' is not allowed as a variable declaration name.
+
+[7m52[0m         const delete
+[7m  [0m [91m              ~~~~~~[0m
+[96msrc/device-log/device-log.controller.ts[0m:[93m54[0m:[93m3[0m - [91merror[0m[90m TS1109: [0mExpression expected.
+
+[7m54[0m   } catch (error) {
+[7m  [0m [91m  ~[0m
+
+    at createTSError (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:859:12)
+    at reportTSError (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:863:19)
+    at C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1379:34
+    at Object.compile (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1458:13)
+    at Module.m._compile (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1617:30)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1613:10)
+    at Object.require.extensions.<computed> [as .ts] (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1621:12)
+    at Module.load (node:internal/modules/cjs/loader:1275:32)
+    at Function.Module._load (node:internal/modules/cjs/loader:1096:12)
+    at Module.require (node:internal/modules/cjs/loader:1298:19)
+2025-05-26 09:13:34 error: uncaughtException: Missing initializer in const declaration
+C:\backend-iot\backend-iot\src\device-log\device-log.controller.ts:46
+                const deleteLog;
+                      ^^^^^^^^^
+
+SyntaxError: Missing initializer in const declaration
+    at wrapSafe (node:internal/modules/cjs/loader:1472:18)
+    at Module._compile (node:internal/modules/cjs/loader:1501:20)
+    at Module.m._compile (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1618:23)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1613:10)
+    at Object.require.extensions.<computed> [as .ts] (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1621:12)
+    at Module.load (node:internal/modules/cjs/loader:1275:32)
+    at Function.Module._load (node:internal/modules/cjs/loader:1096:12)
+    at Module.require (node:internal/modules/cjs/loader:1298:19)
+    at require (node:internal/modules/helpers:182:18)
+    at Object.<anonymous> (C:\backend-iot\backend-iot\src\device-log\device-log.route.ts:4:1)
+2025-05-26 09:13:36 error: uncaughtException: Missing initializer in const declaration
+C:\backend-iot\backend-iot\src\device-log\device-log.controller.ts:46
+                const deleteLog;
+                      ^^^^^^^^^
+
+SyntaxError: Missing initializer in const declaration
+    at wrapSafe (node:internal/modules/cjs/loader:1472:18)
+    at Module._compile (node:internal/modules/cjs/loader:1501:20)
+    at Module.m._compile (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1618:23)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1613:10)
+    at Object.require.extensions.<computed> [as .ts] (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1621:12)
+    at Module.load (node:internal/modules/cjs/loader:1275:32)
+    at Function.Module._load (node:internal/modules/cjs/loader:1096:12)
+    at Module.require (node:internal/modules/cjs/loader:1298:19)
+    at require (node:internal/modules/helpers:182:18)
+    at Object.<anonymous> (C:\backend-iot\backend-iot\src\device-log\device-log.route.ts:4:1)
+2025-05-26 09:13:41 error: uncaughtException: Missing initializer in const declaration
+C:\backend-iot\backend-iot\src\device-log\device-log.controller.ts:46
+                const deleteLog;
+                      ^^^^^^^^^
+
+SyntaxError: Missing initializer in const declaration
+    at wrapSafe (node:internal/modules/cjs/loader:1472:18)
+    at Module._compile (node:internal/modules/cjs/loader:1501:20)
+    at Module.m._compile (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1618:23)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1613:10)
+    at Object.require.extensions.<computed> [as .ts] (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1621:12)
+    at Module.load (node:internal/modules/cjs/loader:1275:32)
+    at Function.Module._load (node:internal/modules/cjs/loader:1096:12)
+    at Module.require (node:internal/modules/cjs/loader:1298:19)
+    at require (node:internal/modules/helpers:182:18)
+    at Object.<anonymous> (C:\backend-iot\backend-iot\src\device-log\device-log.route.ts:4:1)
+2025-05-26 09:13:49 error: uncaughtException: ⨯ Unable to compile TypeScript:
+[96msrc/device-log/device-log.controller.ts[0m:[93m54[0m:[93m3[0m - [91merror[0m[90m TS1109: [0mExpression expected.
+
+[7m54[0m   } catch (error) {
+[7m  [0m [91m  ~[0m
+
+TSError: ⨯ Unable to compile TypeScript:
+[96msrc/device-log/device-log.controller.ts[0m:[93m54[0m:[93m3[0m - [91merror[0m[90m TS1109: [0mExpression expected.
+
+[7m54[0m   } catch (error) {
+[7m  [0m [91m  ~[0m
+
+    at createTSError (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:859:12)
+    at reportTSError (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:863:19)
+    at C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1379:34
+    at Object.compile (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1458:13)
+    at Module.m._compile (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1617:30)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1613:10)
+    at Object.require.extensions.<computed> [as .ts] (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1621:12)
+    at Module.load (node:internal/modules/cjs/loader:1275:32)
+    at Function.Module._load (node:internal/modules/cjs/loader:1096:12)
+    at Module.require (node:internal/modules/cjs/loader:1298:19)
+2025-05-26 09:13:54 error: uncaughtException: ⨯ Unable to compile TypeScript:
+[96msrc/device-log/device-log.controller.ts[0m:[93m52[0m:[93m45[0m - [91merror[0m[90m TS1109: [0mExpression expected.
+
+[7m52[0m         const deleteLog: DeleteLogDto = {...}
+[7m  [0m [91m                                            ~[0m
+
+TSError: ⨯ Unable to compile TypeScript:
+[96msrc/device-log/device-log.controller.ts[0m:[93m52[0m:[93m45[0m - [91merror[0m[90m TS1109: [0mExpression expected.
+
+[7m52[0m         const deleteLog: DeleteLogDto = {...}
+[7m  [0m [91m                                            ~[0m
+
+    at createTSError (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:859:12)
+    at reportTSError (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:863:19)
+    at C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1379:34
+    at Object.compile (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1458:13)
+    at Module.m._compile (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1617:30)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1613:10)
+    at Object.require.extensions.<computed> [as .ts] (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1621:12)
+    at Module.load (node:internal/modules/cjs/loader:1275:32)
+    at Function.Module._load (node:internal/modules/cjs/loader:1096:12)
+    at Module.require (node:internal/modules/cjs/loader:1298:19)
+2025-05-26 09:14:05 error: uncaughtException: Unexpected token ';'
+C:\backend-iot\backend-iot\src\device-log\device-log.controller.ts:47
+                const ;
+                      ^
+
+SyntaxError: Unexpected token ';'
+    at wrapSafe (node:internal/modules/cjs/loader:1472:18)
+    at Module._compile (node:internal/modules/cjs/loader:1501:20)
+    at Module.m._compile (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1618:23)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1613:10)
+    at Object.require.extensions.<computed> [as .ts] (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1621:12)
+    at Module.load (node:internal/modules/cjs/loader:1275:32)
+    at Function.Module._load (node:internal/modules/cjs/loader:1096:12)
+    at Module.require (node:internal/modules/cjs/loader:1298:19)
+    at require (node:internal/modules/helpers:182:18)
+    at Object.<anonymous> (C:\backend-iot\backend-iot\src\device-log\device-log.route.ts:4:1)
+2025-05-26 09:14:07 error: uncaughtException: Missing initializer in const declaration
+C:\backend-iot\backend-iot\src\device-log\device-log.controller.ts:47
+                const result;
+                      ^^^^^^
+
+SyntaxError: Missing initializer in const declaration
+    at wrapSafe (node:internal/modules/cjs/loader:1472:18)
+    at Module._compile (node:internal/modules/cjs/loader:1501:20)
+    at Module.m._compile (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1618:23)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1613:10)
+    at Object.require.extensions.<computed> [as .ts] (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1621:12)
+    at Module.load (node:internal/modules/cjs/loader:1275:32)
+    at Function.Module._load (node:internal/modules/cjs/loader:1096:12)
+    at Module.require (node:internal/modules/cjs/loader:1298:19)
+    at require (node:internal/modules/helpers:182:18)
+    at Object.<anonymous> (C:\backend-iot\backend-iot\src\device-log\device-log.route.ts:4:1)
+2025-05-26 09:14:09 error: uncaughtException: Missing initializer in const declaration
+C:\backend-iot\backend-iot\src\device-log\device-log.controller.ts:47
+                const result;
+                      ^^^^^^
+
+SyntaxError: Missing initializer in const declaration
+    at wrapSafe (node:internal/modules/cjs/loader:1472:18)
+    at Module._compile (node:internal/modules/cjs/loader:1501:20)
+    at Module.m._compile (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1618:23)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1613:10)
+    at Object.require.extensions.<computed> [as .ts] (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1621:12)
+    at Module.load (node:internal/modules/cjs/loader:1275:32)
+    at Function.Module._load (node:internal/modules/cjs/loader:1096:12)
+    at Module.require (node:internal/modules/cjs/loader:1298:19)
+    at require (node:internal/modules/helpers:182:18)
+    at Object.<anonymous> (C:\backend-iot\backend-iot\src\device-log\device-log.route.ts:4:1)
+2025-05-26 09:14:43 error: uncaughtException: ⨯ Unable to compile TypeScript:
+[96msrc/device-log/device-log.controller.ts[0m:[93m57[0m:[93m3[0m - [91merror[0m[90m TS1003: [0mIdentifier expected.
+
+[7m57[0m   } catch (error) {
+[7m  [0m [91m  ~[0m
+
+TSError: ⨯ Unable to compile TypeScript:
+[96msrc/device-log/device-log.controller.ts[0m:[93m57[0m:[93m3[0m - [91merror[0m[90m TS1003: [0mIdentifier expected.
+
+[7m57[0m   } catch (error) {
+[7m  [0m [91m  ~[0m
+
+    at createTSError (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:859:12)
+    at reportTSError (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:863:19)
+    at C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1379:34
+    at Object.compile (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1458:13)
+    at Module.m._compile (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1617:30)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1613:10)
+    at Object.require.extensions.<computed> [as .ts] (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1621:12)
+    at Module.load (node:internal/modules/cjs/loader:1275:32)
+    at Function.Module._load (node:internal/modules/cjs/loader:1096:12)
+    at Module.require (node:internal/modules/cjs/loader:1298:19)

@@ -1,0 +1,2356 @@
+2025-05-20 08:21:47 error: uncaughtException: ⨯ Unable to compile TypeScript:
+[96msrc/mqtt/mqtt.controller.ts[0m:[93m30[0m:[93m3[0m - [91merror[0m[90m TS1005: [0m'(' expected.
+
+[7m30[0m   }
+[7m  [0m [91m  ~[0m
+
+TSError: ⨯ Unable to compile TypeScript:
+[96msrc/mqtt/mqtt.controller.ts[0m:[93m30[0m:[93m3[0m - [91merror[0m[90m TS1005: [0m'(' expected.
+
+[7m30[0m   }
+[7m  [0m [91m  ~[0m
+
+    at createTSError (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:859:12)
+    at reportTSError (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:863:19)
+    at C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1379:34
+    at Object.compile (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1458:13)
+    at Module.m._compile (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1617:30)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1613:10)
+    at Object.require.extensions.<computed> [as .ts] (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1621:12)
+    at Module.load (node:internal/modules/cjs/loader:1275:32)
+    at Function.Module._load (node:internal/modules/cjs/loader:1096:12)
+    at Module.require (node:internal/modules/cjs/loader:1298:19)
+2025-05-20 08:21:50 error: uncaughtException: ⨯ Unable to compile TypeScript:
+[96msrc/mqtt/mqtt.controller.ts[0m:[93m28[0m:[93m10[0m - [91merror[0m[90m TS1109: [0mExpression expected.
+
+[7m28[0m     for ()
+[7m  [0m [91m         ~[0m
+[96msrc/mqtt/mqtt.controller.ts[0m:[93m30[0m:[93m3[0m - [91merror[0m[90m TS1109: [0mExpression expected.
+
+[7m30[0m   }
+[7m  [0m [91m  ~[0m
+
+TSError: ⨯ Unable to compile TypeScript:
+[96msrc/mqtt/mqtt.controller.ts[0m:[93m28[0m:[93m10[0m - [91merror[0m[90m TS1109: [0mExpression expected.
+
+[7m28[0m     for ()
+[7m  [0m [91m         ~[0m
+[96msrc/mqtt/mqtt.controller.ts[0m:[93m30[0m:[93m3[0m - [91merror[0m[90m TS1109: [0mExpression expected.
+
+[7m30[0m   }
+[7m  [0m [91m  ~[0m
+
+    at createTSError (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:859:12)
+    at reportTSError (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:863:19)
+    at C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1379:34
+    at Object.compile (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1458:13)
+    at Module.m._compile (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1617:30)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1613:10)
+    at Object.require.extensions.<computed> [as .ts] (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1621:12)
+    at Module.load (node:internal/modules/cjs/loader:1275:32)
+    at Function.Module._load (node:internal/modules/cjs/loader:1096:12)
+    at Module.require (node:internal/modules/cjs/loader:1298:19)
+2025-05-20 08:21:52 error: uncaughtException: ⨯ Unable to compile TypeScript:
+[96msrc/mqtt/mqtt.controller.ts[0m:[93m28[0m:[93m10[0m - [91merror[0m[90m TS1109: [0mExpression expected.
+
+[7m28[0m     for ()
+[7m  [0m [91m         ~[0m
+[96msrc/mqtt/mqtt.controller.ts[0m:[93m30[0m:[93m3[0m - [91merror[0m[90m TS1109: [0mExpression expected.
+
+[7m30[0m   }
+[7m  [0m [91m  ~[0m
+
+TSError: ⨯ Unable to compile TypeScript:
+[96msrc/mqtt/mqtt.controller.ts[0m:[93m28[0m:[93m10[0m - [91merror[0m[90m TS1109: [0mExpression expected.
+
+[7m28[0m     for ()
+[7m  [0m [91m         ~[0m
+[96msrc/mqtt/mqtt.controller.ts[0m:[93m30[0m:[93m3[0m - [91merror[0m[90m TS1109: [0mExpression expected.
+
+[7m30[0m   }
+[7m  [0m [91m  ~[0m
+
+    at createTSError (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:859:12)
+    at reportTSError (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:863:19)
+    at C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1379:34
+    at Object.compile (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1458:13)
+    at Module.m._compile (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1617:30)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1613:10)
+    at Object.require.extensions.<computed> [as .ts] (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1621:12)
+    at Module.load (node:internal/modules/cjs/loader:1275:32)
+    at Function.Module._load (node:internal/modules/cjs/loader:1096:12)
+    at Module.require (node:internal/modules/cjs/loader:1298:19)
+2025-05-20 08:21:53 error: uncaughtException: ⨯ Unable to compile TypeScript:
+[96msrc/mqtt/mqtt.controller.ts[0m:[93m28[0m:[93m13[0m - [91merror[0m[90m TS1134: [0mVariable declaration expected.
+
+[7m28[0m     for (let)
+[7m  [0m [91m            ~[0m
+[96msrc/mqtt/mqtt.controller.ts[0m:[93m30[0m:[93m3[0m - [91merror[0m[90m TS1005: [0m';' expected.
+
+[7m30[0m   }
+[7m  [0m [91m  ~[0m
+
+TSError: ⨯ Unable to compile TypeScript:
+[96msrc/mqtt/mqtt.controller.ts[0m:[93m28[0m:[93m13[0m - [91merror[0m[90m TS1134: [0mVariable declaration expected.
+
+[7m28[0m     for (let)
+[7m  [0m [91m            ~[0m
+[96msrc/mqtt/mqtt.controller.ts[0m:[93m30[0m:[93m3[0m - [91merror[0m[90m TS1005: [0m';' expected.
+
+[7m30[0m   }
+[7m  [0m [91m  ~[0m
+
+    at createTSError (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:859:12)
+    at reportTSError (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:863:19)
+    at C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1379:34
+    at Object.compile (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1458:13)
+    at Module.m._compile (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1617:30)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1613:10)
+    at Object.require.extensions.<computed> [as .ts] (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1621:12)
+    at Module.load (node:internal/modules/cjs/loader:1275:32)
+    at Function.Module._load (node:internal/modules/cjs/loader:1096:12)
+    at Module.require (node:internal/modules/cjs/loader:1298:19)
+2025-05-20 08:21:56 error: uncaughtException: ⨯ Unable to compile TypeScript:
+[96msrc/mqtt/mqtt.controller.ts[0m:[93m28[0m:[93m19[0m - [91merror[0m[90m TS1005: [0m',' expected.
+
+[7m28[0m     for (let index)
+[7m  [0m [91m                  ~[0m
+[96msrc/mqtt/mqtt.controller.ts[0m:[93m30[0m:[93m3[0m - [91merror[0m[90m TS1005: [0m';' expected.
+
+[7m30[0m   }
+[7m  [0m [91m  ~[0m
+
+TSError: ⨯ Unable to compile TypeScript:
+[96msrc/mqtt/mqtt.controller.ts[0m:[93m28[0m:[93m19[0m - [91merror[0m[90m TS1005: [0m',' expected.
+
+[7m28[0m     for (let index)
+[7m  [0m [91m                  ~[0m
+[96msrc/mqtt/mqtt.controller.ts[0m:[93m30[0m:[93m3[0m - [91merror[0m[90m TS1005: [0m';' expected.
+
+[7m30[0m   }
+[7m  [0m [91m  ~[0m
+
+    at createTSError (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:859:12)
+    at reportTSError (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:863:19)
+    at C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1379:34
+    at Object.compile (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1458:13)
+    at Module.m._compile (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1617:30)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1613:10)
+    at Object.require.extensions.<computed> [as .ts] (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1621:12)
+    at Module.load (node:internal/modules/cjs/loader:1275:32)
+    at Function.Module._load (node:internal/modules/cjs/loader:1096:12)
+    at Module.require (node:internal/modules/cjs/loader:1298:19)
+2025-05-20 08:22:38 error: uncaughtException: ⨯ Unable to compile TypeScript:
+[96msrc/mqtt/mqtt.controller.ts[0m:[93m30[0m:[93m21[0m - [91merror[0m[90m TS1005: [0m',' expected.
+
+[7m30[0m       for (let index)
+[7m  [0m [91m                    ~[0m
+[96msrc/mqtt/mqtt.controller.ts[0m:[93m31[0m:[93m5[0m - [91merror[0m[90m TS1005: [0m';' expected.
+
+[7m31[0m     }
+[7m  [0m [91m    ~[0m
+
+TSError: ⨯ Unable to compile TypeScript:
+[96msrc/mqtt/mqtt.controller.ts[0m:[93m30[0m:[93m21[0m - [91merror[0m[90m TS1005: [0m',' expected.
+
+[7m30[0m       for (let index)
+[7m  [0m [91m                    ~[0m
+[96msrc/mqtt/mqtt.controller.ts[0m:[93m31[0m:[93m5[0m - [91merror[0m[90m TS1005: [0m';' expected.
+
+[7m31[0m     }
+[7m  [0m [91m    ~[0m
+
+    at createTSError (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:859:12)
+    at reportTSError (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:863:19)
+    at C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1379:34
+    at Object.compile (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1458:13)
+    at Module.m._compile (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1617:30)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1613:10)
+    at Object.require.extensions.<computed> [as .ts] (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1621:12)
+    at Module.load (node:internal/modules/cjs/loader:1275:32)
+    at Function.Module._load (node:internal/modules/cjs/loader:1096:12)
+    at Module.require (node:internal/modules/cjs/loader:1298:19)
+2025-05-20 08:22:52 error: uncaughtException: ⨯ Unable to compile TypeScript:
+[96msrc/mqtt/mqtt.controller.ts[0m:[93m30[0m:[93m21[0m - [91merror[0m[90m TS1005: [0m',' expected.
+
+[7m30[0m       for (let index)
+[7m  [0m [91m                    ~[0m
+[96msrc/mqtt/mqtt.controller.ts[0m:[93m31[0m:[93m5[0m - [91merror[0m[90m TS1005: [0m';' expected.
+
+[7m31[0m     }
+[7m  [0m [91m    ~[0m
+
+TSError: ⨯ Unable to compile TypeScript:
+[96msrc/mqtt/mqtt.controller.ts[0m:[93m30[0m:[93m21[0m - [91merror[0m[90m TS1005: [0m',' expected.
+
+[7m30[0m       for (let index)
+[7m  [0m [91m                    ~[0m
+[96msrc/mqtt/mqtt.controller.ts[0m:[93m31[0m:[93m5[0m - [91merror[0m[90m TS1005: [0m';' expected.
+
+[7m31[0m     }
+[7m  [0m [91m    ~[0m
+
+    at createTSError (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:859:12)
+    at reportTSError (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:863:19)
+    at C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1379:34
+    at Object.compile (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1458:13)
+    at Module.m._compile (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1617:30)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1613:10)
+    at Object.require.extensions.<computed> [as .ts] (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1621:12)
+    at Module.load (node:internal/modules/cjs/loader:1275:32)
+    at Function.Module._load (node:internal/modules/cjs/loader:1096:12)
+    at Module.require (node:internal/modules/cjs/loader:1298:19)
+2025-05-20 08:22:58 error: uncaughtException: ⨯ Unable to compile TypeScript:
+[96msrc/mqtt/mqtt.controller.ts[0m:[93m30[0m:[93m21[0m - [91merror[0m[90m TS1005: [0m',' expected.
+
+[7m30[0m       for (let index)
+[7m  [0m [91m                    ~[0m
+[96msrc/mqtt/mqtt.controller.ts[0m:[93m31[0m:[93m5[0m - [91merror[0m[90m TS1005: [0m';' expected.
+
+[7m31[0m     }
+[7m  [0m [91m    ~[0m
+
+TSError: ⨯ Unable to compile TypeScript:
+[96msrc/mqtt/mqtt.controller.ts[0m:[93m30[0m:[93m21[0m - [91merror[0m[90m TS1005: [0m',' expected.
+
+[7m30[0m       for (let index)
+[7m  [0m [91m                    ~[0m
+[96msrc/mqtt/mqtt.controller.ts[0m:[93m31[0m:[93m5[0m - [91merror[0m[90m TS1005: [0m';' expected.
+
+[7m31[0m     }
+[7m  [0m [91m    ~[0m
+
+    at createTSError (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:859:12)
+    at reportTSError (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:863:19)
+    at C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1379:34
+    at Object.compile (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1458:13)
+    at Module.m._compile (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1617:30)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1613:10)
+    at Object.require.extensions.<computed> [as .ts] (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1621:12)
+    at Module.load (node:internal/modules/cjs/loader:1275:32)
+    at Function.Module._load (node:internal/modules/cjs/loader:1096:12)
+    at Module.require (node:internal/modules/cjs/loader:1298:19)
+2025-05-20 08:23:01 error: uncaughtException: ⨯ Unable to compile TypeScript:
+[96msrc/mqtt/mqtt.controller.ts[0m:[93m30[0m:[93m21[0m - [91merror[0m[90m TS1005: [0m',' expected.
+
+[7m30[0m       for (let index)
+[7m  [0m [91m                    ~[0m
+[96msrc/mqtt/mqtt.controller.ts[0m:[93m31[0m:[93m5[0m - [91merror[0m[90m TS1005: [0m';' expected.
+
+[7m31[0m     }
+[7m  [0m [91m    ~[0m
+
+TSError: ⨯ Unable to compile TypeScript:
+[96msrc/mqtt/mqtt.controller.ts[0m:[93m30[0m:[93m21[0m - [91merror[0m[90m TS1005: [0m',' expected.
+
+[7m30[0m       for (let index)
+[7m  [0m [91m                    ~[0m
+[96msrc/mqtt/mqtt.controller.ts[0m:[93m31[0m:[93m5[0m - [91merror[0m[90m TS1005: [0m';' expected.
+
+[7m31[0m     }
+[7m  [0m [91m    ~[0m
+
+    at createTSError (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:859:12)
+    at reportTSError (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:863:19)
+    at C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1379:34
+    at Object.compile (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1458:13)
+    at Module.m._compile (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1617:30)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1613:10)
+    at Object.require.extensions.<computed> [as .ts] (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1621:12)
+    at Module.load (node:internal/modules/cjs/loader:1275:32)
+    at Function.Module._load (node:internal/modules/cjs/loader:1096:12)
+    at Module.require (node:internal/modules/cjs/loader:1298:19)
+2025-05-20 08:23:13 error: uncaughtException: ⨯ Unable to compile TypeScript:
+[96msrc/mqtt/mqtt.controller.ts[0m:[93m33[0m:[93m3[0m - [91merror[0m[90m TS1005: [0m',' expected.
+
+[7m33[0m   }
+[7m  [0m [91m  ~[0m
+[96msrc/mqtt/mqtt.controller.ts[0m:[93m35[0m:[93m1[0m - [91merror[0m[90m TS1005: [0m'}' expected.
+
+[7m35[0m 
+[7m  [0m [91m[0m
+
+TSError: ⨯ Unable to compile TypeScript:
+[96msrc/mqtt/mqtt.controller.ts[0m:[93m33[0m:[93m3[0m - [91merror[0m[90m TS1005: [0m',' expected.
+
+[7m33[0m   }
+[7m  [0m [91m  ~[0m
+[96msrc/mqtt/mqtt.controller.ts[0m:[93m35[0m:[93m1[0m - [91merror[0m[90m TS1005: [0m'}' expected.
+
+[7m35[0m 
+[7m  [0m [91m[0m
+
+    at createTSError (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:859:12)
+    at reportTSError (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:863:19)
+    at C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1379:34
+    at Object.compile (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1458:13)
+    at Module.m._compile (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1617:30)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1613:10)
+    at Object.require.extensions.<computed> [as .ts] (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1621:12)
+    at Module.load (node:internal/modules/cjs/loader:1275:32)
+    at Function.Module._load (node:internal/modules/cjs/loader:1096:12)
+    at Module.require (node:internal/modules/cjs/loader:1298:19)
+2025-05-20 08:23:23 error: uncaughtException: ⨯ Unable to compile TypeScript:
+[96msrc/mqtt/mqtt.controller.ts[0m:[93m31[0m:[93m5[0m - [91merror[0m[90m TS1005: [0m',' expected.
+
+[7m31[0m     }
+[7m  [0m [91m    ~[0m
+
+TSError: ⨯ Unable to compile TypeScript:
+[96msrc/mqtt/mqtt.controller.ts[0m:[93m31[0m:[93m5[0m - [91merror[0m[90m TS1005: [0m',' expected.
+
+[7m31[0m     }
+[7m  [0m [91m    ~[0m
+
+    at createTSError (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:859:12)
+    at reportTSError (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:863:19)
+    at C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1379:34
+    at Object.compile (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1458:13)
+    at Module.m._compile (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1617:30)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1613:10)
+    at Object.require.extensions.<computed> [as .ts] (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1621:12)
+    at Module.load (node:internal/modules/cjs/loader:1275:32)
+    at Function.Module._load (node:internal/modules/cjs/loader:1096:12)
+    at Module.require (node:internal/modules/cjs/loader:1298:19)
+2025-05-20 08:23:27 error: uncaughtException: ⨯ Unable to compile TypeScript:
+[96msrc/mqtt/mqtt.controller.ts[0m:[93m33[0m:[93m3[0m - [91merror[0m[90m TS1005: [0m',' expected.
+
+[7m33[0m   }
+[7m  [0m [91m  ~[0m
+[96msrc/mqtt/mqtt.controller.ts[0m:[93m35[0m:[93m1[0m - [91merror[0m[90m TS1005: [0m'}' expected.
+
+[7m35[0m 
+[7m  [0m [91m[0m
+
+TSError: ⨯ Unable to compile TypeScript:
+[96msrc/mqtt/mqtt.controller.ts[0m:[93m33[0m:[93m3[0m - [91merror[0m[90m TS1005: [0m',' expected.
+
+[7m33[0m   }
+[7m  [0m [91m  ~[0m
+[96msrc/mqtt/mqtt.controller.ts[0m:[93m35[0m:[93m1[0m - [91merror[0m[90m TS1005: [0m'}' expected.
+
+[7m35[0m 
+[7m  [0m [91m[0m
+
+    at createTSError (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:859:12)
+    at reportTSError (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:863:19)
+    at C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1379:34
+    at Object.compile (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1458:13)
+    at Module.m._compile (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1617:30)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1613:10)
+    at Object.require.extensions.<computed> [as .ts] (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1621:12)
+    at Module.load (node:internal/modules/cjs/loader:1275:32)
+    at Function.Module._load (node:internal/modules/cjs/loader:1096:12)
+    at Module.require (node:internal/modules/cjs/loader:1298:19)
+2025-05-20 08:23:34 error: uncaughtException: ⨯ Unable to compile TypeScript:
+[96msrc/mqtt/mqtt.controller.ts[0m:[93m33[0m:[93m3[0m - [91merror[0m[90m TS1005: [0m',' expected.
+
+[7m33[0m   }
+[7m  [0m [91m  ~[0m
+[96msrc/mqtt/mqtt.controller.ts[0m:[93m35[0m:[93m1[0m - [91merror[0m[90m TS1005: [0m'}' expected.
+
+[7m35[0m 
+[7m  [0m [91m[0m
+
+TSError: ⨯ Unable to compile TypeScript:
+[96msrc/mqtt/mqtt.controller.ts[0m:[93m33[0m:[93m3[0m - [91merror[0m[90m TS1005: [0m',' expected.
+
+[7m33[0m   }
+[7m  [0m [91m  ~[0m
+[96msrc/mqtt/mqtt.controller.ts[0m:[93m35[0m:[93m1[0m - [91merror[0m[90m TS1005: [0m'}' expected.
+
+[7m35[0m 
+[7m  [0m [91m[0m
+
+    at createTSError (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:859:12)
+    at reportTSError (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:863:19)
+    at C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1379:34
+    at Object.compile (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1458:13)
+    at Module.m._compile (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1617:30)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1613:10)
+    at Object.require.extensions.<computed> [as .ts] (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1621:12)
+    at Module.load (node:internal/modules/cjs/loader:1275:32)
+    at Function.Module._load (node:internal/modules/cjs/loader:1096:12)
+    at Module.require (node:internal/modules/cjs/loader:1298:19)
+2025-05-20 08:23:39 error: uncaughtException: ⨯ Unable to compile TypeScript:
+[96msrc/mqtt/mqtt.controller.ts[0m:[93m32[0m:[93m5[0m - [91merror[0m[90m TS1005: [0m',' expected.
+
+[7m32[0m     if
+[7m  [0m [91m    ~~[0m
+[96msrc/mqtt/mqtt.controller.ts[0m:[93m34[0m:[93m3[0m - [91merror[0m[90m TS1005: [0m'(' expected.
+
+[7m34[0m   }
+[7m  [0m [91m  ~[0m
+[96msrc/mqtt/mqtt.controller.ts[0m:[93m36[0m:[93m1[0m - [91merror[0m[90m TS1005: [0m'}' expected.
+
+[7m36[0m 
+[7m  [0m [91m[0m
+
+TSError: ⨯ Unable to compile TypeScript:
+[96msrc/mqtt/mqtt.controller.ts[0m:[93m32[0m:[93m5[0m - [91merror[0m[90m TS1005: [0m',' expected.
+
+[7m32[0m     if
+[7m  [0m [91m    ~~[0m
+[96msrc/mqtt/mqtt.controller.ts[0m:[93m34[0m:[93m3[0m - [91merror[0m[90m TS1005: [0m'(' expected.
+
+[7m34[0m   }
+[7m  [0m [91m  ~[0m
+[96msrc/mqtt/mqtt.controller.ts[0m:[93m36[0m:[93m1[0m - [91merror[0m[90m TS1005: [0m'}' expected.
+
+[7m36[0m 
+[7m  [0m [91m[0m
+
+    at createTSError (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:859:12)
+    at reportTSError (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:863:19)
+    at C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1379:34
+    at Object.compile (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1458:13)
+    at Module.m._compile (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1617:30)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1613:10)
+    at Object.require.extensions.<computed> [as .ts] (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1621:12)
+    at Module.load (node:internal/modules/cjs/loader:1275:32)
+    at Function.Module._load (node:internal/modules/cjs/loader:1096:12)
+    at Module.require (node:internal/modules/cjs/loader:1298:19)
+2025-05-20 08:23:41 error: uncaughtException: ⨯ Unable to compile TypeScript:
+[96msrc/mqtt/mqtt.controller.ts[0m:[93m33[0m:[93m3[0m - [91merror[0m[90m TS1005: [0m',' expected.
+
+[7m33[0m   }
+[7m  [0m [91m  ~[0m
+[96msrc/mqtt/mqtt.controller.ts[0m:[93m35[0m:[93m1[0m - [91merror[0m[90m TS1005: [0m'}' expected.
+
+[7m35[0m 
+[7m  [0m [91m[0m
+
+TSError: ⨯ Unable to compile TypeScript:
+[96msrc/mqtt/mqtt.controller.ts[0m:[93m33[0m:[93m3[0m - [91merror[0m[90m TS1005: [0m',' expected.
+
+[7m33[0m   }
+[7m  [0m [91m  ~[0m
+[96msrc/mqtt/mqtt.controller.ts[0m:[93m35[0m:[93m1[0m - [91merror[0m[90m TS1005: [0m'}' expected.
+
+[7m35[0m 
+[7m  [0m [91m[0m
+
+    at createTSError (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:859:12)
+    at reportTSError (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:863:19)
+    at C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1379:34
+    at Object.compile (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1458:13)
+    at Module.m._compile (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1617:30)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1613:10)
+    at Object.require.extensions.<computed> [as .ts] (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1621:12)
+    at Module.load (node:internal/modules/cjs/loader:1275:32)
+    at Function.Module._load (node:internal/modules/cjs/loader:1096:12)
+    at Module.require (node:internal/modules/cjs/loader:1298:19)
+2025-05-20 08:23:43 error: uncaughtException: ⨯ Unable to compile TypeScript:
+[96msrc/mqtt/mqtt.controller.ts[0m:[93m34[0m:[93m3[0m - [91merror[0m[90m TS1005: [0m',' expected.
+
+[7m34[0m   }
+[7m  [0m [91m  ~[0m
+[96msrc/mqtt/mqtt.controller.ts[0m:[93m36[0m:[93m1[0m - [91merror[0m[90m TS1005: [0m'}' expected.
+
+[7m36[0m 
+[7m  [0m [91m[0m
+
+TSError: ⨯ Unable to compile TypeScript:
+[96msrc/mqtt/mqtt.controller.ts[0m:[93m34[0m:[93m3[0m - [91merror[0m[90m TS1005: [0m',' expected.
+
+[7m34[0m   }
+[7m  [0m [91m  ~[0m
+[96msrc/mqtt/mqtt.controller.ts[0m:[93m36[0m:[93m1[0m - [91merror[0m[90m TS1005: [0m'}' expected.
+
+[7m36[0m 
+[7m  [0m [91m[0m
+
+    at createTSError (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:859:12)
+    at reportTSError (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:863:19)
+    at C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1379:34
+    at Object.compile (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1458:13)
+    at Module.m._compile (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1617:30)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1613:10)
+    at Object.require.extensions.<computed> [as .ts] (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1621:12)
+    at Module.load (node:internal/modules/cjs/loader:1275:32)
+    at Function.Module._load (node:internal/modules/cjs/loader:1096:12)
+    at Module.require (node:internal/modules/cjs/loader:1298:19)
+2025-05-20 08:23:46 error: uncaughtException: ⨯ Unable to compile TypeScript:
+[96msrc/mqtt/mqtt.controller.ts[0m:[93m32[0m:[93m5[0m - [91merror[0m[90m TS1005: [0m'(' expected.
+
+[7m32[0m     }
+[7m  [0m [91m    ~[0m
+[96msrc/mqtt/mqtt.controller.ts[0m:[93m34[0m:[93m3[0m - [91merror[0m[90m TS1005: [0m',' expected.
+
+[7m34[0m   }
+[7m  [0m [91m  ~[0m
+[96msrc/mqtt/mqtt.controller.ts[0m:[93m36[0m:[93m1[0m - [91merror[0m[90m TS1005: [0m'}' expected.
+
+[7m36[0m 
+[7m  [0m [91m[0m
+
+TSError: ⨯ Unable to compile TypeScript:
+[96msrc/mqtt/mqtt.controller.ts[0m:[93m32[0m:[93m5[0m - [91merror[0m[90m TS1005: [0m'(' expected.
+
+[7m32[0m     }
+[7m  [0m [91m    ~[0m
+[96msrc/mqtt/mqtt.controller.ts[0m:[93m34[0m:[93m3[0m - [91merror[0m[90m TS1005: [0m',' expected.
+
+[7m34[0m   }
+[7m  [0m [91m  ~[0m
+[96msrc/mqtt/mqtt.controller.ts[0m:[93m36[0m:[93m1[0m - [91merror[0m[90m TS1005: [0m'}' expected.
+
+[7m36[0m 
+[7m  [0m [91m[0m
+
+    at createTSError (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:859:12)
+    at reportTSError (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:863:19)
+    at C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1379:34
+    at Object.compile (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1458:13)
+    at Module.m._compile (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1617:30)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1613:10)
+    at Object.require.extensions.<computed> [as .ts] (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1621:12)
+    at Module.load (node:internal/modules/cjs/loader:1275:32)
+    at Function.Module._load (node:internal/modules/cjs/loader:1096:12)
+    at Module.require (node:internal/modules/cjs/loader:1298:19)
+2025-05-20 08:23:47 error: uncaughtException: ⨯ Unable to compile TypeScript:
+[96msrc/mqtt/mqtt.controller.ts[0m:[93m32[0m:[93m5[0m - [91merror[0m[90m TS1005: [0m'(' expected.
+
+[7m32[0m     }
+[7m  [0m [91m    ~[0m
+[96msrc/mqtt/mqtt.controller.ts[0m:[93m34[0m:[93m3[0m - [91merror[0m[90m TS1005: [0m',' expected.
+
+[7m34[0m   }
+[7m  [0m [91m  ~[0m
+[96msrc/mqtt/mqtt.controller.ts[0m:[93m36[0m:[93m1[0m - [91merror[0m[90m TS1005: [0m'}' expected.
+
+[7m36[0m 
+[7m  [0m [91m[0m
+
+TSError: ⨯ Unable to compile TypeScript:
+[96msrc/mqtt/mqtt.controller.ts[0m:[93m32[0m:[93m5[0m - [91merror[0m[90m TS1005: [0m'(' expected.
+
+[7m32[0m     }
+[7m  [0m [91m    ~[0m
+[96msrc/mqtt/mqtt.controller.ts[0m:[93m34[0m:[93m3[0m - [91merror[0m[90m TS1005: [0m',' expected.
+
+[7m34[0m   }
+[7m  [0m [91m  ~[0m
+[96msrc/mqtt/mqtt.controller.ts[0m:[93m36[0m:[93m1[0m - [91merror[0m[90m TS1005: [0m'}' expected.
+
+[7m36[0m 
+[7m  [0m [91m[0m
+
+    at createTSError (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:859:12)
+    at reportTSError (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:863:19)
+    at C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1379:34
+    at Object.compile (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1458:13)
+    at Module.m._compile (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1617:30)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1613:10)
+    at Object.require.extensions.<computed> [as .ts] (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1621:12)
+    at Module.load (node:internal/modules/cjs/loader:1275:32)
+    at Function.Module._load (node:internal/modules/cjs/loader:1096:12)
+    at Module.require (node:internal/modules/cjs/loader:1298:19)
+2025-05-20 08:23:49 error: uncaughtException: ⨯ Unable to compile TypeScript:
+[96msrc/mqtt/mqtt.controller.ts[0m:[93m31[0m:[93m13[0m - [91merror[0m[90m TS1109: [0mExpression expected.
+
+[7m31[0m         if ()
+[7m  [0m [91m            ~[0m
+[96msrc/mqtt/mqtt.controller.ts[0m:[93m32[0m:[93m5[0m - [91merror[0m[90m TS1109: [0mExpression expected.
+
+[7m32[0m     }
+[7m  [0m [91m    ~[0m
+[96msrc/mqtt/mqtt.controller.ts[0m:[93m34[0m:[93m3[0m - [91merror[0m[90m TS1005: [0m',' expected.
+
+[7m34[0m   }
+[7m  [0m [91m  ~[0m
+[96msrc/mqtt/mqtt.controller.ts[0m:[93m36[0m:[93m1[0m - [91merror[0m[90m TS1005: [0m'}' expected.
+
+[7m36[0m 
+[7m  [0m [91m[0m
+
+TSError: ⨯ Unable to compile TypeScript:
+[96msrc/mqtt/mqtt.controller.ts[0m:[93m31[0m:[93m13[0m - [91merror[0m[90m TS1109: [0mExpression expected.
+
+[7m31[0m         if ()
+[7m  [0m [91m            ~[0m
+[96msrc/mqtt/mqtt.controller.ts[0m:[93m32[0m:[93m5[0m - [91merror[0m[90m TS1109: [0mExpression expected.
+
+[7m32[0m     }
+[7m  [0m [91m    ~[0m
+[96msrc/mqtt/mqtt.controller.ts[0m:[93m34[0m:[93m3[0m - [91merror[0m[90m TS1005: [0m',' expected.
+
+[7m34[0m   }
+[7m  [0m [91m  ~[0m
+[96msrc/mqtt/mqtt.controller.ts[0m:[93m36[0m:[93m1[0m - [91merror[0m[90m TS1005: [0m'}' expected.
+
+[7m36[0m 
+[7m  [0m [91m[0m
+
+    at createTSError (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:859:12)
+    at reportTSError (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:863:19)
+    at C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1379:34
+    at Object.compile (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1458:13)
+    at Module.m._compile (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1617:30)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1613:10)
+    at Object.require.extensions.<computed> [as .ts] (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1621:12)
+    at Module.load (node:internal/modules/cjs/loader:1275:32)
+    at Function.Module._load (node:internal/modules/cjs/loader:1096:12)
+    at Module.require (node:internal/modules/cjs/loader:1298:19)
+2025-05-20 08:23:53 error: uncaughtException: ⨯ Unable to compile TypeScript:
+[96msrc/mqtt/mqtt.controller.ts[0m:[93m32[0m:[93m5[0m - [91merror[0m[90m TS1109: [0mExpression expected.
+
+[7m32[0m     }
+[7m  [0m [91m    ~[0m
+[96msrc/mqtt/mqtt.controller.ts[0m:[93m34[0m:[93m3[0m - [91merror[0m[90m TS1005: [0m',' expected.
+
+[7m34[0m   }
+[7m  [0m [91m  ~[0m
+[96msrc/mqtt/mqtt.controller.ts[0m:[93m36[0m:[93m1[0m - [91merror[0m[90m TS1005: [0m'}' expected.
+
+[7m36[0m 
+[7m  [0m [91m[0m
+
+TSError: ⨯ Unable to compile TypeScript:
+[96msrc/mqtt/mqtt.controller.ts[0m:[93m32[0m:[93m5[0m - [91merror[0m[90m TS1109: [0mExpression expected.
+
+[7m32[0m     }
+[7m  [0m [91m    ~[0m
+[96msrc/mqtt/mqtt.controller.ts[0m:[93m34[0m:[93m3[0m - [91merror[0m[90m TS1005: [0m',' expected.
+
+[7m34[0m   }
+[7m  [0m [91m  ~[0m
+[96msrc/mqtt/mqtt.controller.ts[0m:[93m36[0m:[93m1[0m - [91merror[0m[90m TS1005: [0m'}' expected.
+
+[7m36[0m 
+[7m  [0m [91m[0m
+
+    at createTSError (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:859:12)
+    at reportTSError (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:863:19)
+    at C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1379:34
+    at Object.compile (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1458:13)
+    at Module.m._compile (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1617:30)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1613:10)
+    at Object.require.extensions.<computed> [as .ts] (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1621:12)
+    at Module.load (node:internal/modules/cjs/loader:1275:32)
+    at Function.Module._load (node:internal/modules/cjs/loader:1096:12)
+    at Module.require (node:internal/modules/cjs/loader:1298:19)
+2025-05-20 08:23:55 error: uncaughtException: ⨯ Unable to compile TypeScript:
+[96msrc/mqtt/mqtt.controller.ts[0m:[93m36[0m:[93m3[0m - [91merror[0m[90m TS1005: [0m',' expected.
+
+[7m36[0m   }
+[7m  [0m [91m  ~[0m
+[96msrc/mqtt/mqtt.controller.ts[0m:[93m38[0m:[93m1[0m - [91merror[0m[90m TS1005: [0m'}' expected.
+
+[7m38[0m 
+[7m  [0m [91m[0m
+
+TSError: ⨯ Unable to compile TypeScript:
+[96msrc/mqtt/mqtt.controller.ts[0m:[93m36[0m:[93m3[0m - [91merror[0m[90m TS1005: [0m',' expected.
+
+[7m36[0m   }
+[7m  [0m [91m  ~[0m
+[96msrc/mqtt/mqtt.controller.ts[0m:[93m38[0m:[93m1[0m - [91merror[0m[90m TS1005: [0m'}' expected.
+
+[7m38[0m 
+[7m  [0m [91m[0m
+
+    at createTSError (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:859:12)
+    at reportTSError (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:863:19)
+    at C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1379:34
+    at Object.compile (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1458:13)
+    at Module.m._compile (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1617:30)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1613:10)
+    at Object.require.extensions.<computed> [as .ts] (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1621:12)
+    at Module.load (node:internal/modules/cjs/loader:1275:32)
+    at Function.Module._load (node:internal/modules/cjs/loader:1096:12)
+    at Module.require (node:internal/modules/cjs/loader:1298:19)
+2025-05-20 08:23:56 error: uncaughtException: ⨯ Unable to compile TypeScript:
+[96msrc/mqtt/mqtt.controller.ts[0m:[93m36[0m:[93m3[0m - [91merror[0m[90m TS1005: [0m',' expected.
+
+[7m36[0m   }
+[7m  [0m [91m  ~[0m
+[96msrc/mqtt/mqtt.controller.ts[0m:[93m38[0m:[93m1[0m - [91merror[0m[90m TS1005: [0m'}' expected.
+
+[7m38[0m 
+[7m  [0m [91m[0m
+
+TSError: ⨯ Unable to compile TypeScript:
+[96msrc/mqtt/mqtt.controller.ts[0m:[93m36[0m:[93m3[0m - [91merror[0m[90m TS1005: [0m',' expected.
+
+[7m36[0m   }
+[7m  [0m [91m  ~[0m
+[96msrc/mqtt/mqtt.controller.ts[0m:[93m38[0m:[93m1[0m - [91merror[0m[90m TS1005: [0m'}' expected.
+
+[7m38[0m 
+[7m  [0m [91m[0m
+
+    at createTSError (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:859:12)
+    at reportTSError (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:863:19)
+    at C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1379:34
+    at Object.compile (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1458:13)
+    at Module.m._compile (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1617:30)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1613:10)
+    at Object.require.extensions.<computed> [as .ts] (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1621:12)
+    at Module.load (node:internal/modules/cjs/loader:1275:32)
+    at Function.Module._load (node:internal/modules/cjs/loader:1096:12)
+    at Module.require (node:internal/modules/cjs/loader:1298:19)
+2025-05-20 08:24:02 error: uncaughtException: ⨯ Unable to compile TypeScript:
+[96msrc/mqtt/mqtt.controller.ts[0m:[93m32[0m:[93m26[0m - [91merror[0m[90m TS1002: [0mUnterminated string literal.
+
+[7m32[0m           console.log(');
+[7m  [0m [91m                         [0m
+[96msrc/mqtt/mqtt.controller.ts[0m:[93m33[0m:[93m9[0m - [91merror[0m[90m TS1005: [0m',' expected.
+
+[7m33[0m         }
+[7m  [0m [91m        ~[0m
+[96msrc/mqtt/mqtt.controller.ts[0m:[93m36[0m:[93m3[0m - [91merror[0m[90m TS1005: [0m',' expected.
+
+[7m36[0m   }
+[7m  [0m [91m  ~[0m
+[96msrc/mqtt/mqtt.controller.ts[0m:[93m38[0m:[93m1[0m - [91merror[0m[90m TS1005: [0m'}' expected.
+
+[7m38[0m 
+[7m  [0m [91m[0m
+
+TSError: ⨯ Unable to compile TypeScript:
+[96msrc/mqtt/mqtt.controller.ts[0m:[93m32[0m:[93m26[0m - [91merror[0m[90m TS1002: [0mUnterminated string literal.
+
+[7m32[0m           console.log(');
+[7m  [0m [91m                         [0m
+[96msrc/mqtt/mqtt.controller.ts[0m:[93m33[0m:[93m9[0m - [91merror[0m[90m TS1005: [0m',' expected.
+
+[7m33[0m         }
+[7m  [0m [91m        ~[0m
+[96msrc/mqtt/mqtt.controller.ts[0m:[93m36[0m:[93m3[0m - [91merror[0m[90m TS1005: [0m',' expected.
+
+[7m36[0m   }
+[7m  [0m [91m  ~[0m
+[96msrc/mqtt/mqtt.controller.ts[0m:[93m38[0m:[93m1[0m - [91merror[0m[90m TS1005: [0m'}' expected.
+
+[7m38[0m 
+[7m  [0m [91m[0m
+
+    at createTSError (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:859:12)
+    at reportTSError (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:863:19)
+    at C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1379:34
+    at Object.compile (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1458:13)
+    at Module.m._compile (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1617:30)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1613:10)
+    at Object.require.extensions.<computed> [as .ts] (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1621:12)
+    at Module.load (node:internal/modules/cjs/loader:1275:32)
+    at Function.Module._load (node:internal/modules/cjs/loader:1096:12)
+    at Module.require (node:internal/modules/cjs/loader:1298:19)
+2025-05-20 08:24:04 error: uncaughtException: ⨯ Unable to compile TypeScript:
+[96msrc/mqtt/mqtt.controller.ts[0m:[93m36[0m:[93m3[0m - [91merror[0m[90m TS1005: [0m',' expected.
+
+[7m36[0m   }
+[7m  [0m [91m  ~[0m
+[96msrc/mqtt/mqtt.controller.ts[0m:[93m38[0m:[93m1[0m - [91merror[0m[90m TS1005: [0m'}' expected.
+
+[7m38[0m 
+[7m  [0m [91m[0m
+
+TSError: ⨯ Unable to compile TypeScript:
+[96msrc/mqtt/mqtt.controller.ts[0m:[93m36[0m:[93m3[0m - [91merror[0m[90m TS1005: [0m',' expected.
+
+[7m36[0m   }
+[7m  [0m [91m  ~[0m
+[96msrc/mqtt/mqtt.controller.ts[0m:[93m38[0m:[93m1[0m - [91merror[0m[90m TS1005: [0m'}' expected.
+
+[7m38[0m 
+[7m  [0m [91m[0m
+
+    at createTSError (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:859:12)
+    at reportTSError (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:863:19)
+    at C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1379:34
+    at Object.compile (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1458:13)
+    at Module.m._compile (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1617:30)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1613:10)
+    at Object.require.extensions.<computed> [as .ts] (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1621:12)
+    at Module.load (node:internal/modules/cjs/loader:1275:32)
+    at Function.Module._load (node:internal/modules/cjs/loader:1096:12)
+    at Module.require (node:internal/modules/cjs/loader:1298:19)
+2025-05-20 08:24:06 error: uncaughtException: ⨯ Unable to compile TypeScript:
+[96msrc/mqtt/mqtt.controller.ts[0m:[93m36[0m:[93m3[0m - [91merror[0m[90m TS1005: [0m',' expected.
+
+[7m36[0m   }
+[7m  [0m [91m  ~[0m
+[96msrc/mqtt/mqtt.controller.ts[0m:[93m38[0m:[93m1[0m - [91merror[0m[90m TS1005: [0m'}' expected.
+
+[7m38[0m 
+[7m  [0m [91m[0m
+
+TSError: ⨯ Unable to compile TypeScript:
+[96msrc/mqtt/mqtt.controller.ts[0m:[93m36[0m:[93m3[0m - [91merror[0m[90m TS1005: [0m',' expected.
+
+[7m36[0m   }
+[7m  [0m [91m  ~[0m
+[96msrc/mqtt/mqtt.controller.ts[0m:[93m38[0m:[93m1[0m - [91merror[0m[90m TS1005: [0m'}' expected.
+
+[7m38[0m 
+[7m  [0m [91m[0m
+
+    at createTSError (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:859:12)
+    at reportTSError (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:863:19)
+    at C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1379:34
+    at Object.compile (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1458:13)
+    at Module.m._compile (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1617:30)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1613:10)
+    at Object.require.extensions.<computed> [as .ts] (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1621:12)
+    at Module.load (node:internal/modules/cjs/loader:1275:32)
+    at Function.Module._load (node:internal/modules/cjs/loader:1096:12)
+    at Module.require (node:internal/modules/cjs/loader:1298:19)
+2025-05-20 08:24:07 error: uncaughtException: ⨯ Unable to compile TypeScript:
+[96msrc/mqtt/mqtt.controller.ts[0m:[93m36[0m:[93m3[0m - [91merror[0m[90m TS1005: [0m',' expected.
+
+[7m36[0m   }
+[7m  [0m [91m  ~[0m
+[96msrc/mqtt/mqtt.controller.ts[0m:[93m38[0m:[93m1[0m - [91merror[0m[90m TS1005: [0m'}' expected.
+
+[7m38[0m 
+[7m  [0m [91m[0m
+
+TSError: ⨯ Unable to compile TypeScript:
+[96msrc/mqtt/mqtt.controller.ts[0m:[93m36[0m:[93m3[0m - [91merror[0m[90m TS1005: [0m',' expected.
+
+[7m36[0m   }
+[7m  [0m [91m  ~[0m
+[96msrc/mqtt/mqtt.controller.ts[0m:[93m38[0m:[93m1[0m - [91merror[0m[90m TS1005: [0m'}' expected.
+
+[7m38[0m 
+[7m  [0m [91m[0m
+
+    at createTSError (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:859:12)
+    at reportTSError (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:863:19)
+    at C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1379:34
+    at Object.compile (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1458:13)
+    at Module.m._compile (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1617:30)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1613:10)
+    at Object.require.extensions.<computed> [as .ts] (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1621:12)
+    at Module.load (node:internal/modules/cjs/loader:1275:32)
+    at Function.Module._load (node:internal/modules/cjs/loader:1096:12)
+    at Module.require (node:internal/modules/cjs/loader:1298:19)
+2025-05-20 08:24:09 error: uncaughtException: ⨯ Unable to compile TypeScript:
+[96msrc/mqtt/mqtt.controller.ts[0m:[93m36[0m:[93m3[0m - [91merror[0m[90m TS1005: [0m',' expected.
+
+[7m36[0m   }
+[7m  [0m [91m  ~[0m
+[96msrc/mqtt/mqtt.controller.ts[0m:[93m38[0m:[93m1[0m - [91merror[0m[90m TS1005: [0m'}' expected.
+
+[7m38[0m 
+[7m  [0m [91m[0m
+
+TSError: ⨯ Unable to compile TypeScript:
+[96msrc/mqtt/mqtt.controller.ts[0m:[93m36[0m:[93m3[0m - [91merror[0m[90m TS1005: [0m',' expected.
+
+[7m36[0m   }
+[7m  [0m [91m  ~[0m
+[96msrc/mqtt/mqtt.controller.ts[0m:[93m38[0m:[93m1[0m - [91merror[0m[90m TS1005: [0m'}' expected.
+
+[7m38[0m 
+[7m  [0m [91m[0m
+
+    at createTSError (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:859:12)
+    at reportTSError (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:863:19)
+    at C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1379:34
+    at Object.compile (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1458:13)
+    at Module.m._compile (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1617:30)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1613:10)
+    at Object.require.extensions.<computed> [as .ts] (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1621:12)
+    at Module.load (node:internal/modules/cjs/loader:1275:32)
+    at Function.Module._load (node:internal/modules/cjs/loader:1096:12)
+    at Module.require (node:internal/modules/cjs/loader:1298:19)
+2025-05-20 08:24:21 error: uncaughtException: ⨯ Unable to compile TypeScript:
+[96msrc/mqtt/mqtt.controller.ts[0m:[93m38[0m:[93m1[0m - [91merror[0m[90m TS1160: [0mUnterminated template literal.
+
+[7m38[0m 
+[7m  [0m [91m[0m
+
+TSError: ⨯ Unable to compile TypeScript:
+[96msrc/mqtt/mqtt.controller.ts[0m:[93m38[0m:[93m1[0m - [91merror[0m[90m TS1160: [0mUnterminated template literal.
+
+[7m38[0m 
+[7m  [0m [91m[0m
+
+    at createTSError (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:859:12)
+    at reportTSError (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:863:19)
+    at C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1379:34
+    at Object.compile (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1458:13)
+    at Module.m._compile (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1617:30)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1613:10)
+    at Object.require.extensions.<computed> [as .ts] (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1621:12)
+    at Module.load (node:internal/modules/cjs/loader:1275:32)
+    at Function.Module._load (node:internal/modules/cjs/loader:1096:12)
+    at Module.require (node:internal/modules/cjs/loader:1298:19)
+2025-05-20 08:24:23 error: uncaughtException: ⨯ Unable to compile TypeScript:
+[96msrc/mqtt/mqtt.controller.ts[0m:[93m38[0m:[93m1[0m - [91merror[0m[90m TS1160: [0mUnterminated template literal.
+
+[7m38[0m 
+[7m  [0m [91m[0m
+
+TSError: ⨯ Unable to compile TypeScript:
+[96msrc/mqtt/mqtt.controller.ts[0m:[93m38[0m:[93m1[0m - [91merror[0m[90m TS1160: [0mUnterminated template literal.
+
+[7m38[0m 
+[7m  [0m [91m[0m
+
+    at createTSError (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:859:12)
+    at reportTSError (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:863:19)
+    at C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1379:34
+    at Object.compile (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1458:13)
+    at Module.m._compile (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1617:30)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1613:10)
+    at Object.require.extensions.<computed> [as .ts] (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1621:12)
+    at Module.load (node:internal/modules/cjs/loader:1275:32)
+    at Function.Module._load (node:internal/modules/cjs/loader:1096:12)
+    at Module.require (node:internal/modules/cjs/loader:1298:19)
+2025-05-20 08:24:26 error: uncaughtException: ⨯ Unable to compile TypeScript:
+[96msrc/mqtt/mqtt.controller.ts[0m:[93m38[0m:[93m1[0m - [91merror[0m[90m TS1160: [0mUnterminated template literal.
+
+[7m38[0m 
+[7m  [0m [91m[0m
+
+TSError: ⨯ Unable to compile TypeScript:
+[96msrc/mqtt/mqtt.controller.ts[0m:[93m38[0m:[93m1[0m - [91merror[0m[90m TS1160: [0mUnterminated template literal.
+
+[7m38[0m 
+[7m  [0m [91m[0m
+
+    at createTSError (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:859:12)
+    at reportTSError (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:863:19)
+    at C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1379:34
+    at Object.compile (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1458:13)
+    at Module.m._compile (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1617:30)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1613:10)
+    at Object.require.extensions.<computed> [as .ts] (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1621:12)
+    at Module.load (node:internal/modules/cjs/loader:1275:32)
+    at Function.Module._load (node:internal/modules/cjs/loader:1096:12)
+    at Module.require (node:internal/modules/cjs/loader:1298:19)
+2025-05-20 08:24:31 error: uncaughtException: ⨯ Unable to compile TypeScript:
+[96msrc/mqtt/mqtt.controller.ts[0m:[93m36[0m:[93m3[0m - [91merror[0m[90m TS1005: [0m',' expected.
+
+[7m36[0m   }
+[7m  [0m [91m  ~[0m
+[96msrc/mqtt/mqtt.controller.ts[0m:[93m38[0m:[93m1[0m - [91merror[0m[90m TS1005: [0m'}' expected.
+
+[7m38[0m 
+[7m  [0m [91m[0m
+
+TSError: ⨯ Unable to compile TypeScript:
+[96msrc/mqtt/mqtt.controller.ts[0m:[93m36[0m:[93m3[0m - [91merror[0m[90m TS1005: [0m',' expected.
+
+[7m36[0m   }
+[7m  [0m [91m  ~[0m
+[96msrc/mqtt/mqtt.controller.ts[0m:[93m38[0m:[93m1[0m - [91merror[0m[90m TS1005: [0m'}' expected.
+
+[7m38[0m 
+[7m  [0m [91m[0m
+
+    at createTSError (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:859:12)
+    at reportTSError (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:863:19)
+    at C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1379:34
+    at Object.compile (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1458:13)
+    at Module.m._compile (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1617:30)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1613:10)
+    at Object.require.extensions.<computed> [as .ts] (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1621:12)
+    at Module.load (node:internal/modules/cjs/loader:1275:32)
+    at Function.Module._load (node:internal/modules/cjs/loader:1096:12)
+    at Module.require (node:internal/modules/cjs/loader:1298:19)
+2025-05-20 08:24:37 error: uncaughtException: ⨯ Unable to compile TypeScript:
+[96msrc/mqtt/mqtt.controller.ts[0m:[93m36[0m:[93m3[0m - [91merror[0m[90m TS1005: [0m',' expected.
+
+[7m36[0m   }
+[7m  [0m [91m  ~[0m
+[96msrc/mqtt/mqtt.controller.ts[0m:[93m38[0m:[93m1[0m - [91merror[0m[90m TS1005: [0m'}' expected.
+
+[7m38[0m 
+[7m  [0m [91m[0m
+
+TSError: ⨯ Unable to compile TypeScript:
+[96msrc/mqtt/mqtt.controller.ts[0m:[93m36[0m:[93m3[0m - [91merror[0m[90m TS1005: [0m',' expected.
+
+[7m36[0m   }
+[7m  [0m [91m  ~[0m
+[96msrc/mqtt/mqtt.controller.ts[0m:[93m38[0m:[93m1[0m - [91merror[0m[90m TS1005: [0m'}' expected.
+
+[7m38[0m 
+[7m  [0m [91m[0m
+
+    at createTSError (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:859:12)
+    at reportTSError (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:863:19)
+    at C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1379:34
+    at Object.compile (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1458:13)
+    at Module.m._compile (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1617:30)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1613:10)
+    at Object.require.extensions.<computed> [as .ts] (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1621:12)
+    at Module.load (node:internal/modules/cjs/loader:1275:32)
+    at Function.Module._load (node:internal/modules/cjs/loader:1096:12)
+    at Module.require (node:internal/modules/cjs/loader:1298:19)
+2025-05-20 08:24:39 error: uncaughtException: ⨯ Unable to compile TypeScript:
+[96msrc/mqtt/mqtt.controller.ts[0m:[93m36[0m:[93m3[0m - [91merror[0m[90m TS1005: [0m',' expected.
+
+[7m36[0m   }
+[7m  [0m [91m  ~[0m
+[96msrc/mqtt/mqtt.controller.ts[0m:[93m38[0m:[93m1[0m - [91merror[0m[90m TS1005: [0m'}' expected.
+
+[7m38[0m 
+[7m  [0m [91m[0m
+
+TSError: ⨯ Unable to compile TypeScript:
+[96msrc/mqtt/mqtt.controller.ts[0m:[93m36[0m:[93m3[0m - [91merror[0m[90m TS1005: [0m',' expected.
+
+[7m36[0m   }
+[7m  [0m [91m  ~[0m
+[96msrc/mqtt/mqtt.controller.ts[0m:[93m38[0m:[93m1[0m - [91merror[0m[90m TS1005: [0m'}' expected.
+
+[7m38[0m 
+[7m  [0m [91m[0m
+
+    at createTSError (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:859:12)
+    at reportTSError (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:863:19)
+    at C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1379:34
+    at Object.compile (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1458:13)
+    at Module.m._compile (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1617:30)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1613:10)
+    at Object.require.extensions.<computed> [as .ts] (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1621:12)
+    at Module.load (node:internal/modules/cjs/loader:1275:32)
+    at Function.Module._load (node:internal/modules/cjs/loader:1096:12)
+    at Module.require (node:internal/modules/cjs/loader:1298:19)
+2025-05-20 08:24:40 error: uncaughtException: ⨯ Unable to compile TypeScript:
+[96msrc/mqtt/mqtt.controller.ts[0m:[93m36[0m:[93m3[0m - [91merror[0m[90m TS1005: [0m',' expected.
+
+[7m36[0m   }
+[7m  [0m [91m  ~[0m
+[96msrc/mqtt/mqtt.controller.ts[0m:[93m38[0m:[93m1[0m - [91merror[0m[90m TS1005: [0m'}' expected.
+
+[7m38[0m 
+[7m  [0m [91m[0m
+
+TSError: ⨯ Unable to compile TypeScript:
+[96msrc/mqtt/mqtt.controller.ts[0m:[93m36[0m:[93m3[0m - [91merror[0m[90m TS1005: [0m',' expected.
+
+[7m36[0m   }
+[7m  [0m [91m  ~[0m
+[96msrc/mqtt/mqtt.controller.ts[0m:[93m38[0m:[93m1[0m - [91merror[0m[90m TS1005: [0m'}' expected.
+
+[7m38[0m 
+[7m  [0m [91m[0m
+
+    at createTSError (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:859:12)
+    at reportTSError (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:863:19)
+    at C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1379:34
+    at Object.compile (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1458:13)
+    at Module.m._compile (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1617:30)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1613:10)
+    at Object.require.extensions.<computed> [as .ts] (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1621:12)
+    at Module.load (node:internal/modules/cjs/loader:1275:32)
+    at Function.Module._load (node:internal/modules/cjs/loader:1096:12)
+    at Module.require (node:internal/modules/cjs/loader:1298:19)
+2025-05-20 08:24:45 error: uncaughtException: ⨯ Unable to compile TypeScript:
+[96msrc/mqtt/mqtt.controller.ts[0m:[93m36[0m:[93m3[0m - [91merror[0m[90m TS1005: [0m',' expected.
+
+[7m36[0m   }
+[7m  [0m [91m  ~[0m
+[96msrc/mqtt/mqtt.controller.ts[0m:[93m38[0m:[93m1[0m - [91merror[0m[90m TS1005: [0m'}' expected.
+
+[7m38[0m 
+[7m  [0m [91m[0m
+
+TSError: ⨯ Unable to compile TypeScript:
+[96msrc/mqtt/mqtt.controller.ts[0m:[93m36[0m:[93m3[0m - [91merror[0m[90m TS1005: [0m',' expected.
+
+[7m36[0m   }
+[7m  [0m [91m  ~[0m
+[96msrc/mqtt/mqtt.controller.ts[0m:[93m38[0m:[93m1[0m - [91merror[0m[90m TS1005: [0m'}' expected.
+
+[7m38[0m 
+[7m  [0m [91m[0m
+
+    at createTSError (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:859:12)
+    at reportTSError (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:863:19)
+    at C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1379:34
+    at Object.compile (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1458:13)
+    at Module.m._compile (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1617:30)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1613:10)
+    at Object.require.extensions.<computed> [as .ts] (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1621:12)
+    at Module.load (node:internal/modules/cjs/loader:1275:32)
+    at Function.Module._load (node:internal/modules/cjs/loader:1096:12)
+    at Module.require (node:internal/modules/cjs/loader:1298:19)
+2025-05-20 08:24:46 error: uncaughtException: ⨯ Unable to compile TypeScript:
+[96msrc/mqtt/mqtt.controller.ts[0m:[93m37[0m:[93m1[0m - [91merror[0m[90m TS1005: [0m',' expected.
+
+[7m37[0m }
+[7m  [0m [91m~[0m
+[96msrc/mqtt/mqtt.controller.ts[0m:[93m38[0m:[93m1[0m - [91merror[0m[90m TS1005: [0m'}' expected.
+
+[7m38[0m 
+[7m  [0m [91m[0m
+
+  [96msrc/mqtt/mqtt.controller.ts[0m:[93m27[0m:[93m23[0m
+    [7m27[0m   private onConected(){
+    [7m  [0m [96m                      ~[0m
+    The parser expected to find a '}' to match the '{' token here.
+
+TSError: ⨯ Unable to compile TypeScript:
+[96msrc/mqtt/mqtt.controller.ts[0m:[93m37[0m:[93m1[0m - [91merror[0m[90m TS1005: [0m',' expected.
+
+[7m37[0m }
+[7m  [0m [91m~[0m
+[96msrc/mqtt/mqtt.controller.ts[0m:[93m38[0m:[93m1[0m - [91merror[0m[90m TS1005: [0m'}' expected.
+
+[7m38[0m 
+[7m  [0m [91m[0m
+
+  [96msrc/mqtt/mqtt.controller.ts[0m:[93m27[0m:[93m23[0m
+    [7m27[0m   private onConected(){
+    [7m  [0m [96m                      ~[0m
+    The parser expected to find a '}' to match the '{' token here.
+
+    at createTSError (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:859:12)
+    at reportTSError (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:863:19)
+    at C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1379:34
+    at Object.compile (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1458:13)
+    at Module.m._compile (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1617:30)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1613:10)
+    at Object.require.extensions.<computed> [as .ts] (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1621:12)
+    at Module.load (node:internal/modules/cjs/loader:1275:32)
+    at Function.Module._load (node:internal/modules/cjs/loader:1096:12)
+    at Module.require (node:internal/modules/cjs/loader:1298:19)
+2025-05-20 08:24:53 error: uncaughtException: ⨯ Unable to compile TypeScript:
+[96msrc/mqtt/mqtt.controller.ts[0m:[93m38[0m:[93m1[0m - [91merror[0m[90m TS1005: [0m',' expected.
+
+[7m38[0m }
+[7m  [0m [91m~[0m
+[96msrc/mqtt/mqtt.controller.ts[0m:[93m39[0m:[93m1[0m - [91merror[0m[90m TS1005: [0m'}' expected.
+
+[7m39[0m 
+[7m  [0m [91m[0m
+
+  [96msrc/mqtt/mqtt.controller.ts[0m:[93m27[0m:[93m23[0m
+    [7m27[0m   private onConected(){
+    [7m  [0m [96m                      ~[0m
+    The parser expected to find a '}' to match the '{' token here.
+
+TSError: ⨯ Unable to compile TypeScript:
+[96msrc/mqtt/mqtt.controller.ts[0m:[93m38[0m:[93m1[0m - [91merror[0m[90m TS1005: [0m',' expected.
+
+[7m38[0m }
+[7m  [0m [91m~[0m
+[96msrc/mqtt/mqtt.controller.ts[0m:[93m39[0m:[93m1[0m - [91merror[0m[90m TS1005: [0m'}' expected.
+
+[7m39[0m 
+[7m  [0m [91m[0m
+
+  [96msrc/mqtt/mqtt.controller.ts[0m:[93m27[0m:[93m23[0m
+    [7m27[0m   private onConected(){
+    [7m  [0m [96m                      ~[0m
+    The parser expected to find a '}' to match the '{' token here.
+
+    at createTSError (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:859:12)
+    at reportTSError (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:863:19)
+    at C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1379:34
+    at Object.compile (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1458:13)
+    at Module.m._compile (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1617:30)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1613:10)
+    at Object.require.extensions.<computed> [as .ts] (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1621:12)
+    at Module.load (node:internal/modules/cjs/loader:1275:32)
+    at Function.Module._load (node:internal/modules/cjs/loader:1096:12)
+    at Module.require (node:internal/modules/cjs/loader:1298:19)
+2025-05-20 08:24:55 error: uncaughtException: ⨯ Unable to compile TypeScript:
+[96msrc/mqtt/mqtt.controller.ts[0m:[93m38[0m:[93m3[0m - [91merror[0m[90m TS1005: [0m',' expected.
+
+[7m38[0m   }
+[7m  [0m [91m  ~[0m
+[96msrc/mqtt/mqtt.controller.ts[0m:[93m40[0m:[93m1[0m - [91merror[0m[90m TS1005: [0m'}' expected.
+
+[7m40[0m 
+[7m  [0m [91m[0m
+
+TSError: ⨯ Unable to compile TypeScript:
+[96msrc/mqtt/mqtt.controller.ts[0m:[93m38[0m:[93m3[0m - [91merror[0m[90m TS1005: [0m',' expected.
+
+[7m38[0m   }
+[7m  [0m [91m  ~[0m
+[96msrc/mqtt/mqtt.controller.ts[0m:[93m40[0m:[93m1[0m - [91merror[0m[90m TS1005: [0m'}' expected.
+
+[7m40[0m 
+[7m  [0m [91m[0m
+
+    at createTSError (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:859:12)
+    at reportTSError (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:863:19)
+    at C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1379:34
+    at Object.compile (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1458:13)
+    at Module.m._compile (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1617:30)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1613:10)
+    at Object.require.extensions.<computed> [as .ts] (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1621:12)
+    at Module.load (node:internal/modules/cjs/loader:1275:32)
+    at Function.Module._load (node:internal/modules/cjs/loader:1096:12)
+    at Module.require (node:internal/modules/cjs/loader:1298:19)
+2025-05-20 08:25:10 error: uncaughtException: ⨯ Unable to compile TypeScript:
+[96msrc/mqtt/mqtt.controller.ts[0m:[93m38[0m:[93m3[0m - [91merror[0m[90m TS1005: [0m',' expected.
+
+[7m38[0m   }
+[7m  [0m [91m  ~[0m
+[96msrc/mqtt/mqtt.controller.ts[0m:[93m40[0m:[93m1[0m - [91merror[0m[90m TS1005: [0m'}' expected.
+
+[7m40[0m 
+[7m  [0m [91m[0m
+
+TSError: ⨯ Unable to compile TypeScript:
+[96msrc/mqtt/mqtt.controller.ts[0m:[93m38[0m:[93m3[0m - [91merror[0m[90m TS1005: [0m',' expected.
+
+[7m38[0m   }
+[7m  [0m [91m  ~[0m
+[96msrc/mqtt/mqtt.controller.ts[0m:[93m40[0m:[93m1[0m - [91merror[0m[90m TS1005: [0m'}' expected.
+
+[7m40[0m 
+[7m  [0m [91m[0m
+
+    at createTSError (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:859:12)
+    at reportTSError (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:863:19)
+    at C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1379:34
+    at Object.compile (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1458:13)
+    at Module.m._compile (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1617:30)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1613:10)
+    at Object.require.extensions.<computed> [as .ts] (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1621:12)
+    at Module.load (node:internal/modules/cjs/loader:1275:32)
+    at Function.Module._load (node:internal/modules/cjs/loader:1096:12)
+    at Module.require (node:internal/modules/cjs/loader:1298:19)
+2025-05-20 08:25:48 error: uncaughtException: ⨯ Unable to compile TypeScript:
+[96msrc/mqtt/mqtt.controller.ts[0m:[93m40[0m:[93m1[0m - [91merror[0m[90m TS1005: [0m'}' expected.
+
+[7m40[0m 
+[7m  [0m [91m[0m
+
+TSError: ⨯ Unable to compile TypeScript:
+[96msrc/mqtt/mqtt.controller.ts[0m:[93m40[0m:[93m1[0m - [91merror[0m[90m TS1005: [0m'}' expected.
+
+[7m40[0m 
+[7m  [0m [91m[0m
+
+    at createTSError (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:859:12)
+    at reportTSError (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:863:19)
+    at C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1379:34
+    at Object.compile (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1458:13)
+    at Module.m._compile (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1617:30)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1613:10)
+    at Object.require.extensions.<computed> [as .ts] (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1621:12)
+    at Module.load (node:internal/modules/cjs/loader:1275:32)
+    at Function.Module._load (node:internal/modules/cjs/loader:1096:12)
+    at Module.require (node:internal/modules/cjs/loader:1298:19)
+2025-05-20 08:27:09 error: uncaughtException: ⨯ Unable to compile TypeScript:
+[96msrc/mqtt/mqtt.controller.ts[0m:[93m22[0m:[93m34[0m - [91merror[0m[90m TS1003: [0mIdentifier expected.
+
+[7m22[0m       console.log(topic, message.)
+[7m  [0m [91m                                 ~[0m
+
+TSError: ⨯ Unable to compile TypeScript:
+[96msrc/mqtt/mqtt.controller.ts[0m:[93m22[0m:[93m34[0m - [91merror[0m[90m TS1003: [0mIdentifier expected.
+
+[7m22[0m       console.log(topic, message.)
+[7m  [0m [91m                                 ~[0m
+
+    at createTSError (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:859:12)
+    at reportTSError (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:863:19)
+    at C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1379:34
+    at Object.compile (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1458:13)
+    at Module.m._compile (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1617:30)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1613:10)
+    at Object.require.extensions.<computed> [as .ts] (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1621:12)
+    at Module.load (node:internal/modules/cjs/loader:1275:32)
+    at Function.Module._load (node:internal/modules/cjs/loader:1096:12)
+    at Module.require (node:internal/modules/cjs/loader:1298:19)
+2025-05-20 08:35:52 error: uncaughtException: ⨯ Unable to compile TypeScript:
+[96msrc/mqtt/mqtt.controller.ts[0m:[93m15[0m:[93m53[0m - [91merror[0m[90m TS1005: [0m',' expected.
+
+[7m15[0m     this.client = connect(MQTT_BROKER, {username: ""MQTT_USER"", password: MQTT_PASS})
+[7m  [0m [91m                                                    ~~~~~~~~~[0m
+[96msrc/mqtt/mqtt.controller.ts[0m:[93m15[0m:[93m62[0m - [91merror[0m[90m TS1005: [0m',' expected.
+
+[7m15[0m     this.client = connect(MQTT_BROKER, {username: ""MQTT_USER"", password: MQTT_PASS})
+[7m  [0m [91m                                                             ~~[0m
+[96msrc/mqtt/mqtt.controller.ts[0m:[93m15[0m:[93m64[0m - [91merror[0m[90m TS1005: [0m':' expected.
+
+[7m15[0m     this.client = connect(MQTT_BROKER, {username: ""MQTT_USER"", password: MQTT_PASS})
+[7m  [0m [91m                                                               ~[0m
+
+TSError: ⨯ Unable to compile TypeScript:
+[96msrc/mqtt/mqtt.controller.ts[0m:[93m15[0m:[93m53[0m - [91merror[0m[90m TS1005: [0m',' expected.
+
+[7m15[0m     this.client = connect(MQTT_BROKER, {username: ""MQTT_USER"", password: MQTT_PASS})
+[7m  [0m [91m                                                    ~~~~~~~~~[0m
+[96msrc/mqtt/mqtt.controller.ts[0m:[93m15[0m:[93m62[0m - [91merror[0m[90m TS1005: [0m',' expected.
+
+[7m15[0m     this.client = connect(MQTT_BROKER, {username: ""MQTT_USER"", password: MQTT_PASS})
+[7m  [0m [91m                                                             ~~[0m
+[96msrc/mqtt/mqtt.controller.ts[0m:[93m15[0m:[93m64[0m - [91merror[0m[90m TS1005: [0m':' expected.
+
+[7m15[0m     this.client = connect(MQTT_BROKER, {username: ""MQTT_USER"", password: MQTT_PASS})
+[7m  [0m [91m                                                               ~[0m
+
+    at createTSError (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:859:12)
+    at reportTSError (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:863:19)
+    at C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1379:34
+    at Object.compile (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1458:13)
+    at Module.m._compile (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1617:30)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1613:10)
+    at Object.require.extensions.<computed> [as .ts] (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1621:12)
+    at Module.load (node:internal/modules/cjs/loader:1275:32)
+    at Function.Module._load (node:internal/modules/cjs/loader:1096:12)
+    at Module.require (node:internal/modules/cjs/loader:1298:19)
+2025-05-20 08:35:55 error: uncaughtException: ⨯ Unable to compile TypeScript:
+[96msrc/mqtt/mqtt.controller.ts[0m:[93m15[0m:[93m53[0m - [91merror[0m[90m TS1005: [0m',' expected.
+
+[7m15[0m     this.client = connect(MQTT_BROKER, {username: ""MQTT_USER, password: MQTT_PASS})
+[7m  [0m [91m                                                    ~~~~~~~~~[0m
+
+TSError: ⨯ Unable to compile TypeScript:
+[96msrc/mqtt/mqtt.controller.ts[0m:[93m15[0m:[93m53[0m - [91merror[0m[90m TS1005: [0m',' expected.
+
+[7m15[0m     this.client = connect(MQTT_BROKER, {username: ""MQTT_USER, password: MQTT_PASS})
+[7m  [0m [91m                                                    ~~~~~~~~~[0m
+
+    at createTSError (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:859:12)
+    at reportTSError (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:863:19)
+    at C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1379:34
+    at Object.compile (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1458:13)
+    at Module.m._compile (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1617:30)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1613:10)
+    at Object.require.extensions.<computed> [as .ts] (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1621:12)
+    at Module.load (node:internal/modules/cjs/loader:1275:32)
+    at Function.Module._load (node:internal/modules/cjs/loader:1096:12)
+    at Module.require (node:internal/modules/cjs/loader:1298:19)
+2025-05-20 08:50:26 error: uncaughtException: ⨯ Unable to compile TypeScript:
+[96msrc/mqtt/mqtt.controller.ts[0m:[93m42[0m:[93m1[0m - [91merror[0m[90m TS1005: [0m'}' expected.
+
+[7m42[0m 
+[7m  [0m [91m[0m
+
+TSError: ⨯ Unable to compile TypeScript:
+[96msrc/mqtt/mqtt.controller.ts[0m:[93m42[0m:[93m1[0m - [91merror[0m[90m TS1005: [0m'}' expected.
+
+[7m42[0m 
+[7m  [0m [91m[0m
+
+    at createTSError (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:859:12)
+    at reportTSError (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:863:19)
+    at C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1379:34
+    at Object.compile (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1458:13)
+    at Module.m._compile (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1617:30)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1613:10)
+    at Object.require.extensions.<computed> [as .ts] (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1621:12)
+    at Module.load (node:internal/modules/cjs/loader:1275:32)
+    at Function.Module._load (node:internal/modules/cjs/loader:1096:12)
+    at Module.require (node:internal/modules/cjs/loader:1298:19)
+2025-05-20 08:53:35 error: [GET] /api/v1/device >> StatusCode:: 401, Message:: Wrong authentication token
+2025-05-20 14:53:18 error: uncaughtException: Unexpected token ';'
+C:\backend-iot\backend-iot\src\mqtt\mqtt.controller.ts:39
+        const ;
+              ^
+
+SyntaxError: Unexpected token ';'
+    at wrapSafe (node:internal/modules/cjs/loader:1472:18)
+    at Module._compile (node:internal/modules/cjs/loader:1501:20)
+    at Module.m._compile (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1618:23)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1613:10)
+    at Object.require.extensions.<computed> [as .ts] (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1621:12)
+    at Module.load (node:internal/modules/cjs/loader:1275:32)
+    at Function.Module._load (node:internal/modules/cjs/loader:1096:12)
+    at Module.require (node:internal/modules/cjs/loader:1298:19)
+    at require (node:internal/modules/helpers:182:18)
+    at Object.<anonymous> (C:\backend-iot\backend-iot\src\app.ts:15:1)
+2025-05-20 14:53:21 error: uncaughtException: Missing initializer in const declaration
+C:\backend-iot\backend-iot\src\mqtt\mqtt.controller.ts:39
+        const topics;
+              ^^^^^^
+
+SyntaxError: Missing initializer in const declaration
+    at wrapSafe (node:internal/modules/cjs/loader:1472:18)
+    at Module._compile (node:internal/modules/cjs/loader:1501:20)
+    at Module.m._compile (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1618:23)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1613:10)
+    at Object.require.extensions.<computed> [as .ts] (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1621:12)
+    at Module.load (node:internal/modules/cjs/loader:1275:32)
+    at Function.Module._load (node:internal/modules/cjs/loader:1096:12)
+    at Module.require (node:internal/modules/cjs/loader:1298:19)
+    at require (node:internal/modules/helpers:182:18)
+    at Object.<anonymous> (C:\backend-iot\backend-iot\src\app.ts:15:1)
+2025-05-20 14:54:25 error: uncaughtException: c is not defined
+ReferenceError: c is not defined
+    at MqttController.onMessage (C:\backend-iot\backend-iot\src\mqtt\mqtt.controller.ts:42:4)
+    at MqttClient.<anonymous> (C:\backend-iot\backend-iot\src\mqtt\mqtt.controller.ts:23:12)
+    at MqttClient.emit (node:events:524:28)
+    at MqttClient.emit (node:domain:489:12)
+    at handlePublish (C:\backend-iot\backend-iot\node_modules\mqtt\src\lib\handlers\publish.ts:172:11)
+    at handle (C:\backend-iot\backend-iot\node_modules\mqtt\src\lib\handlers\index.ts:31:17)
+    at work (C:\backend-iot\backend-iot\node_modules\mqtt\src\lib\client.ts:783:17)
+    at Writable.writable._write (C:\backend-iot\backend-iot\node_modules\mqtt\src\lib\client.ts:807:4)
+    at writeOrBuffer (C:\backend-iot\backend-iot\node_modules\readable-stream\lib\internal\streams\writable.js:336:12)
+    at _write (C:\backend-iot\backend-iot\node_modules\readable-stream\lib\internal\streams\writable.js:285:10)
+2025-05-20 14:54:26 error: uncaughtException: Missing initializer in const declaration
+C:\backend-iot\backend-iot\src\mqtt\mqtt.controller.ts:40
+        const p;
+              ^
+
+SyntaxError: Missing initializer in const declaration
+    at wrapSafe (node:internal/modules/cjs/loader:1472:18)
+    at Module._compile (node:internal/modules/cjs/loader:1501:20)
+    at Module.m._compile (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1618:23)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1613:10)
+    at Object.require.extensions.<computed> [as .ts] (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1621:12)
+    at Module.load (node:internal/modules/cjs/loader:1275:32)
+    at Function.Module._load (node:internal/modules/cjs/loader:1096:12)
+    at Module.require (node:internal/modules/cjs/loader:1298:19)
+    at require (node:internal/modules/helpers:182:18)
+    at Object.<anonymous> (C:\backend-iot\backend-iot\src\app.ts:15:1)
+2025-05-20 14:54:40 error: uncaughtException: ⨯ Unable to compile TypeScript:
+[96msrc/mqtt/mqtt.controller.ts[0m:[93m46[0m:[93m2[0m - [91merror[0m[90m TS1005: [0m'(' expected.
+
+[7m46[0m  }
+[7m  [0m [91m ~[0m
+
+TSError: ⨯ Unable to compile TypeScript:
+[96msrc/mqtt/mqtt.controller.ts[0m:[93m46[0m:[93m2[0m - [91merror[0m[90m TS1005: [0m'(' expected.
+
+[7m46[0m  }
+[7m  [0m [91m ~[0m
+
+    at createTSError (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:859:12)
+    at reportTSError (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:863:19)
+    at C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1379:34
+    at Object.compile (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1458:13)
+    at Module.m._compile (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1617:30)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1613:10)
+    at Object.require.extensions.<computed> [as .ts] (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1621:12)
+    at Module.load (node:internal/modules/cjs/loader:1275:32)
+    at Function.Module._load (node:internal/modules/cjs/loader:1096:12)
+    at Module.require (node:internal/modules/cjs/loader:1298:19)
+2025-05-20 14:54:42 error: uncaughtException: ⨯ Unable to compile TypeScript:
+[96msrc/mqtt/mqtt.controller.ts[0m:[93m44[0m:[93m8[0m - [91merror[0m[90m TS1109: [0mExpression expected.
+
+[7m44[0m    if ()
+[7m  [0m [91m       ~[0m
+[96msrc/mqtt/mqtt.controller.ts[0m:[93m46[0m:[93m2[0m - [91merror[0m[90m TS1109: [0mExpression expected.
+
+[7m46[0m  }
+[7m  [0m [91m ~[0m
+
+TSError: ⨯ Unable to compile TypeScript:
+[96msrc/mqtt/mqtt.controller.ts[0m:[93m44[0m:[93m8[0m - [91merror[0m[90m TS1109: [0mExpression expected.
+
+[7m44[0m    if ()
+[7m  [0m [91m       ~[0m
+[96msrc/mqtt/mqtt.controller.ts[0m:[93m46[0m:[93m2[0m - [91merror[0m[90m TS1109: [0mExpression expected.
+
+[7m46[0m  }
+[7m  [0m [91m ~[0m
+
+    at createTSError (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:859:12)
+    at reportTSError (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:863:19)
+    at C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1379:34
+    at Object.compile (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1458:13)
+    at Module.m._compile (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1617:30)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1613:10)
+    at Object.require.extensions.<computed> [as .ts] (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1621:12)
+    at Module.load (node:internal/modules/cjs/loader:1275:32)
+    at Function.Module._load (node:internal/modules/cjs/loader:1096:12)
+    at Module.require (node:internal/modules/cjs/loader:1298:19)
+2025-05-20 14:54:44 error: uncaughtException: ⨯ Unable to compile TypeScript:
+[96msrc/mqtt/mqtt.controller.ts[0m:[93m46[0m:[93m2[0m - [91merror[0m[90m TS1109: [0mExpression expected.
+
+[7m46[0m  }
+[7m  [0m [91m ~[0m
+
+TSError: ⨯ Unable to compile TypeScript:
+[96msrc/mqtt/mqtt.controller.ts[0m:[93m46[0m:[93m2[0m - [91merror[0m[90m TS1109: [0mExpression expected.
+
+[7m46[0m  }
+[7m  [0m [91m ~[0m
+
+    at createTSError (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:859:12)
+    at reportTSError (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:863:19)
+    at C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1379:34
+    at Object.compile (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1458:13)
+    at Module.m._compile (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1617:30)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1613:10)
+    at Object.require.extensions.<computed> [as .ts] (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1621:12)
+    at Module.load (node:internal/modules/cjs/loader:1275:32)
+    at Function.Module._load (node:internal/modules/cjs/loader:1096:12)
+    at Module.require (node:internal/modules/cjs/loader:1298:19)
+2025-05-20 14:54:45 error: uncaughtException: ⨯ Unable to compile TypeScript:
+[96msrc/mqtt/mqtt.controller.ts[0m:[93m46[0m:[93m2[0m - [91merror[0m[90m TS1109: [0mExpression expected.
+
+[7m46[0m  }
+[7m  [0m [91m ~[0m
+
+TSError: ⨯ Unable to compile TypeScript:
+[96msrc/mqtt/mqtt.controller.ts[0m:[93m46[0m:[93m2[0m - [91merror[0m[90m TS1109: [0mExpression expected.
+
+[7m46[0m  }
+[7m  [0m [91m ~[0m
+
+    at createTSError (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:859:12)
+    at reportTSError (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:863:19)
+    at C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1379:34
+    at Object.compile (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1458:13)
+    at Module.m._compile (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1617:30)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1613:10)
+    at Object.require.extensions.<computed> [as .ts] (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1621:12)
+    at Module.load (node:internal/modules/cjs/loader:1275:32)
+    at Function.Module._load (node:internal/modules/cjs/loader:1096:12)
+    at Module.require (node:internal/modules/cjs/loader:1298:19)
+2025-05-20 14:54:47 error: uncaughtException: ⨯ Unable to compile TypeScript:
+[96msrc/mqtt/mqtt.controller.ts[0m:[93m46[0m:[93m2[0m - [91merror[0m[90m TS1109: [0mExpression expected.
+
+[7m46[0m  }
+[7m  [0m [91m ~[0m
+
+TSError: ⨯ Unable to compile TypeScript:
+[96msrc/mqtt/mqtt.controller.ts[0m:[93m46[0m:[93m2[0m - [91merror[0m[90m TS1109: [0mExpression expected.
+
+[7m46[0m  }
+[7m  [0m [91m ~[0m
+
+    at createTSError (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:859:12)
+    at reportTSError (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:863:19)
+    at C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1379:34
+    at Object.compile (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1458:13)
+    at Module.m._compile (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1617:30)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1613:10)
+    at Object.require.extensions.<computed> [as .ts] (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1621:12)
+    at Module.load (node:internal/modules/cjs/loader:1275:32)
+    at Function.Module._load (node:internal/modules/cjs/loader:1096:12)
+    at Module.require (node:internal/modules/cjs/loader:1298:19)
+2025-05-20 14:55:22 error: uncaughtException: Unexpected token ';'
+C:\backend-iot\backend-iot\src\mqtt\mqtt.controller.ts:41
+        const ;
+              ^
+
+SyntaxError: Unexpected token ';'
+    at wrapSafe (node:internal/modules/cjs/loader:1472:18)
+    at Module._compile (node:internal/modules/cjs/loader:1501:20)
+    at Module.m._compile (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1618:23)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1613:10)
+    at Object.require.extensions.<computed> [as .ts] (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1621:12)
+    at Module.load (node:internal/modules/cjs/loader:1275:32)
+    at Function.Module._load (node:internal/modules/cjs/loader:1096:12)
+    at Module.require (node:internal/modules/cjs/loader:1298:19)
+    at require (node:internal/modules/helpers:182:18)
+    at Object.<anonymous> (C:\backend-iot\backend-iot\src\app.ts:15:1)
+2025-05-20 14:55:24 error: uncaughtException: Missing initializer in const declaration
+C:\backend-iot\backend-iot\src\mqtt\mqtt.controller.ts:41
+        const dev;
+              ^^^
+
+SyntaxError: Missing initializer in const declaration
+    at wrapSafe (node:internal/modules/cjs/loader:1472:18)
+    at Module._compile (node:internal/modules/cjs/loader:1501:20)
+    at Module.m._compile (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1618:23)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1613:10)
+    at Object.require.extensions.<computed> [as .ts] (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1621:12)
+    at Module.load (node:internal/modules/cjs/loader:1275:32)
+    at Function.Module._load (node:internal/modules/cjs/loader:1096:12)
+    at Module.require (node:internal/modules/cjs/loader:1298:19)
+    at require (node:internal/modules/helpers:182:18)
+    at Object.<anonymous> (C:\backend-iot\backend-iot\src\app.ts:15:1)
+2025-05-20 14:55:26 error: uncaughtException: Missing initializer in const declaration
+C:\backend-iot\backend-iot\src\mqtt\mqtt.controller.ts:41
+        const device;
+              ^^^^^^
+
+SyntaxError: Missing initializer in const declaration
+    at wrapSafe (node:internal/modules/cjs/loader:1472:18)
+    at Module._compile (node:internal/modules/cjs/loader:1501:20)
+    at Module.m._compile (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1618:23)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1613:10)
+    at Object.require.extensions.<computed> [as .ts] (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1621:12)
+    at Module.load (node:internal/modules/cjs/loader:1275:32)
+    at Function.Module._load (node:internal/modules/cjs/loader:1096:12)
+    at Module.require (node:internal/modules/cjs/loader:1298:19)
+    at require (node:internal/modules/helpers:182:18)
+    at Object.<anonymous> (C:\backend-iot\backend-iot\src\app.ts:15:1)
+2025-05-20 14:55:27 error: uncaughtException: ⨯ Unable to compile TypeScript:
+[96msrc/mqtt/mqtt.controller.ts[0m:[93m45[0m:[93m7[0m - [91merror[0m[90m TS1005: [0m',' expected.
+
+[7m45[0m    if (topics[2] === 'out'){
+[7m  [0m [91m      ~[0m
+[96msrc/mqtt/mqtt.controller.ts[0m:[93m45[0m:[93m28[0m - [91merror[0m[90m TS1005: [0m';' expected.
+
+[7m45[0m    if (topics[2] === 'out'){
+[7m  [0m [91m                           ~[0m
+
+TSError: ⨯ Unable to compile TypeScript:
+[96msrc/mqtt/mqtt.controller.ts[0m:[93m45[0m:[93m7[0m - [91merror[0m[90m TS1005: [0m',' expected.
+
+[7m45[0m    if (topics[2] === 'out'){
+[7m  [0m [91m      ~[0m
+[96msrc/mqtt/mqtt.controller.ts[0m:[93m45[0m:[93m28[0m - [91merror[0m[90m TS1005: [0m';' expected.
+
+[7m45[0m    if (topics[2] === 'out'){
+[7m  [0m [91m                           ~[0m
+
+    at createTSError (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:859:12)
+    at reportTSError (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:863:19)
+    at C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1379:34
+    at Object.compile (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1458:13)
+    at Module.m._compile (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1617:30)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1613:10)
+    at Object.require.extensions.<computed> [as .ts] (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1621:12)
+    at Module.load (node:internal/modules/cjs/loader:1275:32)
+    at Function.Module._load (node:internal/modules/cjs/loader:1096:12)
+    at Module.require (node:internal/modules/cjs/loader:1298:19)
+2025-05-20 14:55:31 error: uncaughtException: Missing initializer in const declaration
+C:\backend-iot\backend-iot\src\mqtt\mqtt.controller.ts:41
+        const device;
+              ^^^^^^
+
+SyntaxError: Missing initializer in const declaration
+    at wrapSafe (node:internal/modules/cjs/loader:1472:18)
+    at Module._compile (node:internal/modules/cjs/loader:1501:20)
+    at Module.m._compile (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1618:23)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1613:10)
+    at Object.require.extensions.<computed> [as .ts] (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1621:12)
+    at Module.load (node:internal/modules/cjs/loader:1275:32)
+    at Function.Module._load (node:internal/modules/cjs/loader:1096:12)
+    at Module.require (node:internal/modules/cjs/loader:1298:19)
+    at require (node:internal/modules/helpers:182:18)
+    at Object.<anonymous> (C:\backend-iot\backend-iot\src\app.ts:15:1)
+2025-05-20 14:55:33 error: uncaughtException: ⨯ Unable to compile TypeScript:
+[96msrc/mqtt/mqtt.controller.ts[0m:[93m45[0m:[93m4[0m - [91merror[0m[90m TS1109: [0mExpression expected.
+
+[7m45[0m    if (topics[2] === 'out'){
+[7m  [0m [91m   ~~[0m
+
+TSError: ⨯ Unable to compile TypeScript:
+[96msrc/mqtt/mqtt.controller.ts[0m:[93m45[0m:[93m4[0m - [91merror[0m[90m TS1109: [0mExpression expected.
+
+[7m45[0m    if (topics[2] === 'out'){
+[7m  [0m [91m   ~~[0m
+
+    at createTSError (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:859:12)
+    at reportTSError (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:863:19)
+    at C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1379:34
+    at Object.compile (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1458:13)
+    at Module.m._compile (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1617:30)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1613:10)
+    at Object.require.extensions.<computed> [as .ts] (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1621:12)
+    at Module.load (node:internal/modules/cjs/loader:1275:32)
+    at Function.Module._load (node:internal/modules/cjs/loader:1096:12)
+    at Module.require (node:internal/modules/cjs/loader:1298:19)
+2025-05-20 14:55:38 error: uncaughtException: Device is not defined
+ReferenceError: Device is not defined
+    at MqttController.onMessage (C:\backend-iot\backend-iot\src\mqtt\mqtt.controller.ts:43:27)
+    at MqttClient.<anonymous> (C:\backend-iot\backend-iot\src\mqtt\mqtt.controller.ts:23:12)
+    at MqttClient.emit (node:events:524:28)
+    at MqttClient.emit (node:domain:489:12)
+    at handlePublish (C:\backend-iot\backend-iot\node_modules\mqtt\src\lib\handlers\publish.ts:172:11)
+    at handle (C:\backend-iot\backend-iot\node_modules\mqtt\src\lib\handlers\index.ts:31:17)
+    at work (C:\backend-iot\backend-iot\node_modules\mqtt\src\lib\client.ts:783:17)
+    at Writable.writable._write (C:\backend-iot\backend-iot\node_modules\mqtt\src\lib\client.ts:807:4)
+    at writeOrBuffer (C:\backend-iot\backend-iot\node_modules\readable-stream\lib\internal\streams\writable.js:336:12)
+    at _write (C:\backend-iot\backend-iot\node_modules\readable-stream\lib\internal\streams\writable.js:285:10)
+2025-05-20 14:55:53 error: uncaughtException: ⨯ Unable to compile TypeScript:
+[96msrc/mqtt/mqtt.controller.ts[0m:[93m44[0m:[93m57[0m - [91merror[0m[90m TS1109: [0mExpression expected.
+
+[7m44[0m    const device: Device = await DeviceModel.findOne({id:})
+[7m  [0m [91m                                                        ~[0m
+
+TSError: ⨯ Unable to compile TypeScript:
+[96msrc/mqtt/mqtt.controller.ts[0m:[93m44[0m:[93m57[0m - [91merror[0m[90m TS1109: [0mExpression expected.
+
+[7m44[0m    const device: Device = await DeviceModel.findOne({id:})
+[7m  [0m [91m                                                        ~[0m
+
+    at createTSError (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:859:12)
+    at reportTSError (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:863:19)
+    at C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1379:34
+    at Object.compile (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1458:13)
+    at Module.m._compile (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1617:30)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1613:10)
+    at Object.require.extensions.<computed> [as .ts] (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1621:12)
+    at Module.load (node:internal/modules/cjs/loader:1275:32)
+    at Function.Module._load (node:internal/modules/cjs/loader:1096:12)
+    at Module.require (node:internal/modules/cjs/loader:1298:19)
+2025-05-20 14:56:00 error: uncaughtException: Cast to string failed for value "{
+  device_id: 'c7bc0ff4-f506-40fd-92ba-465cfff0cd14',
+  all: true,
+  y01: false,
+  y02: false,
+  y03: false,
+  y04: false,
+  y05: false,
+  y06: false,
+  total_byte: 131072,
+  use_byte: 8192,
+  free_space: 122880,
+  free_heap: 171488,
+  cpu_temp: 0,
+  time_stamp: '2025-05-20T14:56:01',
+  rtc_installed: true
+}" (type Object) at path "id" for model "Device"
+CastError: Cast to string failed for value "{
+  device_id: 'c7bc0ff4-f506-40fd-92ba-465cfff0cd14',
+  all: true,
+  y01: false,
+  y02: false,
+  y03: false,
+  y04: false,
+  y05: false,
+  y06: false,
+  total_byte: 131072,
+  use_byte: 8192,
+  free_space: 122880,
+  free_heap: 171488,
+  cpu_temp: 0,
+  time_stamp: '2025-05-20T14:56:01',
+  rtc_installed: true
+}" (type Object) at path "id" for model "Device"
+    at model.Query.exec (C:\backend-iot\backend-iot\node_modules\mongoose\lib\query.js:4921:21)
+    at model.Query.Query.then (C:\backend-iot\backend-iot\node_modules\mongoose\lib\query.js:5020:15)
+    at processTicksAndRejections (node:internal/process/task_queues:95:5)
+2025-05-20 14:56:00 error: uncaughtException: Cast to string failed for value "{
+  device_id: '07ababad-bf8b-4975-8213-0dd229e4874e',
+  all: true,
+  y01: false,
+  y02: false,
+  y03: false,
+  y04: false,
+  y05: false,
+  y06: false,
+  volts0: 58,
+  volts1: 38,
+  volts2: 116,
+  volts3: 38,
+  total_byte: 131072,
+  use_byte: 8192,
+  free_space: 122880,
+  free_heap: 171300,
+  cpu_temp: 0,
+  time_stamp: '2025-05-20T14:56:02',
+  rtc_installed: true
+}" (type Object) at path "id" for model "Device"
+CastError: Cast to string failed for value "{
+  device_id: '07ababad-bf8b-4975-8213-0dd229e4874e',
+  all: true,
+  y01: false,
+  y02: false,
+  y03: false,
+  y04: false,
+  y05: false,
+  y06: false,
+  volts0: 58,
+  volts1: 38,
+  volts2: 116,
+  volts3: 38,
+  total_byte: 131072,
+  use_byte: 8192,
+  free_space: 122880,
+  free_heap: 171300,
+  cpu_temp: 0,
+  time_stamp: '2025-05-20T14:56:02',
+  rtc_installed: true
+}" (type Object) at path "id" for model "Device"
+    at model.Query.exec (C:\backend-iot\backend-iot\node_modules\mongoose\lib\query.js:4921:21)
+    at model.Query.Query.then (C:\backend-iot\backend-iot\node_modules\mongoose\lib\query.js:5020:15)
+    at processTicksAndRejections (node:internal/process/task_queues:95:5)
+2025-05-20 14:57:02 error: uncaughtException: ⨯ Unable to compile TypeScript:
+[96msrc/mqtt/mqtt.controller.ts[0m:[93m48[0m:[93m4[0m - [91merror[0m[90m TS1005: [0m'(' expected.
+
+[7m48[0m    if (topics[2] === 'out'){
+[7m  [0m [91m   ~~[0m
+
+TSError: ⨯ Unable to compile TypeScript:
+[96msrc/mqtt/mqtt.controller.ts[0m:[93m48[0m:[93m4[0m - [91merror[0m[90m TS1005: [0m'(' expected.
+
+[7m48[0m    if (topics[2] === 'out'){
+[7m  [0m [91m   ~~[0m
+
+    at createTSError (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:859:12)
+    at reportTSError (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:863:19)
+    at C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1379:34
+    at Object.compile (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1458:13)
+    at Module.m._compile (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1617:30)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1613:10)
+    at Object.require.extensions.<computed> [as .ts] (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1621:12)
+    at Module.load (node:internal/modules/cjs/loader:1275:32)
+    at Function.Module._load (node:internal/modules/cjs/loader:1096:12)
+    at Module.require (node:internal/modules/cjs/loader:1298:19)
+2025-05-20 14:57:24 error: uncaughtException: ⨯ Unable to compile TypeScript:
+[96msrc/mqtt/mqtt.controller.ts[0m:[93m54[0m:[93m1[0m - [91merror[0m[90m TS1005: [0m'}' expected.
+
+[7m54[0m 
+[7m  [0m [91m[0m
+
+TSError: ⨯ Unable to compile TypeScript:
+[96msrc/mqtt/mqtt.controller.ts[0m:[93m54[0m:[93m1[0m - [91merror[0m[90m TS1005: [0m'}' expected.
+
+[7m54[0m 
+[7m  [0m [91m[0m
+
+    at createTSError (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:859:12)
+    at reportTSError (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:863:19)
+    at C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1379:34
+    at Object.compile (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1458:13)
+    at Module.m._compile (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1617:30)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1613:10)
+    at Object.require.extensions.<computed> [as .ts] (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1621:12)
+    at Module.load (node:internal/modules/cjs/loader:1275:32)
+    at Function.Module._load (node:internal/modules/cjs/loader:1096:12)
+    at Module.require (node:internal/modules/cjs/loader:1298:19)
+2025-05-20 14:57:26 error: uncaughtException: ⨯ Unable to compile TypeScript:
+[96msrc/mqtt/mqtt.controller.ts[0m:[93m53[0m:[93m1[0m - [91merror[0m[90m TS1005: [0m'}' expected.
+
+[7m53[0m 
+[7m  [0m [91m[0m
+
+TSError: ⨯ Unable to compile TypeScript:
+[96msrc/mqtt/mqtt.controller.ts[0m:[93m53[0m:[93m1[0m - [91merror[0m[90m TS1005: [0m'}' expected.
+
+[7m53[0m 
+[7m  [0m [91m[0m
+
+    at createTSError (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:859:12)
+    at reportTSError (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:863:19)
+    at C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1379:34
+    at Object.compile (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1458:13)
+    at Module.m._compile (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1617:30)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1613:10)
+    at Object.require.extensions.<computed> [as .ts] (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1621:12)
+    at Module.load (node:internal/modules/cjs/loader:1275:32)
+    at Function.Module._load (node:internal/modules/cjs/loader:1096:12)
+    at Module.require (node:internal/modules/cjs/loader:1298:19)
+2025-05-20 15:04:02 error: uncaughtException: ⨯ Unable to compile TypeScript:
+[96msrc/mqtt/mqtt.controller.ts[0m:[93m45[0m:[93m28[0m - [91merror[0m[90m TS1110: [0mType expected.
+
+[7m45[0m     const device: Device & = await DeviceModel.findOne({ id: payload.device_id })
+[7m  [0m [91m                           ~[0m
+
+TSError: ⨯ Unable to compile TypeScript:
+[96msrc/mqtt/mqtt.controller.ts[0m:[93m45[0m:[93m28[0m - [91merror[0m[90m TS1110: [0mType expected.
+
+[7m45[0m     const device: Device & = await DeviceModel.findOne({ id: payload.device_id })
+[7m  [0m [91m                           ~[0m
+
+    at createTSError (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:859:12)
+    at reportTSError (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:863:19)
+    at C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1379:34
+    at Object.compile (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1458:13)
+    at Module.m._compile (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1617:30)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1613:10)
+    at Object.require.extensions.<computed> [as .ts] (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1621:12)
+    at Module.load (node:internal/modules/cjs/loader:1275:32)
+    at Function.Module._load (node:internal/modules/cjs/loader:1096:12)
+    at Module.require (node:internal/modules/cjs/loader:1298:19)
+2025-05-20 15:04:11 error: uncaughtException: ⨯ Unable to compile TypeScript:
+[96msrc/mqtt/mqtt.controller.ts[0m:[93m49[0m:[93m40[0m - [91merror[0m[90m TS1005: [0m';' expected.
+
+[7m49[0m         device.active_date = new Date()s
+[7m  [0m [91m                                       ~[0m
+
+TSError: ⨯ Unable to compile TypeScript:
+[96msrc/mqtt/mqtt.controller.ts[0m:[93m49[0m:[93m40[0m - [91merror[0m[90m TS1005: [0m';' expected.
+
+[7m49[0m         device.active_date = new Date()s
+[7m  [0m [91m                                       ~[0m
+
+    at createTSError (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:859:12)
+    at reportTSError (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:863:19)
+    at C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1379:34
+    at Object.compile (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1458:13)
+    at Module.m._compile (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1617:30)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1613:10)
+    at Object.require.extensions.<computed> [as .ts] (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1621:12)
+    at Module.load (node:internal/modules/cjs/loader:1275:32)
+    at Function.Module._load (node:internal/modules/cjs/loader:1096:12)
+    at Module.require (node:internal/modules/cjs/loader:1298:19)
+2025-05-20 15:10:41 error: uncaughtException: ⨯ Unable to compile TypeScript:
+[96msrc/mqtt/mqtt.controller.ts[0m:[93m59[0m:[93m3[0m - [91merror[0m[90m TS1109: [0mExpression expected.
+
+[7m59[0m   }
+[7m  [0m [91m  ~[0m
+
+TSError: ⨯ Unable to compile TypeScript:
+[96msrc/mqtt/mqtt.controller.ts[0m:[93m59[0m:[93m3[0m - [91merror[0m[90m TS1109: [0mExpression expected.
+
+[7m59[0m   }
+[7m  [0m [91m  ~[0m
+
+    at createTSError (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:859:12)
+    at reportTSError (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:863:19)
+    at C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1379:34
+    at Object.compile (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1458:13)
+    at Module.m._compile (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1617:30)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1613:10)
+    at Object.require.extensions.<computed> [as .ts] (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1621:12)
+    at Module.load (node:internal/modules/cjs/loader:1275:32)
+    at Function.Module._load (node:internal/modules/cjs/loader:1096:12)
+    at Module.require (node:internal/modules/cjs/loader:1298:19)
+2025-05-20 15:10:43 error: uncaughtException: ⨯ Unable to compile TypeScript:
+[96msrc/mqtt/mqtt.controller.ts[0m:[93m60[0m:[93m3[0m - [91merror[0m[90m TS1109: [0mExpression expected.
+
+[7m60[0m   }
+[7m  [0m [91m  ~[0m
+
+TSError: ⨯ Unable to compile TypeScript:
+[96msrc/mqtt/mqtt.controller.ts[0m:[93m60[0m:[93m3[0m - [91merror[0m[90m TS1109: [0mExpression expected.
+
+[7m60[0m   }
+[7m  [0m [91m  ~[0m
+
+    at createTSError (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:859:12)
+    at reportTSError (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:863:19)
+    at C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1379:34
+    at Object.compile (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1458:13)
+    at Module.m._compile (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1617:30)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1613:10)
+    at Object.require.extensions.<computed> [as .ts] (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1621:12)
+    at Module.load (node:internal/modules/cjs/loader:1275:32)
+    at Function.Module._load (node:internal/modules/cjs/loader:1096:12)
+    at Module.require (node:internal/modules/cjs/loader:1298:19)
+2025-05-20 15:10:45 error: uncaughtException: ⨯ Unable to compile TypeScript:
+[96msrc/mqtt/mqtt.controller.ts[0m:[93m59[0m:[93m3[0m - [91merror[0m[90m TS1109: [0mExpression expected.
+
+[7m59[0m   }
+[7m  [0m [91m  ~[0m
+
+TSError: ⨯ Unable to compile TypeScript:
+[96msrc/mqtt/mqtt.controller.ts[0m:[93m59[0m:[93m3[0m - [91merror[0m[90m TS1109: [0mExpression expected.
+
+[7m59[0m   }
+[7m  [0m [91m  ~[0m
+
+    at createTSError (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:859:12)
+    at reportTSError (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:863:19)
+    at C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1379:34
+    at Object.compile (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1458:13)
+    at Module.m._compile (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1617:30)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1613:10)
+    at Object.require.extensions.<computed> [as .ts] (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1621:12)
+    at Module.load (node:internal/modules/cjs/loader:1275:32)
+    at Function.Module._load (node:internal/modules/cjs/loader:1096:12)
+    at Module.require (node:internal/modules/cjs/loader:1298:19)
+2025-05-20 15:10:47 error: uncaughtException: ⨯ Unable to compile TypeScript:
+[96msrc/mqtt/mqtt.controller.ts[0m:[93m61[0m:[93m1[0m - [91merror[0m[90m TS1005: [0m'}' expected.
+
+[7m61[0m 
+[7m  [0m [91m[0m
+
+TSError: ⨯ Unable to compile TypeScript:
+[96msrc/mqtt/mqtt.controller.ts[0m:[93m61[0m:[93m1[0m - [91merror[0m[90m TS1005: [0m'}' expected.
+
+[7m61[0m 
+[7m  [0m [91m[0m
+
+    at createTSError (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:859:12)
+    at reportTSError (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:863:19)
+    at C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1379:34
+    at Object.compile (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1458:13)
+    at Module.m._compile (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1617:30)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1613:10)
+    at Object.require.extensions.<computed> [as .ts] (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1621:12)
+    at Module.load (node:internal/modules/cjs/loader:1275:32)
+    at Function.Module._load (node:internal/modules/cjs/loader:1096:12)
+    at Module.require (node:internal/modules/cjs/loader:1298:19)
+2025-05-20 15:10:48 error: uncaughtException: ⨯ Unable to compile TypeScript:
+[96msrc/mqtt/mqtt.controller.ts[0m:[93m62[0m:[93m1[0m - [91merror[0m[90m TS1005: [0m'}' expected.
+
+[7m62[0m 
+[7m  [0m [91m[0m
+
+TSError: ⨯ Unable to compile TypeScript:
+[96msrc/mqtt/mqtt.controller.ts[0m:[93m62[0m:[93m1[0m - [91merror[0m[90m TS1005: [0m'}' expected.
+
+[7m62[0m 
+[7m  [0m [91m[0m
+
+    at createTSError (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:859:12)
+    at reportTSError (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:863:19)
+    at C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1379:34
+    at Object.compile (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1458:13)
+    at Module.m._compile (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1617:30)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1613:10)
+    at Object.require.extensions.<computed> [as .ts] (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1621:12)
+    at Module.load (node:internal/modules/cjs/loader:1275:32)
+    at Function.Module._load (node:internal/modules/cjs/loader:1096:12)
+    at Module.require (node:internal/modules/cjs/loader:1298:19)
+2025-05-20 15:24:56 error: [POST] /api/v1/device >> StatusCode:: 500, Message:: E11000 duplicate key error collection: dev.devices index: _id_ dup key: { _id: ObjectId('6829f93559eb8f359c55ec9c') }
+2025-05-20 15:31:26 error: uncaughtException: The "listener" argument must be of type function. Received undefined
+TypeError: The "listener" argument must be of type function. Received undefined
+    at checkListener (node:events:275:3)
+    at _addListener (node:events:557:3)
+    at MqttClient.addListener (node:events:616:10)
+    at MqttController.initMqtt (C:\backend-iot\backend-iot\src\mqtt\mqtt.controller.ts:25:17)
+    at new MqttController (C:\backend-iot\backend-iot\src\mqtt\mqtt.controller.ts:14:10)
+    at new App (C:\backend-iot\backend-iot\src\app.ts:40:5)
+    at Object.<anonymous> (C:\backend-iot\backend-iot\src\server.ts:19:13)
+    at Module._compile (node:internal/modules/cjs/loader:1529:14)
+    at Module.m._compile (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1618:23)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1613:10)
+2025-05-20 15:31:28 error: uncaughtException: The "listener" argument must be of type function. Received undefined
+TypeError: The "listener" argument must be of type function. Received undefined
+    at checkListener (node:events:275:3)
+    at _addListener (node:events:557:3)
+    at MqttClient.addListener (node:events:616:10)
+    at MqttController.initMqtt (C:\backend-iot\backend-iot\src\mqtt\mqtt.controller.ts:25:17)
+    at new MqttController (C:\backend-iot\backend-iot\src\mqtt\mqtt.controller.ts:14:10)
+    at new App (C:\backend-iot\backend-iot\src\app.ts:40:5)
+    at Object.<anonymous> (C:\backend-iot\backend-iot\src\server.ts:19:13)
+    at Module._compile (node:internal/modules/cjs/loader:1529:14)
+    at Module.m._compile (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1618:23)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1613:10)
+2025-05-20 15:31:34 error: uncaughtException: e is not defined
+ReferenceError: e is not defined
+    at MqttController.initMqtt (C:\backend-iot\backend-iot\src\mqtt\mqtt.controller.ts:25:29)
+    at new MqttController (C:\backend-iot\backend-iot\src\mqtt\mqtt.controller.ts:14:10)
+    at new App (C:\backend-iot\backend-iot\src\app.ts:40:5)
+    at Object.<anonymous> (C:\backend-iot\backend-iot\src\server.ts:19:13)
+    at Module._compile (node:internal/modules/cjs/loader:1529:14)
+    at Module.m._compile (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1618:23)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1613:10)
+    at Object.require.extensions.<computed> [as .ts] (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1621:12)
+    at Module.load (node:internal/modules/cjs/loader:1275:32)
+    at Function.Module._load (node:internal/modules/cjs/loader:1096:12)
+2025-05-20 15:31:38 error: uncaughtException: ⨯ Unable to compile TypeScript:
+[96msrc/mqtt/mqtt.controller.ts[0m:[93m25[0m:[93m34[0m - [91merror[0m[90m TS1109: [0mExpression expected.
+
+[7m25[0m     this.client.on('error',(e) =>)
+[7m  [0m [91m                                 ~[0m
+
+TSError: ⨯ Unable to compile TypeScript:
+[96msrc/mqtt/mqtt.controller.ts[0m:[93m25[0m:[93m34[0m - [91merror[0m[90m TS1109: [0mExpression expected.
+
+[7m25[0m     this.client.on('error',(e) =>)
+[7m  [0m [91m                                 ~[0m
+
+    at createTSError (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:859:12)
+    at reportTSError (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:863:19)
+    at C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1379:34
+    at Object.compile (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1458:13)
+    at Module.m._compile (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1617:30)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1613:10)
+    at Object.require.extensions.<computed> [as .ts] (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1621:12)
+    at Module.load (node:internal/modules/cjs/loader:1275:32)
+    at Function.Module._load (node:internal/modules/cjs/loader:1096:12)
+    at Module.require (node:internal/modules/cjs/loader:1298:19)
+2025-05-20 15:55:24 error: [PUT] /api/v1/device >> StatusCode:: 409, Message:: _id should not be empty,_id must be a string
+2025-05-20 15:55:42 error: [PUT] /api/v1/device >> StatusCode:: 404, Message:: Device not found
+2025-05-20 16:01:00 error: uncaughtException: Can't save() the same doc multiple times in parallel. Document: 6829fb4559eb8f359c55eca3
+ParallelSaveError: Can't save() the same doc multiple times in parallel. Document: 6829fb4559eb8f359c55eca3
+    at model.Model.save (C:\backend-iot\backend-iot\node_modules\mongoose\lib\model.js:505:20)
+    at MqttController.onMessage (C:\backend-iot\backend-iot\src\mqtt\mqtt.controller.ts:63:24)
+    at processTicksAndRejections (node:internal/process/task_queues:95:5)
+2025-05-20 16:01:15 error: uncaughtException: Can't save() the same doc multiple times in parallel. Document: 6829f93559eb8f359c55ec9c
+ParallelSaveError: Can't save() the same doc multiple times in parallel. Document: 6829f93559eb8f359c55ec9c
+    at model.Model.save (C:\backend-iot\backend-iot\node_modules\mongoose\lib\model.js:505:20)
+    at MqttController.onMessage (C:\backend-iot\backend-iot\src\mqtt\mqtt.controller.ts:63:24)
+    at processTicksAndRejections (node:internal/process/task_queues:95:5)
+2025-05-20 16:01:16 error: uncaughtException: Can't save() the same doc multiple times in parallel. Document: 682c3cf6f20f98422dcabdd5
+ParallelSaveError: Can't save() the same doc multiple times in parallel. Document: 682c3cf6f20f98422dcabdd5
+    at model.Model.save (C:\backend-iot\backend-iot\node_modules\mongoose\lib\model.js:505:20)
+    at MqttController.onMessage (C:\backend-iot\backend-iot\src\mqtt\mqtt.controller.ts:63:24)
+    at processTicksAndRejections (node:internal/process/task_queues:95:5)
+2025-05-20 16:01:41 error: uncaughtException: Can't save() the same doc multiple times in parallel. Document: 6829fb4559eb8f359c55eca3
+ParallelSaveError: Can't save() the same doc multiple times in parallel. Document: 6829fb4559eb8f359c55eca3
+    at model.Model.save (C:\backend-iot\backend-iot\node_modules\mongoose\lib\model.js:505:20)
+    at MqttController.onMessage (C:\backend-iot\backend-iot\src\mqtt\mqtt.controller.ts:63:24)
+    at processTicksAndRejections (node:internal/process/task_queues:95:5)
+2025-05-20 16:08:10 error: uncaughtException: ⨯ Unable to compile TypeScript:
+[96msrc/mqtt/mqtt.controller.ts[0m:[93m58[0m:[93m17[0m - [91merror[0m[90m TS1005: [0m'try' expected.
+
+[7m58[0m               } catch (error) {
+[7m  [0m [91m                ~~~~~[0m
+[96msrc/mqtt/mqtt.controller.ts[0m:[93m68[0m:[93m11[0m - [91merror[0m[90m TS1068: [0mUnexpected token. A constructor, method, accessor, or property was expected.
+
+[7m68[0m         } else{
+[7m  [0m [91m          ~~~~[0m
+[96msrc/mqtt/mqtt.controller.ts[0m:[93m68[0m:[93m15[0m - [91merror[0m[90m TS1068: [0mUnexpected token. A constructor, method, accessor, or property was expected.
+
+[7m68[0m         } else{
+[7m  [0m [91m              ~[0m
+[96msrc/mqtt/mqtt.controller.ts[0m:[93m72[0m:[93m5[0m - [91merror[0m[90m TS1128: [0mDeclaration or statement expected.
+
+[7m72[0m     }
+[7m  [0m [91m    ~[0m
+[96msrc/mqtt/mqtt.controller.ts[0m:[93m73[0m:[93m1[0m - [91merror[0m[90m TS1128: [0mDeclaration or statement expected.
+
+[7m73[0m }
+[7m  [0m [91m~[0m
+
+TSError: ⨯ Unable to compile TypeScript:
+[96msrc/mqtt/mqtt.controller.ts[0m:[93m58[0m:[93m17[0m - [91merror[0m[90m TS1005: [0m'try' expected.
+
+[7m58[0m               } catch (error) {
+[7m  [0m [91m                ~~~~~[0m
+[96msrc/mqtt/mqtt.controller.ts[0m:[93m68[0m:[93m11[0m - [91merror[0m[90m TS1068: [0mUnexpected token. A constructor, method, accessor, or property was expected.
+
+[7m68[0m         } else{
+[7m  [0m [91m          ~~~~[0m
+[96msrc/mqtt/mqtt.controller.ts[0m:[93m68[0m:[93m15[0m - [91merror[0m[90m TS1068: [0mUnexpected token. A constructor, method, accessor, or property was expected.
+
+[7m68[0m         } else{
+[7m  [0m [91m              ~[0m
+[96msrc/mqtt/mqtt.controller.ts[0m:[93m72[0m:[93m5[0m - [91merror[0m[90m TS1128: [0mDeclaration or statement expected.
+
+[7m72[0m     }
+[7m  [0m [91m    ~[0m
+[96msrc/mqtt/mqtt.controller.ts[0m:[93m73[0m:[93m1[0m - [91merror[0m[90m TS1128: [0mDeclaration or statement expected.
+
+[7m73[0m }
+[7m  [0m [91m~[0m
+
+    at createTSError (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:859:12)
+    at reportTSError (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:863:19)
+    at C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1379:34
+    at Object.compile (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1458:13)
+    at Module.m._compile (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1617:30)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1613:10)
+    at Object.require.extensions.<computed> [as .ts] (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1621:12)
+    at Module.load (node:internal/modules/cjs/loader:1275:32)
+    at Function.Module._load (node:internal/modules/cjs/loader:1096:12)
+    at Module.require (node:internal/modules/cjs/loader:1298:19)
+2025-05-20 16:08:13 error: uncaughtException: ⨯ Unable to compile TypeScript:
+[96msrc/mqtt/mqtt.controller.ts[0m:[93m58[0m:[93m17[0m - [91merror[0m[90m TS1005: [0m'try' expected.
+
+[7m58[0m               } catch (error) {
+[7m  [0m [91m                ~~~~~[0m
+[96msrc/mqtt/mqtt.controller.ts[0m:[93m68[0m:[93m11[0m - [91merror[0m[90m TS1068: [0mUnexpected token. A constructor, method, accessor, or property was expected.
+
+[7m68[0m         } else{
+[7m  [0m [91m          ~~~~[0m
+[96msrc/mqtt/mqtt.controller.ts[0m:[93m68[0m:[93m15[0m - [91merror[0m[90m TS1068: [0mUnexpected token. A constructor, method, accessor, or property was expected.
+
+[7m68[0m         } else{
+[7m  [0m [91m              ~[0m
+[96msrc/mqtt/mqtt.controller.ts[0m:[93m72[0m:[93m5[0m - [91merror[0m[90m TS1128: [0mDeclaration or statement expected.
+
+[7m72[0m     }
+[7m  [0m [91m    ~[0m
+[96msrc/mqtt/mqtt.controller.ts[0m:[93m73[0m:[93m1[0m - [91merror[0m[90m TS1128: [0mDeclaration or statement expected.
+
+[7m73[0m }
+[7m  [0m [91m~[0m
+
+TSError: ⨯ Unable to compile TypeScript:
+[96msrc/mqtt/mqtt.controller.ts[0m:[93m58[0m:[93m17[0m - [91merror[0m[90m TS1005: [0m'try' expected.
+
+[7m58[0m               } catch (error) {
+[7m  [0m [91m                ~~~~~[0m
+[96msrc/mqtt/mqtt.controller.ts[0m:[93m68[0m:[93m11[0m - [91merror[0m[90m TS1068: [0mUnexpected token. A constructor, method, accessor, or property was expected.
+
+[7m68[0m         } else{
+[7m  [0m [91m          ~~~~[0m
+[96msrc/mqtt/mqtt.controller.ts[0m:[93m68[0m:[93m15[0m - [91merror[0m[90m TS1068: [0mUnexpected token. A constructor, method, accessor, or property was expected.
+
+[7m68[0m         } else{
+[7m  [0m [91m              ~[0m
+[96msrc/mqtt/mqtt.controller.ts[0m:[93m72[0m:[93m5[0m - [91merror[0m[90m TS1128: [0mDeclaration or statement expected.
+
+[7m72[0m     }
+[7m  [0m [91m    ~[0m
+[96msrc/mqtt/mqtt.controller.ts[0m:[93m73[0m:[93m1[0m - [91merror[0m[90m TS1128: [0mDeclaration or statement expected.
+
+[7m73[0m }
+[7m  [0m [91m~[0m
+
+    at createTSError (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:859:12)
+    at reportTSError (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:863:19)
+    at C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1379:34
+    at Object.compile (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1458:13)
+    at Module.m._compile (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1617:30)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1613:10)
+    at Object.require.extensions.<computed> [as .ts] (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1621:12)
+    at Module.load (node:internal/modules/cjs/loader:1275:32)
+    at Function.Module._load (node:internal/modules/cjs/loader:1096:12)
+    at Module.require (node:internal/modules/cjs/loader:1298:19)
+2025-05-20 16:08:14 error: uncaughtException: ⨯ Unable to compile TypeScript:
+[96msrc/mqtt/mqtt.controller.ts[0m:[93m58[0m:[93m17[0m - [91merror[0m[90m TS1005: [0m'try' expected.
+
+[7m58[0m               } catch (error) {
+[7m  [0m [91m                ~~~~~[0m
+[96msrc/mqtt/mqtt.controller.ts[0m:[93m68[0m:[93m11[0m - [91merror[0m[90m TS1068: [0mUnexpected token. A constructor, method, accessor, or property was expected.
+
+[7m68[0m         } else{
+[7m  [0m [91m          ~~~~[0m
+[96msrc/mqtt/mqtt.controller.ts[0m:[93m68[0m:[93m15[0m - [91merror[0m[90m TS1068: [0mUnexpected token. A constructor, method, accessor, or property was expected.
+
+[7m68[0m         } else{
+[7m  [0m [91m              ~[0m
+[96msrc/mqtt/mqtt.controller.ts[0m:[93m72[0m:[93m5[0m - [91merror[0m[90m TS1128: [0mDeclaration or statement expected.
+
+[7m72[0m     }
+[7m  [0m [91m    ~[0m
+[96msrc/mqtt/mqtt.controller.ts[0m:[93m73[0m:[93m1[0m - [91merror[0m[90m TS1128: [0mDeclaration or statement expected.
+
+[7m73[0m }
+[7m  [0m [91m~[0m
+
+TSError: ⨯ Unable to compile TypeScript:
+[96msrc/mqtt/mqtt.controller.ts[0m:[93m58[0m:[93m17[0m - [91merror[0m[90m TS1005: [0m'try' expected.
+
+[7m58[0m               } catch (error) {
+[7m  [0m [91m                ~~~~~[0m
+[96msrc/mqtt/mqtt.controller.ts[0m:[93m68[0m:[93m11[0m - [91merror[0m[90m TS1068: [0mUnexpected token. A constructor, method, accessor, or property was expected.
+
+[7m68[0m         } else{
+[7m  [0m [91m          ~~~~[0m
+[96msrc/mqtt/mqtt.controller.ts[0m:[93m68[0m:[93m15[0m - [91merror[0m[90m TS1068: [0mUnexpected token. A constructor, method, accessor, or property was expected.
+
+[7m68[0m         } else{
+[7m  [0m [91m              ~[0m
+[96msrc/mqtt/mqtt.controller.ts[0m:[93m72[0m:[93m5[0m - [91merror[0m[90m TS1128: [0mDeclaration or statement expected.
+
+[7m72[0m     }
+[7m  [0m [91m    ~[0m
+[96msrc/mqtt/mqtt.controller.ts[0m:[93m73[0m:[93m1[0m - [91merror[0m[90m TS1128: [0mDeclaration or statement expected.
+
+[7m73[0m }
+[7m  [0m [91m~[0m
+
+    at createTSError (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:859:12)
+    at reportTSError (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:863:19)
+    at C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1379:34
+    at Object.compile (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1458:13)
+    at Module.m._compile (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1617:30)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1613:10)
+    at Object.require.extensions.<computed> [as .ts] (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1621:12)
+    at Module.load (node:internal/modules/cjs/loader:1275:32)
+    at Function.Module._load (node:internal/modules/cjs/loader:1096:12)
+    at Module.require (node:internal/modules/cjs/loader:1298:19)
+2025-05-20 16:08:28 error: uncaughtException: ⨯ Unable to compile TypeScript:
+[96msrc/mqtt/mqtt.controller.ts[0m:[93m66[0m:[93m11[0m - [91merror[0m[90m TS1068: [0mUnexpected token. A constructor, method, accessor, or property was expected.
+
+[7m66[0m         } else{
+[7m  [0m [91m          ~~~~[0m
+[96msrc/mqtt/mqtt.controller.ts[0m:[93m66[0m:[93m15[0m - [91merror[0m[90m TS1068: [0mUnexpected token. A constructor, method, accessor, or property was expected.
+
+[7m66[0m         } else{
+[7m  [0m [91m              ~[0m
+[96msrc/mqtt/mqtt.controller.ts[0m:[93m70[0m:[93m5[0m - [91merror[0m[90m TS1128: [0mDeclaration or statement expected.
+
+[7m70[0m     }
+[7m  [0m [91m    ~[0m
+[96msrc/mqtt/mqtt.controller.ts[0m:[93m71[0m:[93m1[0m - [91merror[0m[90m TS1128: [0mDeclaration or statement expected.
+
+[7m71[0m }
+[7m  [0m [91m~[0m
+
+TSError: ⨯ Unable to compile TypeScript:
+[96msrc/mqtt/mqtt.controller.ts[0m:[93m66[0m:[93m11[0m - [91merror[0m[90m TS1068: [0mUnexpected token. A constructor, method, accessor, or property was expected.
+
+[7m66[0m         } else{
+[7m  [0m [91m          ~~~~[0m
+[96msrc/mqtt/mqtt.controller.ts[0m:[93m66[0m:[93m15[0m - [91merror[0m[90m TS1068: [0mUnexpected token. A constructor, method, accessor, or property was expected.
+
+[7m66[0m         } else{
+[7m  [0m [91m              ~[0m
+[96msrc/mqtt/mqtt.controller.ts[0m:[93m70[0m:[93m5[0m - [91merror[0m[90m TS1128: [0mDeclaration or statement expected.
+
+[7m70[0m     }
+[7m  [0m [91m    ~[0m
+[96msrc/mqtt/mqtt.controller.ts[0m:[93m71[0m:[93m1[0m - [91merror[0m[90m TS1128: [0mDeclaration or statement expected.
+
+[7m71[0m }
+[7m  [0m [91m~[0m
+
+    at createTSError (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:859:12)
+    at reportTSError (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:863:19)
+    at C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1379:34
+    at Object.compile (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1458:13)
+    at Module.m._compile (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1617:30)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1613:10)
+    at Object.require.extensions.<computed> [as .ts] (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1621:12)
+    at Module.load (node:internal/modules/cjs/loader:1275:32)
+    at Function.Module._load (node:internal/modules/cjs/loader:1096:12)
+    at Module.require (node:internal/modules/cjs/loader:1298:19)
+2025-05-20 16:08:31 error: uncaughtException: ⨯ Unable to compile TypeScript:
+[96msrc/mqtt/mqtt.controller.ts[0m:[93m64[0m:[93m11[0m - [91merror[0m[90m TS1068: [0mUnexpected token. A constructor, method, accessor, or property was expected.
+
+[7m64[0m         } else{
+[7m  [0m [91m          ~~~~[0m
+[96msrc/mqtt/mqtt.controller.ts[0m:[93m64[0m:[93m15[0m - [91merror[0m[90m TS1068: [0mUnexpected token. A constructor, method, accessor, or property was expected.
+
+[7m64[0m         } else{
+[7m  [0m [91m              ~[0m
+[96msrc/mqtt/mqtt.controller.ts[0m:[93m68[0m:[93m5[0m - [91merror[0m[90m TS1128: [0mDeclaration or statement expected.
+
+[7m68[0m     }
+[7m  [0m [91m    ~[0m
+[96msrc/mqtt/mqtt.controller.ts[0m:[93m69[0m:[93m1[0m - [91merror[0m[90m TS1128: [0mDeclaration or statement expected.
+
+[7m69[0m }
+[7m  [0m [91m~[0m
+
+TSError: ⨯ Unable to compile TypeScript:
+[96msrc/mqtt/mqtt.controller.ts[0m:[93m64[0m:[93m11[0m - [91merror[0m[90m TS1068: [0mUnexpected token. A constructor, method, accessor, or property was expected.
+
+[7m64[0m         } else{
+[7m  [0m [91m          ~~~~[0m
+[96msrc/mqtt/mqtt.controller.ts[0m:[93m64[0m:[93m15[0m - [91merror[0m[90m TS1068: [0mUnexpected token. A constructor, method, accessor, or property was expected.
+
+[7m64[0m         } else{
+[7m  [0m [91m              ~[0m
+[96msrc/mqtt/mqtt.controller.ts[0m:[93m68[0m:[93m5[0m - [91merror[0m[90m TS1128: [0mDeclaration or statement expected.
+
+[7m68[0m     }
+[7m  [0m [91m    ~[0m
+[96msrc/mqtt/mqtt.controller.ts[0m:[93m69[0m:[93m1[0m - [91merror[0m[90m TS1128: [0mDeclaration or statement expected.
+
+[7m69[0m }
+[7m  [0m [91m~[0m
+
+    at createTSError (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:859:12)
+    at reportTSError (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:863:19)
+    at C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1379:34
+    at Object.compile (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1458:13)
+    at Module.m._compile (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1617:30)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1613:10)
+    at Object.require.extensions.<computed> [as .ts] (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1621:12)
+    at Module.load (node:internal/modules/cjs/loader:1275:32)
+    at Function.Module._load (node:internal/modules/cjs/loader:1096:12)
+    at Module.require (node:internal/modules/cjs/loader:1298:19)
+2025-05-20 16:08:47 error: uncaughtException: ⨯ Unable to compile TypeScript:
+[96msrc/mqtt/mqtt.controller.ts[0m:[93m64[0m:[93m11[0m - [91merror[0m[90m TS1068: [0mUnexpected token. A constructor, method, accessor, or property was expected.
+
+[7m64[0m         } else{
+[7m  [0m [91m          ~~~~[0m
+[96msrc/mqtt/mqtt.controller.ts[0m:[93m64[0m:[93m15[0m - [91merror[0m[90m TS1068: [0mUnexpected token. A constructor, method, accessor, or property was expected.
+
+[7m64[0m         } else{
+[7m  [0m [91m              ~[0m
+[96msrc/mqtt/mqtt.controller.ts[0m:[93m68[0m:[93m5[0m - [91merror[0m[90m TS1128: [0mDeclaration or statement expected.
+
+[7m68[0m     }
+[7m  [0m [91m    ~[0m
+[96msrc/mqtt/mqtt.controller.ts[0m:[93m69[0m:[93m1[0m - [91merror[0m[90m TS1128: [0mDeclaration or statement expected.
+
+[7m69[0m }
+[7m  [0m [91m~[0m
+
+TSError: ⨯ Unable to compile TypeScript:
+[96msrc/mqtt/mqtt.controller.ts[0m:[93m64[0m:[93m11[0m - [91merror[0m[90m TS1068: [0mUnexpected token. A constructor, method, accessor, or property was expected.
+
+[7m64[0m         } else{
+[7m  [0m [91m          ~~~~[0m
+[96msrc/mqtt/mqtt.controller.ts[0m:[93m64[0m:[93m15[0m - [91merror[0m[90m TS1068: [0mUnexpected token. A constructor, method, accessor, or property was expected.
+
+[7m64[0m         } else{
+[7m  [0m [91m              ~[0m
+[96msrc/mqtt/mqtt.controller.ts[0m:[93m68[0m:[93m5[0m - [91merror[0m[90m TS1128: [0mDeclaration or statement expected.
+
+[7m68[0m     }
+[7m  [0m [91m    ~[0m
+[96msrc/mqtt/mqtt.controller.ts[0m:[93m69[0m:[93m1[0m - [91merror[0m[90m TS1128: [0mDeclaration or statement expected.
+
+[7m69[0m }
+[7m  [0m [91m~[0m
+
+    at createTSError (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:859:12)
+    at reportTSError (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:863:19)
+    at C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1379:34
+    at Object.compile (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1458:13)
+    at Module.m._compile (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1617:30)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1613:10)
+    at Object.require.extensions.<computed> [as .ts] (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1621:12)
+    at Module.load (node:internal/modules/cjs/loader:1275:32)
+    at Function.Module._load (node:internal/modules/cjs/loader:1096:12)
+    at Module.require (node:internal/modules/cjs/loader:1298:19)
+2025-05-20 16:12:30 error: [POST] /api/v1/device >> StatusCode:: 500, Message:: E11000 duplicate key error collection: dev.devices index: _id_ dup key: { _id: ObjectId('6829fb4559eb8f359c55eca3') }
+2025-05-20 16:13:04 error: [POST] /api/v1/device >> StatusCode:: 500, Message:: E11000 duplicate key error collection: dev.devices index: _id_ dup key: { _id: ObjectId('6829fb4559eb8f359c55eca3') }
+2025-05-20 16:15:41 error: [DELETE] /api/v1/device >> StatusCode:: 409, Message:: _id should not be empty,_id must be a string
+2025-05-20 16:22:39 error: [POST] /api/v1/device >> StatusCode:: 404, Message:: Authentication token missing

@@ -1,0 +1,100 @@
+2025-05-18 20:08:11 info: =================================
+2025-05-18 20:08:11 info: ======= ENV: development =======
+2025-05-18 20:08:11 info: 🚀 App listening on the port 8001
+2025-05-18 20:08:11 info: =================================
+2025-05-18 20:09:59 info: =================================
+2025-05-18 20:09:59 info: ======= ENV: development =======
+2025-05-18 20:09:59 info: 🚀 App listening on the port 8001
+2025-05-18 20:09:59 info: =================================
+2025-05-18 20:10:02 info: =================================
+2025-05-18 20:10:02 info: ======= ENV: development =======
+2025-05-18 20:10:02 info: 🚀 App listening on the port 8001
+2025-05-18 20:10:02 info: =================================
+2025-05-18 20:10:39 info: =================================
+2025-05-18 20:10:39 info: ======= ENV: development =======
+2025-05-18 20:10:39 info: 🚀 App listening on the port 8001
+2025-05-18 20:10:39 info: =================================
+2025-05-18 20:21:39 info: =================================
+2025-05-18 20:21:39 info: ======= ENV: development =======
+2025-05-18 20:21:39 info: 🚀 App listening on the port 8001
+2025-05-18 20:21:39 info: =================================
+2025-05-18 20:22:51 info: =================================
+2025-05-18 20:22:51 info: ======= ENV: development =======
+2025-05-18 20:22:51 info: 🚀 App listening on the port 8001
+2025-05-18 20:22:51 info: =================================
+2025-05-18 20:22:53 info: =================================
+2025-05-18 20:22:53 info: ======= ENV: development =======
+2025-05-18 20:22:53 info: 🚀 App listening on the port 8001
+2025-05-18 20:22:53 info: =================================
+2025-05-18 20:22:55 info: =================================
+2025-05-18 20:22:55 info: ======= ENV: development =======
+2025-05-18 20:22:55 info: 🚀 App listening on the port 8001
+2025-05-18 20:22:55 info: =================================
+2025-05-18 20:23:02 info: =================================
+2025-05-18 20:23:02 info: ======= ENV: development =======
+2025-05-18 20:23:02 info: 🚀 App listening on the port 8001
+2025-05-18 20:23:02 info: =================================
+2025-05-18 20:23:15 info: =================================
+2025-05-18 20:23:15 info: ======= ENV: development =======
+2025-05-18 20:23:15 info: 🚀 App listening on the port 8001
+2025-05-18 20:23:15 info: =================================
+2025-05-18 20:23:20 info: =================================
+2025-05-18 20:23:20 info: ======= ENV: development =======
+2025-05-18 20:23:20 info: 🚀 App listening on the port 8001
+2025-05-18 20:23:20 info: =================================
+2025-05-18 20:23:57 info: =================================
+2025-05-18 20:23:57 info: ======= ENV: development =======
+2025-05-18 20:23:57 info: 🚀 App listening on the port 8001
+2025-05-18 20:23:57 info: =================================
+2025-05-18 20:24:10 info: =================================
+2025-05-18 20:24:10 info: ======= ENV: development =======
+2025-05-18 20:24:10 info: 🚀 App listening on the port 8001
+2025-05-18 20:24:10 info: =================================
+2025-05-18 20:24:13 info: =================================
+2025-05-18 20:24:13 info: ======= ENV: development =======
+2025-05-18 20:24:13 info: 🚀 App listening on the port 8001
+2025-05-18 20:24:13 info: =================================
+2025-05-18 20:24:22 info: =================================
+2025-05-18 20:24:22 info: ======= ENV: development =======
+2025-05-18 20:24:22 info: 🚀 App listening on the port 8001
+2025-05-18 20:24:22 info: =================================
+2025-05-18 20:24:42 info: =================================
+2025-05-18 20:24:42 info: ======= ENV: development =======
+2025-05-18 20:24:42 info: 🚀 App listening on the port 8001
+2025-05-18 20:24:42 info: =================================
+2025-05-18 20:24:54 info: =================================
+2025-05-18 20:24:54 info: ======= ENV: development =======
+2025-05-18 20:24:54 info: 🚀 App listening on the port 8001
+2025-05-18 20:24:54 info: =================================
+2025-05-18 20:30:26 error: [GET] /api/v1/device >> StatusCode:: 401, Message:: Wrong authentication token
+2025-05-18 20:30:26 info: [0mGET /api/v1/device [33m401[0m 16.509 ms - 40[0m
+2025-05-18 20:30:58 error: [GET] /api/v1/device >> StatusCode:: 404, Message:: Authentication token missing
+2025-05-18 20:30:58 info: [0mGET /api/v1/device [33m404[0m 4.794 ms - 42[0m
+2025-05-18 20:31:53 error: [GET] /api/v1/device >> StatusCode:: 401, Message:: Wrong authentication token
+2025-05-18 20:31:53 info: [0mGET /api/v1/device [33m401[0m 1.153 ms - 40[0m
+2025-05-18 20:32:33 info: [0mPOST /api/v1/auth/login [32m200[0m 417.589 ms - 296[0m
+2025-05-18 20:32:50 info: [0mGET /api/v1/device [32m200[0m 19.081 ms - 27[0m
+2025-05-18 22:11:21 error: [GET] /api/v1/device/1234 >> StatusCode:: 500, Message:: Cast to ObjectId failed for value "1234" (type string) at path "_id" for model "Device"
+2025-05-18 22:11:21 info: [0mGET /api/v1/device/1234 [31m500[0m 9.130 ms - 107[0m
+2025-05-18 22:11:28 info: [0mGET /api/v1/device [32m200[0m 4.363 ms - 27[0m
+2025-05-18 22:13:17 error: [POST] /api/v1/device >> StatusCode:: 409, Message:: id must be a string
+2025-05-18 22:13:17 info: [0mPOST /api/v1/device [33m409[0m 6.413 ms - 33[0m
+2025-05-18 22:13:39 error: [POST] /api/v1/device >> StatusCode:: 400, Message:: Expected double-quoted property name in JSON at position 27
+2025-05-18 22:13:39 info: [0mPOST /api/v1/device [33m400[0m 6.400 ms - 73[0m
+2025-05-18 22:13:44 error: [POST] /api/v1/device >> StatusCode:: 409, Message:: name should not be empty,name must be a string
+2025-05-18 22:13:44 info: [0mPOST /api/v1/device [33m409[0m 3.412 ms - 60[0m
+2025-05-18 22:13:57 info: [0mPOST /api/v1/device [32m201[0m 9.935 ms - 175[0m
+2025-05-18 22:19:09 info: [0mPOST /api/v1/device [32m201[0m 5.087 ms - 176[0m
+2025-05-18 22:20:03 error: [POST] /api/v1/auth/login >> StatusCode:: 404, Message:: this email yyyyyy@gmail.com not found
+2025-05-18 22:20:03 info: [0mPOST /api/v1/auth/login [33m404[0m 3.455 ms - 51[0m
+2025-05-18 22:21:36 error: [GET] /api/v1/user >> StatusCode:: 404, Message:: Authentication token missing
+2025-05-18 22:21:36 info: [0mGET /api/v1/user [33m404[0m 1.163 ms - 42[0m
+2025-05-18 22:22:08 error: [POST] /api/v1/user >> StatusCode:: 409, Message:: frist_name should not be empty,frist_name must be a string, last_name should not be empty,last_name must be a string
+2025-05-18 22:22:08 info: [0mPOST /api/v1/user [33m409[0m 1.984 ms - 130[0m
+2025-05-18 22:22:45 info: [0mPOST /api/v1/user [32m200[0m 62.356 ms - 214[0m
+2025-05-18 22:23:26 info: [0mPOST /api/v1/auth/login [32m200[0m 53.711 ms - 292[0m
+2025-05-18 22:24:03 info: [0mPOST /api/v1/device [32m201[0m 4.021 ms - 177[0m
+2025-05-18 22:25:22 info: [0mGET /api/v1/device [32m200[0m 7.900 ms - 176[0m
+2025-05-18 22:25:50 info: [0mGET /api/v1/device/6829fb9359eb8f359c55eca7 [32m200[0m 4.887 ms - 178[0m
+2025-05-18 22:26:25 info: [0mPOST /api/v1/auth/login [32m200[0m 54.498 ms - 296[0m
+2025-05-18 22:26:42 info: [0mGET /api/v1/device [32m200[0m 4.446 ms - 323[0m

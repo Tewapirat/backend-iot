@@ -1,0 +1,21 @@
+2025-05-16 08:43:44 error: uncaughtException: Service with "MaybeConstructable<DeviceService>" identifier was not found in the container. Register it before usage via explicitly calling the "Container.set" function or using the "@Service()" decorator.
+ServiceNotFoundError: Service with "MaybeConstructable<DeviceService>" identifier was not found in the container. Register it before usage via explicitly calling the "Container.set" function or using the "@Service()" decorator.
+    at ContainerInstance.get (C:\backend-iot\backend-iot\node_modules\src\container-instance.class.ts:75:11)
+    at Function.get (C:\backend-iot\backend-iot\node_modules\src\container.class.ts:61:32)
+    at new DeviceController (C:\backend-iot\backend-iot\src\device\device.controller.ts:14:46)
+    at ContainerInstance.getServiceValue (C:\backend-iot\backend-iot\node_modules\src\container-instance.class.ts:284:15)
+    at ContainerInstance.get (C:\backend-iot\backend-iot\node_modules\src\container-instance.class.ts:54:36)
+    at Function.get (C:\backend-iot\backend-iot\node_modules\src\container.class.ts:61:32)
+    at new DeviceRoute (C:\backend-iot\backend-iot\src\device\device.route.ts:16:52)
+    at Object.<anonymous> (C:\backend-iot\backend-iot\src\server.ts:14:3)
+    at Module._compile (node:internal/modules/cjs/loader:1529:14)
+    at Module.m._compile (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1618:23)
+2025-05-16 08:49:51 error: [GET] /api/v1/device >> StatusCode:: 404, Message:: Authentication token missing
+2025-05-16 08:50:04 error: [POST] /api/v1/device >> StatusCode:: 404, Message:: Authentication token missing
+2025-05-16 08:50:08 error: [PUT] /api/v1/device >> StatusCode:: 404, Message:: Authentication token missing
+2025-05-16 08:50:13 error: [DELETE] /api/v1/device >> StatusCode:: 404, Message:: Authentication token missing
+2025-05-16 08:51:56 error: [GET] /api/v1/device >> StatusCode:: 500, Message:: Method not implemented.
+2025-05-16 08:52:07 error: [POST] /api/v1/device >> StatusCode:: 409, Message:: id should not be empty,id must be a string, name should not be empty,name must be a string
+2025-05-16 08:52:14 error: [PUT] /api/v1/device >> StatusCode:: 409, Message:: _id should not be empty,_id must be a string, id should not be empty,id must be a string, name should not be empty,name must be a string
+2025-05-16 08:52:32 error: [DELETE] /api/v1/device >> StatusCode:: 409, Message:: _id should not be empty,_id must be a string
+2025-05-16 08:53:03 error: [GET] /api/v1/device >> StatusCode:: 500, Message:: Method not implemented.

@@ -1,0 +1,46 @@
+2025-05-02 15:02:50 error: uncaughtException: imp is not defined
+ReferenceError: imp is not defined
+    at Object.<anonymous> (C:\backend-iot\backend-iot\src\server.ts:3:1)
+    at Module._compile (node:internal/modules/cjs/loader:1529:14)
+    at Module.m._compile (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1618:23)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1613:10)
+    at Object.require.extensions.<computed> [as .ts] (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1621:12)
+    at Module.load (node:internal/modules/cjs/loader:1275:32)
+    at Function.Module._load (node:internal/modules/cjs/loader:1096:12)
+    at Function.executeUserEntryPoint [as runMain] (node:internal/modules/run_main:164:12)
+    at phase4 (C:\backend-iot\backend-iot\node_modules\ts-node\src\bin.ts:649:14)
+    at bootstrap (C:\backend-iot\backend-iot\node_modules\ts-node\src\bin.ts:95:10)
+2025-05-02 15:02:51 error: uncaughtException: impo is not defined
+ReferenceError: impo is not defined
+    at Object.<anonymous> (C:\backend-iot\backend-iot\src\server.ts:3:1)
+    at Module._compile (node:internal/modules/cjs/loader:1529:14)
+    at Module.m._compile (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1618:23)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1613:10)
+    at Object.require.extensions.<computed> [as .ts] (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1621:12)
+    at Module.load (node:internal/modules/cjs/loader:1275:32)
+    at Function.Module._load (node:internal/modules/cjs/loader:1096:12)
+    at Function.executeUserEntryPoint [as runMain] (node:internal/modules/run_main:164:12)
+    at phase4 (C:\backend-iot\backend-iot\node_modules\ts-node\src\bin.ts:649:14)
+    at bootstrap (C:\backend-iot\backend-iot\node_modules\ts-node\src\bin.ts:95:10)
+2025-05-02 15:26:00 error: uncaughtException: ⨯ Unable to compile TypeScript:
+[96msrc/hello_world/hello_world.controller.ts[0m:[93m23[0m:[93m1[0m - [91merror[0m[90m TS1005: [0m'}' expected.
+
+[7m23[0m 
+[7m  [0m [91m[0m
+
+TSError: ⨯ Unable to compile TypeScript:
+[96msrc/hello_world/hello_world.controller.ts[0m:[93m23[0m:[93m1[0m - [91merror[0m[90m TS1005: [0m'}' expected.
+
+[7m23[0m 
+[7m  [0m [91m[0m
+
+    at createTSError (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:859:12)
+    at reportTSError (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:863:19)
+    at C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1379:34
+    at Object.compile (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1458:13)
+    at Module.m._compile (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1617:30)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1613:10)
+    at Object.require.extensions.<computed> [as .ts] (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1621:12)
+    at Module.load (node:internal/modules/cjs/loader:1275:32)
+    at Function.Module._load (node:internal/modules/cjs/loader:1096:12)
+    at Module.require (node:internal/modules/cjs/loader:1298:19)

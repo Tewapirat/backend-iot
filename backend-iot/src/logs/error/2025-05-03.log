@@ -1,0 +1,1791 @@
+2025-05-03 14:05:34 error: uncaughtException: connect ECONNREFUSED 127.0.0.1:27017
+MongooseServerSelectionError: connect ECONNREFUSED 127.0.0.1:27017
+    at NativeConnection.Connection.openUri (C:\backend-iot\backend-iot\node_modules\mongoose\lib\connection.js:825:32)
+    at C:\backend-iot\backend-iot\node_modules\mongoose\lib\index.js:414:10
+    at C:\backend-iot\backend-iot\node_modules\mongoose\lib\helpers\promiseOrCallback.js:41:5
+    at new Promise (<anonymous>)
+    at promiseOrCallback (C:\backend-iot\backend-iot\node_modules\mongoose\lib\helpers\promiseOrCallback.js:40:10)
+    at Mongoose._promiseOrCallback (C:\backend-iot\backend-iot\node_modules\mongoose\lib\index.js:1290:10)
+    at Mongoose.connect (C:\backend-iot\backend-iot\node_modules\mongoose\lib\index.js:413:20)
+    at dbConnection (C:\backend-iot\backend-iot\src\common\database\index.ts:18:16)
+    at App.connectToDatabase (C:\backend-iot\backend-iot\src\app.ts:56:23)
+    at new App (C:\backend-iot\backend-iot\src\app.ts:35:10)
+2025-05-03 14:07:58 error: uncaughtException: connect ECONNREFUSED 127.0.0.1:27017
+MongooseServerSelectionError: connect ECONNREFUSED 127.0.0.1:27017
+    at NativeConnection.Connection.openUri (C:\backend-iot\backend-iot\node_modules\mongoose\lib\connection.js:825:32)
+    at C:\backend-iot\backend-iot\node_modules\mongoose\lib\index.js:414:10
+    at C:\backend-iot\backend-iot\node_modules\mongoose\lib\helpers\promiseOrCallback.js:41:5
+    at new Promise (<anonymous>)
+    at promiseOrCallback (C:\backend-iot\backend-iot\node_modules\mongoose\lib\helpers\promiseOrCallback.js:40:10)
+    at Mongoose._promiseOrCallback (C:\backend-iot\backend-iot\node_modules\mongoose\lib\index.js:1290:10)
+    at Mongoose.connect (C:\backend-iot\backend-iot\node_modules\mongoose\lib\index.js:413:20)
+    at dbConnection (C:\backend-iot\backend-iot\src\common\database\index.ts:18:16)
+    at App.connectToDatabase (C:\backend-iot\backend-iot\src\app.ts:56:23)
+    at new App (C:\backend-iot\backend-iot\src\app.ts:35:10)
+2025-05-03 14:27:23 error: uncaughtException: connect ECONNREFUSED 127.0.0.1:27017
+MongooseServerSelectionError: connect ECONNREFUSED 127.0.0.1:27017
+    at NativeConnection.Connection.openUri (C:\backend-iot\backend-iot\node_modules\mongoose\lib\connection.js:825:32)
+    at C:\backend-iot\backend-iot\node_modules\mongoose\lib\index.js:414:10
+    at C:\backend-iot\backend-iot\node_modules\mongoose\lib\helpers\promiseOrCallback.js:41:5
+    at new Promise (<anonymous>)
+    at promiseOrCallback (C:\backend-iot\backend-iot\node_modules\mongoose\lib\helpers\promiseOrCallback.js:40:10)
+    at Mongoose._promiseOrCallback (C:\backend-iot\backend-iot\node_modules\mongoose\lib\index.js:1290:10)
+    at Mongoose.connect (C:\backend-iot\backend-iot\node_modules\mongoose\lib\index.js:413:20)
+    at dbConnection (C:\backend-iot\backend-iot\src\common\database\index.ts:18:16)
+    at App.connectToDatabase (C:\backend-iot\backend-iot\src\app.ts:56:23)
+    at new App (C:\backend-iot\backend-iot\src\app.ts:35:10)
+2025-05-03 14:32:01 error: uncaughtException: Missing initializer in const declaration
+C:\backend-iot\backend-iot\src\hello_world\hello_world.controller.ts:12
+            const str;
+                  ^^^
+
+SyntaxError: Missing initializer in const declaration
+    at wrapSafe (node:internal/modules/cjs/loader:1472:18)
+    at Module._compile (node:internal/modules/cjs/loader:1501:20)
+    at Module.m._compile (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1618:23)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1613:10)
+    at Object.require.extensions.<computed> [as .ts] (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1621:12)
+    at Module.load (node:internal/modules/cjs/loader:1275:32)
+    at Function.Module._load (node:internal/modules/cjs/loader:1096:12)
+    at Module.require (node:internal/modules/cjs/loader:1298:19)
+    at require (node:internal/modules/helpers:182:18)
+    at Object.<anonymous> (C:\backend-iot\backend-iot\src\hello_world\hello_world.route.ts:3:1)
+2025-05-03 14:32:03 error: uncaughtException: Missing initializer in const declaration
+C:\backend-iot\backend-iot\src\hello_world\hello_world.controller.ts:12
+            const string;
+                  ^^^^^^
+
+SyntaxError: Missing initializer in const declaration
+    at wrapSafe (node:internal/modules/cjs/loader:1472:18)
+    at Module._compile (node:internal/modules/cjs/loader:1501:20)
+    at Module.m._compile (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1618:23)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1613:10)
+    at Object.require.extensions.<computed> [as .ts] (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1621:12)
+    at Module.load (node:internal/modules/cjs/loader:1275:32)
+    at Function.Module._load (node:internal/modules/cjs/loader:1096:12)
+    at Module.require (node:internal/modules/cjs/loader:1298:19)
+    at require (node:internal/modules/helpers:182:18)
+    at Object.<anonymous> (C:\backend-iot\backend-iot\src\hello_world\hello_world.route.ts:3:1)
+2025-05-03 14:32:18 error: uncaughtException: ⨯ Unable to compile TypeScript:
+[96msrc/hello_world/hello_world.controller.ts[0m:[93m14[0m:[93m8[0m - [91merror[0m[90m TS1005: [0m',' expected.
+
+[7m14[0m     res.status(200).json({message: "GET:Hello World"})
+[7m  [0m [91m       ~[0m
+[96msrc/hello_world/hello_world.controller.ts[0m:[93m14[0m:[93m15[0m - [91merror[0m[90m TS1005: [0m',' expected.
+
+[7m14[0m     res.status(200).json({message: "GET:Hello World"})
+[7m  [0m [91m              ~[0m
+
+TSError: ⨯ Unable to compile TypeScript:
+[96msrc/hello_world/hello_world.controller.ts[0m:[93m14[0m:[93m8[0m - [91merror[0m[90m TS1005: [0m',' expected.
+
+[7m14[0m     res.status(200).json({message: "GET:Hello World"})
+[7m  [0m [91m       ~[0m
+[96msrc/hello_world/hello_world.controller.ts[0m:[93m14[0m:[93m15[0m - [91merror[0m[90m TS1005: [0m',' expected.
+
+[7m14[0m     res.status(200).json({message: "GET:Hello World"})
+[7m  [0m [91m              ~[0m
+
+    at createTSError (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:859:12)
+    at reportTSError (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:863:19)
+    at C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1379:34
+    at Object.compile (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1458:13)
+    at Module.m._compile (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1617:30)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1613:10)
+    at Object.require.extensions.<computed> [as .ts] (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1621:12)
+    at Module.load (node:internal/modules/cjs/loader:1275:32)
+    at Function.Module._load (node:internal/modules/cjs/loader:1096:12)
+    at Module.require (node:internal/modules/cjs/loader:1298:19)
+2025-05-03 14:32:23 error: uncaughtException: ⨯ Unable to compile TypeScript:
+[96msrc/hello_world/hello_world.controller.ts[0m:[93m13[0m:[93m14[0m - [91merror[0m[90m TS1005: [0m',' expected.
+
+[7m13[0m     const id str
+[7m  [0m [91m             ~~~[0m
+
+TSError: ⨯ Unable to compile TypeScript:
+[96msrc/hello_world/hello_world.controller.ts[0m:[93m13[0m:[93m14[0m - [91merror[0m[90m TS1005: [0m',' expected.
+
+[7m13[0m     const id str
+[7m  [0m [91m             ~~~[0m
+
+    at createTSError (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:859:12)
+    at reportTSError (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:863:19)
+    at C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1379:34
+    at Object.compile (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1458:13)
+    at Module.m._compile (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1617:30)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1613:10)
+    at Object.require.extensions.<computed> [as .ts] (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1621:12)
+    at Module.load (node:internal/modules/cjs/loader:1275:32)
+    at Function.Module._load (node:internal/modules/cjs/loader:1096:12)
+    at Module.require (node:internal/modules/cjs/loader:1298:19)
+2025-05-03 14:32:26 error: uncaughtException: ⨯ Unable to compile TypeScript:
+[96msrc/hello_world/hello_world.controller.ts[0m:[93m13[0m:[93m14[0m - [91merror[0m[90m TS1005: [0m',' expected.
+
+[7m13[0m     const id string
+[7m  [0m [91m             ~~~~~~[0m
+
+TSError: ⨯ Unable to compile TypeScript:
+[96msrc/hello_world/hello_world.controller.ts[0m:[93m13[0m:[93m14[0m - [91merror[0m[90m TS1005: [0m',' expected.
+
+[7m13[0m     const id string
+[7m  [0m [91m             ~~~~~~[0m
+
+    at createTSError (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:859:12)
+    at reportTSError (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:863:19)
+    at C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1379:34
+    at Object.compile (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1458:13)
+    at Module.m._compile (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1617:30)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1613:10)
+    at Object.require.extensions.<computed> [as .ts] (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1621:12)
+    at Module.load (node:internal/modules/cjs/loader:1275:32)
+    at Function.Module._load (node:internal/modules/cjs/loader:1096:12)
+    at Module.require (node:internal/modules/cjs/loader:1298:19)
+2025-05-03 14:32:28 error: uncaughtException: ⨯ Unable to compile TypeScript:
+[96msrc/hello_world/hello_world.controller.ts[0m:[93m13[0m:[93m14[0m - [91merror[0m[90m TS1005: [0m',' expected.
+
+[7m13[0m     const id string = r
+[7m  [0m [91m             ~~~~~~[0m
+
+TSError: ⨯ Unable to compile TypeScript:
+[96msrc/hello_world/hello_world.controller.ts[0m:[93m13[0m:[93m14[0m - [91merror[0m[90m TS1005: [0m',' expected.
+
+[7m13[0m     const id string = r
+[7m  [0m [91m             ~~~~~~[0m
+
+    at createTSError (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:859:12)
+    at reportTSError (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:863:19)
+    at C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1379:34
+    at Object.compile (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1458:13)
+    at Module.m._compile (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1617:30)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1613:10)
+    at Object.require.extensions.<computed> [as .ts] (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1621:12)
+    at Module.load (node:internal/modules/cjs/loader:1275:32)
+    at Function.Module._load (node:internal/modules/cjs/loader:1096:12)
+    at Module.require (node:internal/modules/cjs/loader:1298:19)
+2025-05-03 14:32:30 error: uncaughtException: ⨯ Unable to compile TypeScript:
+[96msrc/hello_world/hello_world.controller.ts[0m:[93m13[0m:[93m14[0m - [91merror[0m[90m TS1005: [0m',' expected.
+
+[7m13[0m     const id string = req.params.id;
+[7m  [0m [91m             ~~~~~~[0m
+
+TSError: ⨯ Unable to compile TypeScript:
+[96msrc/hello_world/hello_world.controller.ts[0m:[93m13[0m:[93m14[0m - [91merror[0m[90m TS1005: [0m',' expected.
+
+[7m13[0m     const id string = req.params.id;
+[7m  [0m [91m             ~~~~~~[0m
+
+    at createTSError (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:859:12)
+    at reportTSError (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:863:19)
+    at C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1379:34
+    at Object.compile (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1458:13)
+    at Module.m._compile (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1617:30)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1613:10)
+    at Object.require.extensions.<computed> [as .ts] (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1621:12)
+    at Module.load (node:internal/modules/cjs/loader:1275:32)
+    at Function.Module._load (node:internal/modules/cjs/loader:1096:12)
+    at Module.require (node:internal/modules/cjs/loader:1298:19)
+2025-05-03 14:32:33 error: uncaughtException: ⨯ Unable to compile TypeScript:
+[96msrc/hello_world/hello_world.controller.ts[0m:[93m13[0m:[93m14[0m - [91merror[0m[90m TS1005: [0m',' expected.
+
+[7m13[0m     const id string = req.params.id
+[7m  [0m [91m             ~~~~~~[0m
+
+TSError: ⨯ Unable to compile TypeScript:
+[96msrc/hello_world/hello_world.controller.ts[0m:[93m13[0m:[93m14[0m - [91merror[0m[90m TS1005: [0m',' expected.
+
+[7m13[0m     const id string = req.params.id
+[7m  [0m [91m             ~~~~~~[0m
+
+    at createTSError (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:859:12)
+    at reportTSError (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:863:19)
+    at C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1379:34
+    at Object.compile (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1458:13)
+    at Module.m._compile (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1617:30)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1613:10)
+    at Object.require.extensions.<computed> [as .ts] (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1621:12)
+    at Module.load (node:internal/modules/cjs/loader:1275:32)
+    at Function.Module._load (node:internal/modules/cjs/loader:1096:12)
+    at Module.require (node:internal/modules/cjs/loader:1298:19)
+2025-05-03 14:46:42 error: uncaughtException: ⨯ Unable to compile TypeScript:
+[96msrc/hello_world/hello_world.controller.ts[0m:[93m25[0m:[93m59[0m - [91merror[0m[90m TS1005: [0m',' expected.
+
+[7m25[0m     res.status(200).json({message: "PUT:Hello World"}, obj: obj)
+[7m  [0m [91m                                                          ~[0m
+
+TSError: ⨯ Unable to compile TypeScript:
+[96msrc/hello_world/hello_world.controller.ts[0m:[93m25[0m:[93m59[0m - [91merror[0m[90m TS1005: [0m',' expected.
+
+[7m25[0m     res.status(200).json({message: "PUT:Hello World"}, obj: obj)
+[7m  [0m [91m                                                          ~[0m
+
+    at createTSError (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:859:12)
+    at reportTSError (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:863:19)
+    at C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1379:34
+    at Object.compile (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1458:13)
+    at Module.m._compile (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1617:30)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1613:10)
+    at Object.require.extensions.<computed> [as .ts] (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1621:12)
+    at Module.load (node:internal/modules/cjs/loader:1275:32)
+    at Function.Module._load (node:internal/modules/cjs/loader:1096:12)
+    at Module.require (node:internal/modules/cjs/loader:1298:19)
+2025-05-03 15:28:03 error: uncaughtException: Route.post() requires a callback function but got a [object Undefined]
+Error: Route.post() requires a callback function but got a [object Undefined]
+    at Route.<computed> [as post] (C:\backend-iot\backend-iot\node_modules\express\lib\router\route.js:216:15)
+    at Function.proto.<computed> [as post] (C:\backend-iot\backend-iot\node_modules\express\lib\router\index.js:521:19)
+    at UserRoute.initializeRoutes (C:\backend-iot\backend-iot\src\user\schemas\user.route.ts:19:17)
+    at new UserRoute (C:\backend-iot\backend-iot\src\user\schemas\user.route.ts:13:10)
+    at Object.<anonymous> (C:\backend-iot\backend-iot\src\server.ts:10:3)
+    at Module._compile (node:internal/modules/cjs/loader:1529:14)
+    at Module.m._compile (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1618:23)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1613:10)
+    at Object.require.extensions.<computed> [as .ts] (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1621:12)
+    at Module.load (node:internal/modules/cjs/loader:1275:32)
+2025-05-03 15:29:51 error: uncaughtException: impoe is not defined
+ReferenceError: impoe is not defined
+    at Object.<anonymous> (C:\backend-iot\backend-iot\src\user\schemas\user.route.ts:5:1)
+    at Module._compile (node:internal/modules/cjs/loader:1529:14)
+    at Module.m._compile (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1618:23)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1613:10)
+    at Object.require.extensions.<computed> [as .ts] (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1621:12)
+    at Module.load (node:internal/modules/cjs/loader:1275:32)
+    at Function.Module._load (node:internal/modules/cjs/loader:1096:12)
+    at Module.require (node:internal/modules/cjs/loader:1298:19)
+    at require (node:internal/modules/helpers:182:18)
+    at Object.<anonymous> (C:\backend-iot\backend-iot\src\server.ts:4:1)
+2025-05-03 15:29:53 error: uncaughtException: imp is not defined
+ReferenceError: imp is not defined
+    at Object.<anonymous> (C:\backend-iot\backend-iot\src\user\schemas\user.route.ts:5:1)
+    at Module._compile (node:internal/modules/cjs/loader:1529:14)
+    at Module.m._compile (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1618:23)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1613:10)
+    at Object.require.extensions.<computed> [as .ts] (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1621:12)
+    at Module.load (node:internal/modules/cjs/loader:1275:32)
+    at Function.Module._load (node:internal/modules/cjs/loader:1096:12)
+    at Module.require (node:internal/modules/cjs/loader:1298:19)
+    at require (node:internal/modules/helpers:182:18)
+    at Object.<anonymous> (C:\backend-iot\backend-iot\src\server.ts:4:1)
+2025-05-03 15:29:55 error: uncaughtException: ⨯ Unable to compile TypeScript:
+[96msrc/user/schemas/user.route.ts[0m:[93m7[0m:[93m1[0m - [91merror[0m[90m TS1109: [0mExpression expected.
+
+[7m7[0m export class UserRoute implements Routes {
+[7m [0m [91m~~~~~~[0m
+
+TSError: ⨯ Unable to compile TypeScript:
+[96msrc/user/schemas/user.route.ts[0m:[93m7[0m:[93m1[0m - [91merror[0m[90m TS1109: [0mExpression expected.
+
+[7m7[0m export class UserRoute implements Routes {
+[7m [0m [91m~~~~~~[0m
+
+    at createTSError (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:859:12)
+    at reportTSError (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:863:19)
+    at C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1379:34
+    at Object.compile (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1458:13)
+    at Module.m._compile (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1617:30)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1613:10)
+    at Object.require.extensions.<computed> [as .ts] (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1621:12)
+    at Module.load (node:internal/modules/cjs/loader:1275:32)
+    at Function.Module._load (node:internal/modules/cjs/loader:1096:12)
+    at Module.require (node:internal/modules/cjs/loader:1298:19)
+2025-05-03 15:29:58 error: uncaughtException: ⨯ Unable to compile TypeScript:
+[96msrc/user/schemas/user.route.ts[0m:[93m7[0m:[93m1[0m - [91merror[0m[90m TS1005: [0m'=' expected.
+
+[7m7[0m export class UserRoute implements Routes {
+[7m [0m [91m~~~~~~[0m
+
+TSError: ⨯ Unable to compile TypeScript:
+[96msrc/user/schemas/user.route.ts[0m:[93m7[0m:[93m1[0m - [91merror[0m[90m TS1005: [0m'=' expected.
+
+[7m7[0m export class UserRoute implements Routes {
+[7m [0m [91m~~~~~~[0m
+
+    at createTSError (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:859:12)
+    at reportTSError (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:863:19)
+    at C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1379:34
+    at Object.compile (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1458:13)
+    at Module.m._compile (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1617:30)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1613:10)
+    at Object.require.extensions.<computed> [as .ts] (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1621:12)
+    at Module.load (node:internal/modules/cjs/loader:1275:32)
+    at Function.Module._load (node:internal/modules/cjs/loader:1096:12)
+    at Module.require (node:internal/modules/cjs/loader:1298:19)
+2025-05-03 15:30:03 error: uncaughtException: ⨯ Unable to compile TypeScript:
+[96msrc/user/schemas/user.route.ts[0m:[93m7[0m:[93m1[0m - [91merror[0m[90m TS1005: [0m'=' expected.
+
+[7m7[0m export class UserRoute implements Routes {
+[7m [0m [91m~~~~~~[0m
+
+TSError: ⨯ Unable to compile TypeScript:
+[96msrc/user/schemas/user.route.ts[0m:[93m7[0m:[93m1[0m - [91merror[0m[90m TS1005: [0m'=' expected.
+
+[7m7[0m export class UserRoute implements Routes {
+[7m [0m [91m~~~~~~[0m
+
+    at createTSError (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:859:12)
+    at reportTSError (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:863:19)
+    at C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1379:34
+    at Object.compile (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1458:13)
+    at Module.m._compile (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1617:30)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1613:10)
+    at Object.require.extensions.<computed> [as .ts] (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1621:12)
+    at Module.load (node:internal/modules/cjs/loader:1275:32)
+    at Function.Module._load (node:internal/modules/cjs/loader:1096:12)
+    at Module.require (node:internal/modules/cjs/loader:1298:19)
+2025-05-03 15:30:14 error: uncaughtException: ⨯ Unable to compile TypeScript:
+[96msrc/user/schemas/user.route.ts[0m:[93m7[0m:[93m1[0m - [91merror[0m[90m TS1005: [0m'=' expected.
+
+[7m7[0m export class UserRoute implements Routes {
+[7m [0m [91m~~~~~~[0m
+
+TSError: ⨯ Unable to compile TypeScript:
+[96msrc/user/schemas/user.route.ts[0m:[93m7[0m:[93m1[0m - [91merror[0m[90m TS1005: [0m'=' expected.
+
+[7m7[0m export class UserRoute implements Routes {
+[7m [0m [91m~~~~~~[0m
+
+    at createTSError (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:859:12)
+    at reportTSError (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:863:19)
+    at C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1379:34
+    at Object.compile (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1458:13)
+    at Module.m._compile (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1617:30)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1613:10)
+    at Object.require.extensions.<computed> [as .ts] (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1621:12)
+    at Module.load (node:internal/modules/cjs/loader:1275:32)
+    at Function.Module._load (node:internal/modules/cjs/loader:1096:12)
+    at Module.require (node:internal/modules/cjs/loader:1298:19)
+2025-05-03 15:30:18 error: uncaughtException: Route.post() requires a callback function but got a [object Undefined]
+Error: Route.post() requires a callback function but got a [object Undefined]
+    at Route.<computed> [as post] (C:\backend-iot\backend-iot\node_modules\express\lib\router\route.js:216:15)
+    at Function.proto.<computed> [as post] (C:\backend-iot\backend-iot\node_modules\express\lib\router\index.js:521:19)
+    at UserRoute.initializeRoutes (C:\backend-iot\backend-iot\src\user\schemas\user.route.ts:20:17)
+    at new UserRoute (C:\backend-iot\backend-iot\src\user\schemas\user.route.ts:14:10)
+    at Object.<anonymous> (C:\backend-iot\backend-iot\src\server.ts:10:3)
+    at Module._compile (node:internal/modules/cjs/loader:1529:14)
+    at Module.m._compile (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1618:23)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1613:10)
+    at Object.require.extensions.<computed> [as .ts] (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1621:12)
+    at Module.load (node:internal/modules/cjs/loader:1275:32)
+2025-05-03 15:30:35 error: uncaughtException: Route.post() requires a callback function but got a [object Undefined]
+Error: Route.post() requires a callback function but got a [object Undefined]
+    at Route.<computed> [as post] (C:\backend-iot\backend-iot\node_modules\express\lib\router\route.js:216:15)
+    at Function.proto.<computed> [as post] (C:\backend-iot\backend-iot\node_modules\express\lib\router\index.js:521:19)
+    at UserRoute.initializeRoutes (C:\backend-iot\backend-iot\src\user\schemas\user.route.ts:21:17)
+    at new UserRoute (C:\backend-iot\backend-iot\src\user\schemas\user.route.ts:15:10)
+    at Object.<anonymous> (C:\backend-iot\backend-iot\src\server.ts:10:3)
+    at Module._compile (node:internal/modules/cjs/loader:1529:14)
+    at Module.m._compile (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1618:23)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1613:10)
+    at Object.require.extensions.<computed> [as .ts] (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1621:12)
+    at Module.load (node:internal/modules/cjs/loader:1275:32)
+2025-05-03 15:30:39 error: uncaughtException: Route.post() requires a callback function but got a [object Undefined]
+Error: Route.post() requires a callback function but got a [object Undefined]
+    at Route.<computed> [as post] (C:\backend-iot\backend-iot\node_modules\express\lib\router\route.js:216:15)
+    at Function.proto.<computed> [as post] (C:\backend-iot\backend-iot\node_modules\express\lib\router\index.js:521:19)
+    at UserRoute.initializeRoutes (C:\backend-iot\backend-iot\src\user\schemas\user.route.ts:20:17)
+    at new UserRoute (C:\backend-iot\backend-iot\src\user\schemas\user.route.ts:14:10)
+    at Object.<anonymous> (C:\backend-iot\backend-iot\src\server.ts:10:3)
+    at Module._compile (node:internal/modules/cjs/loader:1529:14)
+    at Module.m._compile (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1618:23)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1613:10)
+    at Object.require.extensions.<computed> [as .ts] (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1621:12)
+    at Module.load (node:internal/modules/cjs/loader:1275:32)
+2025-05-03 15:30:46 error: uncaughtException: ⨯ Unable to compile TypeScript:
+[96msrc/user/schemas/user.route.ts[0m:[93m8[0m:[93m1[0m - [91merror[0m[90m TS1109: [0mExpression expected.
+
+[7m8[0m export class UserRoute implements Routes {
+[7m [0m [91m~~~~~~[0m
+
+TSError: ⨯ Unable to compile TypeScript:
+[96msrc/user/schemas/user.route.ts[0m:[93m8[0m:[93m1[0m - [91merror[0m[90m TS1109: [0mExpression expected.
+
+[7m8[0m export class UserRoute implements Routes {
+[7m [0m [91m~~~~~~[0m
+
+    at createTSError (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:859:12)
+    at reportTSError (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:863:19)
+    at C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1379:34
+    at Object.compile (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1458:13)
+    at Module.m._compile (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1617:30)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1613:10)
+    at Object.require.extensions.<computed> [as .ts] (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1621:12)
+    at Module.load (node:internal/modules/cjs/loader:1275:32)
+    at Function.Module._load (node:internal/modules/cjs/loader:1096:12)
+    at Module.require (node:internal/modules/cjs/loader:1298:19)
+2025-05-03 15:30:49 error: uncaughtException: Route.post() requires a callback function but got a [object Undefined]
+Error: Route.post() requires a callback function but got a [object Undefined]
+    at Route.<computed> [as post] (C:\backend-iot\backend-iot\node_modules\express\lib\router\route.js:216:15)
+    at Function.proto.<computed> [as post] (C:\backend-iot\backend-iot\node_modules\express\lib\router\index.js:521:19)
+    at UserRoute.initializeRoutes (C:\backend-iot\backend-iot\src\user\schemas\user.route.ts:21:17)
+    at new UserRoute (C:\backend-iot\backend-iot\src\user\schemas\user.route.ts:15:10)
+    at Object.<anonymous> (C:\backend-iot\backend-iot\src\server.ts:10:3)
+    at Module._compile (node:internal/modules/cjs/loader:1529:14)
+    at Module.m._compile (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1618:23)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1613:10)
+    at Object.require.extensions.<computed> [as .ts] (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1621:12)
+    at Module.load (node:internal/modules/cjs/loader:1275:32)
+2025-05-03 15:31:05 error: uncaughtException: ⨯ Unable to compile TypeScript:
+[96msrc/user/schemas/user.route.ts[0m:[93m7[0m:[93m1[0m - [91merror[0m[90m TS1109: [0mExpression expected.
+
+[7m7[0m export class UserRoute implements Routes {
+[7m [0m [91m~~~~~~[0m
+
+TSError: ⨯ Unable to compile TypeScript:
+[96msrc/user/schemas/user.route.ts[0m:[93m7[0m:[93m1[0m - [91merror[0m[90m TS1109: [0mExpression expected.
+
+[7m7[0m export class UserRoute implements Routes {
+[7m [0m [91m~~~~~~[0m
+
+    at createTSError (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:859:12)
+    at reportTSError (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:863:19)
+    at C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1379:34
+    at Object.compile (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1458:13)
+    at Module.m._compile (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1617:30)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1613:10)
+    at Object.require.extensions.<computed> [as .ts] (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1621:12)
+    at Module.load (node:internal/modules/cjs/loader:1275:32)
+    at Function.Module._load (node:internal/modules/cjs/loader:1096:12)
+    at Module.require (node:internal/modules/cjs/loader:1298:19)
+2025-05-03 15:31:08 error: uncaughtException: ⨯ Unable to compile TypeScript:
+[96msrc/user/schemas/user.route.ts[0m:[93m7[0m:[93m1[0m - [91merror[0m[90m TS1005: [0m'from' expected.
+
+[7m7[0m export class UserRoute implements Routes {
+[7m [0m [91m~~~~~~[0m
+
+TSError: ⨯ Unable to compile TypeScript:
+[96msrc/user/schemas/user.route.ts[0m:[93m7[0m:[93m1[0m - [91merror[0m[90m TS1005: [0m'from' expected.
+
+[7m7[0m export class UserRoute implements Routes {
+[7m [0m [91m~~~~~~[0m
+
+    at createTSError (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:859:12)
+    at reportTSError (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:863:19)
+    at C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1379:34
+    at Object.compile (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1458:13)
+    at Module.m._compile (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1617:30)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1613:10)
+    at Object.require.extensions.<computed> [as .ts] (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1621:12)
+    at Module.load (node:internal/modules/cjs/loader:1275:32)
+    at Function.Module._load (node:internal/modules/cjs/loader:1096:12)
+    at Module.require (node:internal/modules/cjs/loader:1298:19)
+2025-05-03 15:31:13 error: uncaughtException: ⨯ Unable to compile TypeScript:
+[96msrc/user/schemas/user.route.ts[0m:[93m7[0m:[93m1[0m - [91merror[0m[90m TS1005: [0m'from' expected.
+
+[7m7[0m export class UserRoute implements Routes {
+[7m [0m [91m~~~~~~[0m
+
+TSError: ⨯ Unable to compile TypeScript:
+[96msrc/user/schemas/user.route.ts[0m:[93m7[0m:[93m1[0m - [91merror[0m[90m TS1005: [0m'from' expected.
+
+[7m7[0m export class UserRoute implements Routes {
+[7m [0m [91m~~~~~~[0m
+
+    at createTSError (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:859:12)
+    at reportTSError (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:863:19)
+    at C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1379:34
+    at Object.compile (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1458:13)
+    at Module.m._compile (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1617:30)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1613:10)
+    at Object.require.extensions.<computed> [as .ts] (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1621:12)
+    at Module.load (node:internal/modules/cjs/loader:1275:32)
+    at Function.Module._load (node:internal/modules/cjs/loader:1096:12)
+    at Module.require (node:internal/modules/cjs/loader:1298:19)
+2025-05-03 15:31:16 error: uncaughtException: Route.post() requires a callback function but got a [object Undefined]
+Error: Route.post() requires a callback function but got a [object Undefined]
+    at Route.<computed> [as post] (C:\backend-iot\backend-iot\node_modules\express\lib\router\route.js:216:15)
+    at Function.proto.<computed> [as post] (C:\backend-iot\backend-iot\node_modules\express\lib\router\index.js:521:19)
+    at UserRoute.initializeRoutes (C:\backend-iot\backend-iot\src\user\schemas\user.route.ts:20:17)
+    at new UserRoute (C:\backend-iot\backend-iot\src\user\schemas\user.route.ts:14:10)
+    at Object.<anonymous> (C:\backend-iot\backend-iot\src\server.ts:10:3)
+    at Module._compile (node:internal/modules/cjs/loader:1529:14)
+    at Module.m._compile (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1618:23)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1613:10)
+    at Object.require.extensions.<computed> [as .ts] (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1621:12)
+    at Module.load (node:internal/modules/cjs/loader:1275:32)
+2025-05-03 15:31:17 error: uncaughtException: Route.post() requires a callback function but got a [object Undefined]
+Error: Route.post() requires a callback function but got a [object Undefined]
+    at Route.<computed> [as post] (C:\backend-iot\backend-iot\node_modules\express\lib\router\route.js:216:15)
+    at Function.proto.<computed> [as post] (C:\backend-iot\backend-iot\node_modules\express\lib\router\index.js:521:19)
+    at UserRoute.initializeRoutes (C:\backend-iot\backend-iot\src\user\schemas\user.route.ts:20:17)
+    at new UserRoute (C:\backend-iot\backend-iot\src\user\schemas\user.route.ts:14:10)
+    at Object.<anonymous> (C:\backend-iot\backend-iot\src\server.ts:10:3)
+    at Module._compile (node:internal/modules/cjs/loader:1529:14)
+    at Module.m._compile (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1618:23)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1613:10)
+    at Object.require.extensions.<computed> [as .ts] (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1621:12)
+    at Module.load (node:internal/modules/cjs/loader:1275:32)
+2025-05-03 15:31:20 error: uncaughtException: Route.post() requires a callback function but got a [object Undefined]
+Error: Route.post() requires a callback function but got a [object Undefined]
+    at Route.<computed> [as post] (C:\backend-iot\backend-iot\node_modules\express\lib\router\route.js:216:15)
+    at Function.proto.<computed> [as post] (C:\backend-iot\backend-iot\node_modules\express\lib\router\index.js:521:19)
+    at UserRoute.initializeRoutes (C:\backend-iot\backend-iot\src\user\schemas\user.route.ts:22:17)
+    at new UserRoute (C:\backend-iot\backend-iot\src\user\schemas\user.route.ts:16:10)
+    at Object.<anonymous> (C:\backend-iot\backend-iot\src\server.ts:10:3)
+    at Module._compile (node:internal/modules/cjs/loader:1529:14)
+    at Module.m._compile (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1618:23)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1613:10)
+    at Object.require.extensions.<computed> [as .ts] (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1621:12)
+    at Module.load (node:internal/modules/cjs/loader:1275:32)
+2025-05-03 15:31:23 error: uncaughtException: Route.post() requires a callback function but got a [object Undefined]
+Error: Route.post() requires a callback function but got a [object Undefined]
+    at Route.<computed> [as post] (C:\backend-iot\backend-iot\node_modules\express\lib\router\route.js:216:15)
+    at Function.proto.<computed> [as post] (C:\backend-iot\backend-iot\node_modules\express\lib\router\index.js:521:19)
+    at UserRoute.initializeRoutes (C:\backend-iot\backend-iot\src\user\schemas\user.route.ts:20:17)
+    at new UserRoute (C:\backend-iot\backend-iot\src\user\schemas\user.route.ts:14:10)
+    at Object.<anonymous> (C:\backend-iot\backend-iot\src\server.ts:10:3)
+    at Module._compile (node:internal/modules/cjs/loader:1529:14)
+    at Module.m._compile (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1618:23)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1613:10)
+    at Object.require.extensions.<computed> [as .ts] (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1621:12)
+    at Module.load (node:internal/modules/cjs/loader:1275:32)
+2025-05-03 15:31:26 error: uncaughtException: Route.post() requires a callback function but got a [object Undefined]
+Error: Route.post() requires a callback function but got a [object Undefined]
+    at Route.<computed> [as post] (C:\backend-iot\backend-iot\node_modules\express\lib\router\route.js:216:15)
+    at Function.proto.<computed> [as post] (C:\backend-iot\backend-iot\node_modules\express\lib\router\index.js:521:19)
+    at UserRoute.initializeRoutes (C:\backend-iot\backend-iot\src\user\schemas\user.route.ts:22:17)
+    at new UserRoute (C:\backend-iot\backend-iot\src\user\schemas\user.route.ts:16:10)
+    at Object.<anonymous> (C:\backend-iot\backend-iot\src\server.ts:10:3)
+    at Module._compile (node:internal/modules/cjs/loader:1529:14)
+    at Module.m._compile (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1618:23)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1613:10)
+    at Object.require.extensions.<computed> [as .ts] (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1621:12)
+    at Module.load (node:internal/modules/cjs/loader:1275:32)
+2025-05-03 15:31:44 error: uncaughtException: ⨯ Unable to compile TypeScript:
+[96msrc/user/schemas/user.route.ts[0m:[93m22[0m:[93m54[0m - [91merror[0m[90m TS1003: [0mIdentifier expected.
+
+[7m22[0m     this.router.post(`${this.path}`, this.controller.);
+[7m  [0m [91m                                                     ~[0m
+
+TSError: ⨯ Unable to compile TypeScript:
+[96msrc/user/schemas/user.route.ts[0m:[93m22[0m:[93m54[0m - [91merror[0m[90m TS1003: [0mIdentifier expected.
+
+[7m22[0m     this.router.post(`${this.path}`, this.controller.);
+[7m  [0m [91m                                                     ~[0m
+
+    at createTSError (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:859:12)
+    at reportTSError (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:863:19)
+    at C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1379:34
+    at Object.compile (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1458:13)
+    at Module.m._compile (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1617:30)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1613:10)
+    at Object.require.extensions.<computed> [as .ts] (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1621:12)
+    at Module.load (node:internal/modules/cjs/loader:1275:32)
+    at Function.Module._load (node:internal/modules/cjs/loader:1096:12)
+    at Module.require (node:internal/modules/cjs/loader:1298:19)
+2025-05-03 15:31:57 error: uncaughtException: ⨯ Unable to compile TypeScript:
+[96msrc/user/schemas/user.route.ts[0m:[93m22[0m:[93m41[0m - [91merror[0m[90m TS1005: [0m',' expected.
+
+[7m22[0m     this.router.post(`${this.path}`, Vs this.controller.create);
+[7m  [0m [91m                                        ~~~~[0m
+
+TSError: ⨯ Unable to compile TypeScript:
+[96msrc/user/schemas/user.route.ts[0m:[93m22[0m:[93m41[0m - [91merror[0m[90m TS1005: [0m',' expected.
+
+[7m22[0m     this.router.post(`${this.path}`, Vs this.controller.create);
+[7m  [0m [91m                                        ~~~~[0m
+
+    at createTSError (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:859:12)
+    at reportTSError (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:863:19)
+    at C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1379:34
+    at Object.compile (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1458:13)
+    at Module.m._compile (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1617:30)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1613:10)
+    at Object.require.extensions.<computed> [as .ts] (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1621:12)
+    at Module.load (node:internal/modules/cjs/loader:1275:32)
+    at Function.Module._load (node:internal/modules/cjs/loader:1096:12)
+    at Module.require (node:internal/modules/cjs/loader:1298:19)
+2025-05-03 15:31:59 error: uncaughtException: ⨯ Unable to compile TypeScript:
+[96msrc/user/schemas/user.route.ts[0m:[93m22[0m:[93m59[0m - [91merror[0m[90m TS1005: [0m',' expected.
+
+[7m22[0m     this.router.post(`${this.path}`, ValidationMiddleware this.controller.create);
+[7m  [0m [91m                                                          ~~~~[0m
+
+TSError: ⨯ Unable to compile TypeScript:
+[96msrc/user/schemas/user.route.ts[0m:[93m22[0m:[93m59[0m - [91merror[0m[90m TS1005: [0m',' expected.
+
+[7m22[0m     this.router.post(`${this.path}`, ValidationMiddleware this.controller.create);
+[7m  [0m [91m                                                          ~~~~[0m
+
+    at createTSError (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:859:12)
+    at reportTSError (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:863:19)
+    at C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1379:34
+    at Object.compile (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1458:13)
+    at Module.m._compile (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1617:30)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1613:10)
+    at Object.require.extensions.<computed> [as .ts] (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1621:12)
+    at Module.load (node:internal/modules/cjs/loader:1275:32)
+    at Function.Module._load (node:internal/modules/cjs/loader:1096:12)
+    at Module.require (node:internal/modules/cjs/loader:1298:19)
+2025-05-03 15:32:02 error: uncaughtException: ⨯ Unable to compile TypeScript:
+[96msrc/user/schemas/user.route.ts[0m:[93m22[0m:[93m61[0m - [91merror[0m[90m TS1005: [0m',' expected.
+
+[7m22[0m     this.router.post(`${this.path}`, ValidationMiddleware() this.controller.create);
+[7m  [0m [91m                                                            ~~~~[0m
+
+TSError: ⨯ Unable to compile TypeScript:
+[96msrc/user/schemas/user.route.ts[0m:[93m22[0m:[93m61[0m - [91merror[0m[90m TS1005: [0m',' expected.
+
+[7m22[0m     this.router.post(`${this.path}`, ValidationMiddleware() this.controller.create);
+[7m  [0m [91m                                                            ~~~~[0m
+
+    at createTSError (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:859:12)
+    at reportTSError (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:863:19)
+    at C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1379:34
+    at Object.compile (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1458:13)
+    at Module.m._compile (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1617:30)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1613:10)
+    at Object.require.extensions.<computed> [as .ts] (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1621:12)
+    at Module.load (node:internal/modules/cjs/loader:1275:32)
+    at Function.Module._load (node:internal/modules/cjs/loader:1096:12)
+    at Module.require (node:internal/modules/cjs/loader:1298:19)
+2025-05-03 15:32:05 error: uncaughtException: ⨯ Unable to compile TypeScript:
+[96msrc/user/schemas/user.route.ts[0m:[93m22[0m:[93m74[0m - [91merror[0m[90m TS1005: [0m',' expected.
+
+[7m22[0m     this.router.post(`${this.path}`, ValidationMiddleware(CreateUserDto) this.controller.create);
+[7m  [0m [91m                                                                         ~~~~[0m
+
+TSError: ⨯ Unable to compile TypeScript:
+[96msrc/user/schemas/user.route.ts[0m:[93m22[0m:[93m74[0m - [91merror[0m[90m TS1005: [0m',' expected.
+
+[7m22[0m     this.router.post(`${this.path}`, ValidationMiddleware(CreateUserDto) this.controller.create);
+[7m  [0m [91m                                                                         ~~~~[0m
+
+    at createTSError (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:859:12)
+    at reportTSError (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:863:19)
+    at C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1379:34
+    at Object.compile (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1458:13)
+    at Module.m._compile (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1617:30)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1613:10)
+    at Object.require.extensions.<computed> [as .ts] (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1621:12)
+    at Module.load (node:internal/modules/cjs/loader:1275:32)
+    at Function.Module._load (node:internal/modules/cjs/loader:1096:12)
+    at Module.require (node:internal/modules/cjs/loader:1298:19)
+2025-05-03 18:27:40 error: [POST] /api/v1/user >> StatusCode:: 409, Message:: email must be an email
+2025-05-03 18:28:04 error: [POST] /api/v1/user >> StatusCode:: 409, Message:: email must be an email
+2025-05-03 18:28:14 error: [POST] /api/v1/user >> StatusCode:: 409, Message:: email must be an email
+2025-05-03 18:28:23 error: [POST] /api/v1/user >> StatusCode:: 409, Message:: email must be an email
+2025-05-03 18:28:46 error: [POST] /api/v1/user >> StatusCode:: 409, Message:: frist_name must be a string
+2025-05-03 19:08:48 error: uncaughtException: co is not defined
+ReferenceError: co is not defined
+    at new UserController (C:\backend-iot\backend-iot\src\user\schemas\user.controller.ts:7:21)
+    at ContainerInstance.getServiceValue (C:\backend-iot\backend-iot\node_modules\src\container-instance.class.ts:284:15)
+    at ContainerInstance.get (C:\backend-iot\backend-iot\node_modules\src\container-instance.class.ts:54:36)
+    at Function.get (C:\backend-iot\backend-iot\node_modules\src\container.class.ts:61:32)
+    at new UserRoute (C:\backend-iot\backend-iot\src\user\schemas\user.route.ts:13:34)
+    at Object.<anonymous> (C:\backend-iot\backend-iot\src\server.ts:10:3)
+    at Module._compile (node:internal/modules/cjs/loader:1529:14)
+    at Module.m._compile (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1618:23)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1613:10)
+    at Object.require.extensions.<computed> [as .ts] (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1621:12)
+2025-05-03 19:08:51 error: uncaughtException: C is not defined
+ReferenceError: C is not defined
+    at new UserController (C:\backend-iot\backend-iot\src\user\schemas\user.controller.ts:7:21)
+    at ContainerInstance.getServiceValue (C:\backend-iot\backend-iot\node_modules\src\container-instance.class.ts:284:15)
+    at ContainerInstance.get (C:\backend-iot\backend-iot\node_modules\src\container-instance.class.ts:54:36)
+    at Function.get (C:\backend-iot\backend-iot\node_modules\src\container.class.ts:61:32)
+    at new UserRoute (C:\backend-iot\backend-iot\src\user\schemas\user.route.ts:13:34)
+    at Object.<anonymous> (C:\backend-iot\backend-iot\src\server.ts:10:3)
+    at Module._compile (node:internal/modules/cjs/loader:1529:14)
+    at Module.m._compile (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1618:23)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1613:10)
+    at Object.require.extensions.<computed> [as .ts] (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1621:12)
+2025-05-03 19:08:52 error: uncaughtException: Cont is not defined
+ReferenceError: Cont is not defined
+    at new UserController (C:\backend-iot\backend-iot\src\user\schemas\user.controller.ts:7:21)
+    at ContainerInstance.getServiceValue (C:\backend-iot\backend-iot\node_modules\src\container-instance.class.ts:284:15)
+    at ContainerInstance.get (C:\backend-iot\backend-iot\node_modules\src\container-instance.class.ts:54:36)
+    at Function.get (C:\backend-iot\backend-iot\node_modules\src\container.class.ts:61:32)
+    at new UserRoute (C:\backend-iot\backend-iot\src\user\schemas\user.route.ts:13:34)
+    at Object.<anonymous> (C:\backend-iot\backend-iot\src\server.ts:10:3)
+    at Module._compile (node:internal/modules/cjs/loader:1529:14)
+    at Module.m._compile (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1618:23)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1613:10)
+    at Object.require.extensions.<computed> [as .ts] (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1621:12)
+2025-05-03 19:09:03 error: uncaughtException: winston_1.Container.length is not a function
+TypeError: winston_1.Container.length is not a function
+    at new UserController (C:\backend-iot\backend-iot\src\user\schemas\user.controller.ts:8:31)
+    at ContainerInstance.getServiceValue (C:\backend-iot\backend-iot\node_modules\src\container-instance.class.ts:284:15)
+    at ContainerInstance.get (C:\backend-iot\backend-iot\node_modules\src\container-instance.class.ts:54:36)
+    at Function.get (C:\backend-iot\backend-iot\node_modules\src\container.class.ts:61:32)
+    at new UserRoute (C:\backend-iot\backend-iot\src\user\schemas\user.route.ts:13:34)
+    at Object.<anonymous> (C:\backend-iot\backend-iot\src\server.ts:10:3)
+    at Module._compile (node:internal/modules/cjs/loader:1529:14)
+    at Module.m._compile (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1618:23)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1613:10)
+    at Object.require.extensions.<computed> [as .ts] (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1621:12)
+2025-05-03 19:09:07 error: uncaughtException: User is not defined
+ReferenceError: User is not defined
+    at new UserController (C:\backend-iot\backend-iot\src\user\schemas\user.controller.ts:8:38)
+    at ContainerInstance.getServiceValue (C:\backend-iot\backend-iot\node_modules\src\container-instance.class.ts:284:15)
+    at ContainerInstance.get (C:\backend-iot\backend-iot\node_modules\src\container-instance.class.ts:54:36)
+    at Function.get (C:\backend-iot\backend-iot\node_modules\src\container.class.ts:61:32)
+    at new UserRoute (C:\backend-iot\backend-iot\src\user\schemas\user.route.ts:13:34)
+    at Object.<anonymous> (C:\backend-iot\backend-iot\src\server.ts:10:3)
+    at Module._compile (node:internal/modules/cjs/loader:1529:14)
+    at Module.m._compile (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1618:23)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1613:10)
+    at Object.require.extensions.<computed> [as .ts] (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1621:12)
+2025-05-03 19:09:14 error: uncaughtException: Cannot find module 't'
+Require stack:
+- C:\backend-iot\backend-iot\src\user\schemas\user.controller.ts
+- C:\backend-iot\backend-iot\src\user\schemas\user.route.ts
+- C:\backend-iot\backend-iot\src\server.ts
+Error: Cannot find module 't'
+Require stack:
+- C:\backend-iot\backend-iot\src\user\schemas\user.controller.ts
+- C:\backend-iot\backend-iot\src\user\schemas\user.route.ts
+- C:\backend-iot\backend-iot\src\server.ts
+    at Function.Module._resolveFilename (node:internal/modules/cjs/loader:1212:15)
+    at Function.Module._resolveFilename.sharedData.moduleResolveFilenameHook.installedValue (C:\backend-iot\backend-iot\node_modules\@cspotcode\source-map-support\source-map-support.js:811:30)
+    at Function.Module._resolveFilename (C:\backend-iot\backend-iot\node_modules\tsconfig-paths\src\register.ts:115:36)
+    at Function.Module._load (node:internal/modules/cjs/loader:1043:27)
+    at Module.require (node:internal/modules/cjs/loader:1298:19)
+    at require (node:internal/modules/helpers:182:18)
+    at Object.<anonymous> (C:\backend-iot\backend-iot\src\user\schemas\user.controller.ts:3:1)
+    at Module._compile (node:internal/modules/cjs/loader:1529:14)
+    at Module.m._compile (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1618:23)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1613:10)
+2025-05-03 19:09:17 error: uncaughtException: User is not defined
+ReferenceError: User is not defined
+    at new UserController (C:\backend-iot\backend-iot\src\user\schemas\user.controller.ts:8:38)
+    at ContainerInstance.getServiceValue (C:\backend-iot\backend-iot\node_modules\src\container-instance.class.ts:284:15)
+    at ContainerInstance.get (C:\backend-iot\backend-iot\node_modules\src\container-instance.class.ts:54:36)
+    at Function.get (C:\backend-iot\backend-iot\node_modules\src\container.class.ts:61:32)
+    at new UserRoute (C:\backend-iot\backend-iot\src\user\schemas\user.route.ts:13:34)
+    at Object.<anonymous> (C:\backend-iot\backend-iot\src\server.ts:10:3)
+    at Module._compile (node:internal/modules/cjs/loader:1529:14)
+    at Module.m._compile (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1618:23)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1613:10)
+    at Object.require.extensions.<computed> [as .ts] (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1621:12)
+2025-05-03 19:09:25 error: uncaughtException: Service with "<UNKNOWN_IDENTIFIER>" identifier was not found in the container. Register it before usage via explicitly calling the "Container.set" function or using the "@Service()" decorator.
+ServiceNotFoundError: Service with "<UNKNOWN_IDENTIFIER>" identifier was not found in the container. Register it before usage via explicitly calling the "Container.set" function or using the "@Service()" decorator.
+    at ContainerInstance.get (C:\backend-iot\backend-iot\node_modules\src\container-instance.class.ts:75:11)
+    at Function.get (C:\backend-iot\backend-iot\node_modules\src\container.class.ts:61:32)
+    at new UserController (C:\backend-iot\backend-iot\src\user\schemas\user.controller.ts:8:31)
+    at ContainerInstance.getServiceValue (C:\backend-iot\backend-iot\node_modules\src\container-instance.class.ts:284:15)
+    at ContainerInstance.get (C:\backend-iot\backend-iot\node_modules\src\container-instance.class.ts:54:36)
+    at Function.get (C:\backend-iot\backend-iot\node_modules\src\container.class.ts:61:32)
+    at new UserRoute (C:\backend-iot\backend-iot\src\user\schemas\user.route.ts:13:34)
+    at Object.<anonymous> (C:\backend-iot\backend-iot\src\server.ts:10:3)
+    at Module._compile (node:internal/modules/cjs/loader:1529:14)
+    at Module.m._compile (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1618:23)
+2025-05-03 19:09:28 error: uncaughtException: User is not defined
+ReferenceError: User is not defined
+    at new UserController (C:\backend-iot\backend-iot\src\user\schemas\user.controller.ts:8:35)
+    at ContainerInstance.getServiceValue (C:\backend-iot\backend-iot\node_modules\src\container-instance.class.ts:284:15)
+    at ContainerInstance.get (C:\backend-iot\backend-iot\node_modules\src\container-instance.class.ts:54:36)
+    at Function.get (C:\backend-iot\backend-iot\node_modules\src\container.class.ts:61:32)
+    at new UserRoute (C:\backend-iot\backend-iot\src\user\schemas\user.route.ts:13:34)
+    at Object.<anonymous> (C:\backend-iot\backend-iot\src\server.ts:10:3)
+    at Module._compile (node:internal/modules/cjs/loader:1529:14)
+    at Module.m._compile (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1618:23)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1613:10)
+    at Object.require.extensions.<computed> [as .ts] (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1621:12)
+2025-05-03 19:09:42 error: uncaughtException: ⨯ Unable to compile TypeScript:
+[96msrc/user/schemas/user.controller.ts[0m:[93m13[0m:[93m8[0m - [91merror[0m[90m TS1005: [0m',' expected.
+
+[7m13[0m     res.status(200).json({message: "GET:User"})
+[7m  [0m [91m       ~[0m
+[96msrc/user/schemas/user.controller.ts[0m:[93m13[0m:[93m15[0m - [91merror[0m[90m TS1005: [0m',' expected.
+
+[7m13[0m     res.status(200).json({message: "GET:User"})
+[7m  [0m [91m              ~[0m
+
+TSError: ⨯ Unable to compile TypeScript:
+[96msrc/user/schemas/user.controller.ts[0m:[93m13[0m:[93m8[0m - [91merror[0m[90m TS1005: [0m',' expected.
+
+[7m13[0m     res.status(200).json({message: "GET:User"})
+[7m  [0m [91m       ~[0m
+[96msrc/user/schemas/user.controller.ts[0m:[93m13[0m:[93m15[0m - [91merror[0m[90m TS1005: [0m',' expected.
+
+[7m13[0m     res.status(200).json({message: "GET:User"})
+[7m  [0m [91m              ~[0m
+
+    at createTSError (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:859:12)
+    at reportTSError (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:863:19)
+    at C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1379:34
+    at Object.compile (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1458:13)
+    at Module.m._compile (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1617:30)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1613:10)
+    at Object.require.extensions.<computed> [as .ts] (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1621:12)
+    at Module.load (node:internal/modules/cjs/loader:1275:32)
+    at Function.Module._load (node:internal/modules/cjs/loader:1096:12)
+    at Module.require (node:internal/modules/cjs/loader:1298:19)
+2025-05-03 19:09:45 error: uncaughtException: Identifier 'res' has already been declared
+C:\backend-iot\backend-iot\src\user\schemas\user.controller.ts:12
+            const res;
+                  ^
+
+SyntaxError: Identifier 'res' has already been declared
+    at wrapSafe (node:internal/modules/cjs/loader:1472:18)
+    at Module._compile (node:internal/modules/cjs/loader:1501:20)
+    at Module.m._compile (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1618:23)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1613:10)
+    at Object.require.extensions.<computed> [as .ts] (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1621:12)
+    at Module.load (node:internal/modules/cjs/loader:1275:32)
+    at Function.Module._load (node:internal/modules/cjs/loader:1096:12)
+    at Module.require (node:internal/modules/cjs/loader:1298:19)
+    at require (node:internal/modules/helpers:182:18)
+    at Object.<anonymous> (C:\backend-iot\backend-iot\src\user\schemas\user.route.ts:4:1)
+2025-05-03 19:09:48 error: uncaughtException: Missing initializer in const declaration
+C:\backend-iot\backend-iot\src\user\schemas\user.controller.ts:12
+            const results;
+                  ^^^^^^^
+
+SyntaxError: Missing initializer in const declaration
+    at wrapSafe (node:internal/modules/cjs/loader:1472:18)
+    at Module._compile (node:internal/modules/cjs/loader:1501:20)
+    at Module.m._compile (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1618:23)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1613:10)
+    at Object.require.extensions.<computed> [as .ts] (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1621:12)
+    at Module.load (node:internal/modules/cjs/loader:1275:32)
+    at Function.Module._load (node:internal/modules/cjs/loader:1096:12)
+    at Module.require (node:internal/modules/cjs/loader:1298:19)
+    at require (node:internal/modules/helpers:182:18)
+    at Object.<anonymous> (C:\backend-iot\backend-iot\src\user\schemas\user.route.ts:4:1)
+2025-05-03 19:09:49 error: uncaughtException: ⨯ Unable to compile TypeScript:
+[96msrc/user/schemas/user.controller.ts[0m:[93m13[0m:[93m15[0m - [91merror[0m[90m TS1005: [0m',' expected.
+
+[7m13[0m     res.status(200).json({message: "GET:User"})
+[7m  [0m [91m              ~[0m
+
+TSError: ⨯ Unable to compile TypeScript:
+[96msrc/user/schemas/user.controller.ts[0m:[93m13[0m:[93m15[0m - [91merror[0m[90m TS1005: [0m',' expected.
+
+[7m13[0m     res.status(200).json({message: "GET:User"})
+[7m  [0m [91m              ~[0m
+
+    at createTSError (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:859:12)
+    at reportTSError (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:863:19)
+    at C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1379:34
+    at Object.compile (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1458:13)
+    at Module.m._compile (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1617:30)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1613:10)
+    at Object.require.extensions.<computed> [as .ts] (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1621:12)
+    at Module.load (node:internal/modules/cjs/loader:1275:32)
+    at Function.Module._load (node:internal/modules/cjs/loader:1096:12)
+    at Module.require (node:internal/modules/cjs/loader:1298:19)
+2025-05-03 19:09:52 error: uncaughtException: Missing initializer in const declaration
+C:\backend-iot\backend-iot\src\user\schemas\user.controller.ts:12
+            const results;
+                  ^^^^^^^
+
+SyntaxError: Missing initializer in const declaration
+    at wrapSafe (node:internal/modules/cjs/loader:1472:18)
+    at Module._compile (node:internal/modules/cjs/loader:1501:20)
+    at Module.m._compile (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1618:23)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1613:10)
+    at Object.require.extensions.<computed> [as .ts] (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1621:12)
+    at Module.load (node:internal/modules/cjs/loader:1275:32)
+    at Function.Module._load (node:internal/modules/cjs/loader:1096:12)
+    at Module.require (node:internal/modules/cjs/loader:1298:19)
+    at require (node:internal/modules/helpers:182:18)
+    at Object.<anonymous> (C:\backend-iot\backend-iot\src\user\schemas\user.route.ts:4:1)
+2025-05-03 19:09:53 error: uncaughtException: Missing initializer in const declaration
+C:\backend-iot\backend-iot\src\user\schemas\user.controller.ts:12
+            const results;
+                  ^^^^^^^
+
+SyntaxError: Missing initializer in const declaration
+    at wrapSafe (node:internal/modules/cjs/loader:1472:18)
+    at Module._compile (node:internal/modules/cjs/loader:1501:20)
+    at Module.m._compile (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1618:23)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1613:10)
+    at Object.require.extensions.<computed> [as .ts] (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1621:12)
+    at Module.load (node:internal/modules/cjs/loader:1275:32)
+    at Function.Module._load (node:internal/modules/cjs/loader:1096:12)
+    at Module.require (node:internal/modules/cjs/loader:1298:19)
+    at require (node:internal/modules/helpers:182:18)
+    at Object.<anonymous> (C:\backend-iot\backend-iot\src\user\schemas\user.route.ts:4:1)
+2025-05-03 19:11:03 error: uncaughtException: await is only valid in async functions and the top level bodies of modules
+C:\backend-iot\backend-iot\src\user\schemas\user.controller.ts:12
+            const results = await this.service.findAll();
+                            ^^^^^
+
+SyntaxError: await is only valid in async functions and the top level bodies of modules
+    at wrapSafe (node:internal/modules/cjs/loader:1472:18)
+    at Module._compile (node:internal/modules/cjs/loader:1501:20)
+    at Module.m._compile (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1618:23)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1613:10)
+    at Object.require.extensions.<computed> [as .ts] (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1621:12)
+    at Module.load (node:internal/modules/cjs/loader:1275:32)
+    at Function.Module._load (node:internal/modules/cjs/loader:1096:12)
+    at Module.require (node:internal/modules/cjs/loader:1298:19)
+    at require (node:internal/modules/helpers:182:18)
+    at Object.<anonymous> (C:\backend-iot\backend-iot\src\user\schemas\user.route.ts:4:1)
+2025-05-03 19:12:00 error: uncaughtException: ⨯ Unable to compile TypeScript:
+[96msrc/user/schemas/user.controller.ts[0m:[93m12[0m:[93m22[0m - [91merror[0m[90m TS1005: [0m',' expected.
+
+[7m12[0m   public get = as(req: Request, res: Response, next: NextFunction) => {
+[7m  [0m [91m                     ~[0m
+[96msrc/user/schemas/user.controller.ts[0m:[93m12[0m:[93m36[0m - [91merror[0m[90m TS1005: [0m',' expected.
+
+[7m12[0m   public get = as(req: Request, res: Response, next: NextFunction) => {
+[7m  [0m [91m                                   ~[0m
+[96msrc/user/schemas/user.controller.ts[0m:[93m12[0m:[93m52[0m - [91merror[0m[90m TS1005: [0m',' expected.
+
+[7m12[0m   public get = as(req: Request, res: Response, next: NextFunction) => {
+[7m  [0m [91m                                                   ~[0m
+[96msrc/user/schemas/user.controller.ts[0m:[93m12[0m:[93m68[0m - [91merror[0m[90m TS1005: [0m';' expected.
+
+[7m12[0m   public get = as(req: Request, res: Response, next: NextFunction) => {
+[7m  [0m [91m                                                                   ~~[0m
+[96msrc/user/schemas/user.controller.ts[0m:[93m12[0m:[93m71[0m - [91merror[0m[90m TS1068: [0mUnexpected token. A constructor, method, accessor, or property was expected.
+
+[7m12[0m   public get = as(req: Request, res: Response, next: NextFunction) => {
+[7m  [0m [91m                                                                      ~[0m
+[96msrc/user/schemas/user.controller.ts[0m:[93m17[0m:[93m3[0m - [91merror[0m[90m TS1128: [0mDeclaration or statement expected.
+
+[7m17[0m   public getById = (req: Request, res: Response, next: NextFunction) => {
+[7m  [0m [91m  ~~~~~~[0m
+[96msrc/user/schemas/user.controller.ts[0m:[93m22[0m:[93m3[0m - [91merror[0m[90m TS1128: [0mDeclaration or statement expected.
+
+[7m22[0m   public create = (req: Request, res: Response, next: NextFunction) => {
+[7m  [0m [91m  ~~~~~~[0m
+[96msrc/user/schemas/user.controller.ts[0m:[93m27[0m:[93m3[0m - [91merror[0m[90m TS1128: [0mDeclaration or statement expected.
+
+[7m27[0m   public put = (req: Request, res: Response, next: NextFunction) => {
+[7m  [0m [91m  ~~~~~~[0m
+[96msrc/user/schemas/user.controller.ts[0m:[93m31[0m:[93m3[0m - [91merror[0m[90m TS1128: [0mDeclaration or statement expected.
+
+[7m31[0m   public delete = (req: Request, res: Response, next: NextFunction) => {
+[7m  [0m [91m  ~~~~~~[0m
+[96msrc/user/schemas/user.controller.ts[0m:[93m31[0m:[93m17[0m - [91merror[0m[90m TS1109: [0mExpression expected.
+
+[7m31[0m   public delete = (req: Request, res: Response, next: NextFunction) => {
+[7m  [0m [91m                ~[0m
+[96msrc/user/schemas/user.controller.ts[0m:[93m34[0m:[93m1[0m - [91merror[0m[90m TS1128: [0mDeclaration or statement expected.
+
+[7m34[0m }
+[7m  [0m [91m~[0m
+
+TSError: ⨯ Unable to compile TypeScript:
+[96msrc/user/schemas/user.controller.ts[0m:[93m12[0m:[93m22[0m - [91merror[0m[90m TS1005: [0m',' expected.
+
+[7m12[0m   public get = as(req: Request, res: Response, next: NextFunction) => {
+[7m  [0m [91m                     ~[0m
+[96msrc/user/schemas/user.controller.ts[0m:[93m12[0m:[93m36[0m - [91merror[0m[90m TS1005: [0m',' expected.
+
+[7m12[0m   public get = as(req: Request, res: Response, next: NextFunction) => {
+[7m  [0m [91m                                   ~[0m
+[96msrc/user/schemas/user.controller.ts[0m:[93m12[0m:[93m52[0m - [91merror[0m[90m TS1005: [0m',' expected.
+
+[7m12[0m   public get = as(req: Request, res: Response, next: NextFunction) => {
+[7m  [0m [91m                                                   ~[0m
+[96msrc/user/schemas/user.controller.ts[0m:[93m12[0m:[93m68[0m - [91merror[0m[90m TS1005: [0m';' expected.
+
+[7m12[0m   public get = as(req: Request, res: Response, next: NextFunction) => {
+[7m  [0m [91m                                                                   ~~[0m
+[96msrc/user/schemas/user.controller.ts[0m:[93m12[0m:[93m71[0m - [91merror[0m[90m TS1068: [0mUnexpected token. A constructor, method, accessor, or property was expected.
+
+[7m12[0m   public get = as(req: Request, res: Response, next: NextFunction) => {
+[7m  [0m [91m                                                                      ~[0m
+[96msrc/user/schemas/user.controller.ts[0m:[93m17[0m:[93m3[0m - [91merror[0m[90m TS1128: [0mDeclaration or statement expected.
+
+[7m17[0m   public getById = (req: Request, res: Response, next: NextFunction) => {
+[7m  [0m [91m  ~~~~~~[0m
+[96msrc/user/schemas/user.controller.ts[0m:[93m22[0m:[93m3[0m - [91merror[0m[90m TS1128: [0mDeclaration or statement expected.
+
+[7m22[0m   public create = (req: Request, res: Response, next: NextFunction) => {
+[7m  [0m [91m  ~~~~~~[0m
+[96msrc/user/schemas/user.controller.ts[0m:[93m27[0m:[93m3[0m - [91merror[0m[90m TS1128: [0mDeclaration or statement expected.
+
+[7m27[0m   public put = (req: Request, res: Response, next: NextFunction) => {
+[7m  [0m [91m  ~~~~~~[0m
+[96msrc/user/schemas/user.controller.ts[0m:[93m31[0m:[93m3[0m - [91merror[0m[90m TS1128: [0mDeclaration or statement expected.
+
+[7m31[0m   public delete = (req: Request, res: Response, next: NextFunction) => {
+[7m  [0m [91m  ~~~~~~[0m
+[96msrc/user/schemas/user.controller.ts[0m:[93m31[0m:[93m17[0m - [91merror[0m[90m TS1109: [0mExpression expected.
+
+[7m31[0m   public delete = (req: Request, res: Response, next: NextFunction) => {
+[7m  [0m [91m                ~[0m
+[96msrc/user/schemas/user.controller.ts[0m:[93m34[0m:[93m1[0m - [91merror[0m[90m TS1128: [0mDeclaration or statement expected.
+
+[7m34[0m }
+[7m  [0m [91m~[0m
+
+    at createTSError (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:859:12)
+    at reportTSError (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:863:19)
+    at C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1379:34
+    at Object.compile (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1458:13)
+    at Module.m._compile (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1617:30)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1613:10)
+    at Object.require.extensions.<computed> [as .ts] (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1621:12)
+    at Module.load (node:internal/modules/cjs/loader:1275:32)
+    at Function.Module._load (node:internal/modules/cjs/loader:1096:12)
+    at Module.require (node:internal/modules/cjs/loader:1298:19)
+2025-05-03 19:12:12 error: uncaughtException: ⨯ Unable to compile TypeScript:
+[96msrc/user/schemas/user.controller.ts[0m:[93m20[0m:[93m8[0m - [91merror[0m[90m TS1005: [0m',' expected.
+
+[7m20[0m     res.status(200).json({message: "GET-ID:User", id: id})
+[7m  [0m [91m       ~[0m
+[96msrc/user/schemas/user.controller.ts[0m:[93m20[0m:[93m15[0m - [91merror[0m[90m TS1005: [0m',' expected.
+
+[7m20[0m     res.status(200).json({message: "GET-ID:User", id: id})
+[7m  [0m [91m              ~[0m
+
+TSError: ⨯ Unable to compile TypeScript:
+[96msrc/user/schemas/user.controller.ts[0m:[93m20[0m:[93m8[0m - [91merror[0m[90m TS1005: [0m',' expected.
+
+[7m20[0m     res.status(200).json({message: "GET-ID:User", id: id})
+[7m  [0m [91m       ~[0m
+[96msrc/user/schemas/user.controller.ts[0m:[93m20[0m:[93m15[0m - [91merror[0m[90m TS1005: [0m',' expected.
+
+[7m20[0m     res.status(200).json({message: "GET-ID:User", id: id})
+[7m  [0m [91m              ~[0m
+
+    at createTSError (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:859:12)
+    at reportTSError (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:863:19)
+    at C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1379:34
+    at Object.compile (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1458:13)
+    at Module.m._compile (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1617:30)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1613:10)
+    at Object.require.extensions.<computed> [as .ts] (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1621:12)
+    at Module.load (node:internal/modules/cjs/loader:1275:32)
+    at Function.Module._load (node:internal/modules/cjs/loader:1096:12)
+    at Module.require (node:internal/modules/cjs/loader:1298:19)
+2025-05-03 19:12:21 error: uncaughtException: Missing initializer in const declaration
+C:\backend-iot\backend-iot\src\user\schemas\user.controller.ts:17
+            const resu;
+                  ^^^^
+
+SyntaxError: Missing initializer in const declaration
+    at wrapSafe (node:internal/modules/cjs/loader:1472:18)
+    at Module._compile (node:internal/modules/cjs/loader:1501:20)
+    at Module.m._compile (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1618:23)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1613:10)
+    at Object.require.extensions.<computed> [as .ts] (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1621:12)
+    at Module.load (node:internal/modules/cjs/loader:1275:32)
+    at Function.Module._load (node:internal/modules/cjs/loader:1096:12)
+    at Module.require (node:internal/modules/cjs/loader:1298:19)
+    at require (node:internal/modules/helpers:182:18)
+    at Object.<anonymous> (C:\backend-iot\backend-iot\src\user\schemas\user.route.ts:4:1)
+2025-05-03 19:12:24 error: uncaughtException: Missing initializer in const declaration
+C:\backend-iot\backend-iot\src\user\schemas\user.controller.ts:17
+            const results;
+                  ^^^^^^^
+
+SyntaxError: Missing initializer in const declaration
+    at wrapSafe (node:internal/modules/cjs/loader:1472:18)
+    at Module._compile (node:internal/modules/cjs/loader:1501:20)
+    at Module.m._compile (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1618:23)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1613:10)
+    at Object.require.extensions.<computed> [as .ts] (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1621:12)
+    at Module.load (node:internal/modules/cjs/loader:1275:32)
+    at Function.Module._load (node:internal/modules/cjs/loader:1096:12)
+    at Module.require (node:internal/modules/cjs/loader:1298:19)
+    at require (node:internal/modules/helpers:182:18)
+    at Object.<anonymous> (C:\backend-iot\backend-iot\src\user\schemas\user.route.ts:4:1)
+2025-05-03 19:12:26 error: uncaughtException: ⨯ Unable to compile TypeScript:
+[96msrc/user/schemas/user.controller.ts[0m:[93m20[0m:[93m15[0m - [91merror[0m[90m TS1005: [0m',' expected.
+
+[7m20[0m     res.status(200).json({message: "GET-ID:User", id: id})
+[7m  [0m [91m              ~[0m
+
+TSError: ⨯ Unable to compile TypeScript:
+[96msrc/user/schemas/user.controller.ts[0m:[93m20[0m:[93m15[0m - [91merror[0m[90m TS1005: [0m',' expected.
+
+[7m20[0m     res.status(200).json({message: "GET-ID:User", id: id})
+[7m  [0m [91m              ~[0m
+
+    at createTSError (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:859:12)
+    at reportTSError (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:863:19)
+    at C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1379:34
+    at Object.compile (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1458:13)
+    at Module.m._compile (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1617:30)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1613:10)
+    at Object.require.extensions.<computed> [as .ts] (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1621:12)
+    at Module.load (node:internal/modules/cjs/loader:1275:32)
+    at Function.Module._load (node:internal/modules/cjs/loader:1096:12)
+    at Module.require (node:internal/modules/cjs/loader:1298:19)
+2025-05-03 19:12:31 error: uncaughtException: Missing initializer in const declaration
+C:\backend-iot\backend-iot\src\user\schemas\user.controller.ts:17
+            const result;
+                  ^^^^^^
+
+SyntaxError: Missing initializer in const declaration
+    at wrapSafe (node:internal/modules/cjs/loader:1472:18)
+    at Module._compile (node:internal/modules/cjs/loader:1501:20)
+    at Module.m._compile (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1618:23)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1613:10)
+    at Object.require.extensions.<computed> [as .ts] (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1621:12)
+    at Module.load (node:internal/modules/cjs/loader:1275:32)
+    at Function.Module._load (node:internal/modules/cjs/loader:1096:12)
+    at Module.require (node:internal/modules/cjs/loader:1298:19)
+    at require (node:internal/modules/helpers:182:18)
+    at Object.<anonymous> (C:\backend-iot\backend-iot\src\user\schemas\user.route.ts:4:1)
+2025-05-03 19:12:36 error: uncaughtException: await is only valid in async functions and the top level bodies of modules
+C:\backend-iot\backend-iot\src\user\schemas\user.controller.ts:17
+            const result = await this.service.findById(id);
+                           ^^^^^
+
+SyntaxError: await is only valid in async functions and the top level bodies of modules
+    at wrapSafe (node:internal/modules/cjs/loader:1472:18)
+    at Module._compile (node:internal/modules/cjs/loader:1501:20)
+    at Module.m._compile (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1618:23)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1613:10)
+    at Object.require.extensions.<computed> [as .ts] (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1621:12)
+    at Module.load (node:internal/modules/cjs/loader:1275:32)
+    at Function.Module._load (node:internal/modules/cjs/loader:1096:12)
+    at Module.require (node:internal/modules/cjs/loader:1298:19)
+    at require (node:internal/modules/helpers:182:18)
+    at Object.<anonymous> (C:\backend-iot\backend-iot\src\user\schemas\user.route.ts:4:1)
+2025-05-03 19:12:41 error: uncaughtException: ⨯ Unable to compile TypeScript:
+[96msrc/user/schemas/user.controller.ts[0m:[93m17[0m:[93m27[0m - [91merror[0m[90m TS1005: [0m',' expected.
+
+[7m17[0m   public getById =  as(req: Request, res: Response, next: NextFunction) => {
+[7m  [0m [91m                          ~[0m
+[96msrc/user/schemas/user.controller.ts[0m:[93m17[0m:[93m41[0m - [91merror[0m[90m TS1005: [0m',' expected.
+
+[7m17[0m   public getById =  as(req: Request, res: Response, next: NextFunction) => {
+[7m  [0m [91m                                        ~[0m
+[96msrc/user/schemas/user.controller.ts[0m:[93m17[0m:[93m57[0m - [91merror[0m[90m TS1005: [0m',' expected.
+
+[7m17[0m   public getById =  as(req: Request, res: Response, next: NextFunction) => {
+[7m  [0m [91m                                                        ~[0m
+[96msrc/user/schemas/user.controller.ts[0m:[93m17[0m:[93m73[0m - [91merror[0m[90m TS1005: [0m';' expected.
+
+[7m17[0m   public getById =  as(req: Request, res: Response, next: NextFunction) => {
+[7m  [0m [91m                                                                        ~~[0m
+[96msrc/user/schemas/user.controller.ts[0m:[93m17[0m:[93m76[0m - [91merror[0m[90m TS1068: [0mUnexpected token. A constructor, method, accessor, or property was expected.
+
+[7m17[0m   public getById =  as(req: Request, res: Response, next: NextFunction) => {
+[7m  [0m [91m                                                                           ~[0m
+[96msrc/user/schemas/user.controller.ts[0m:[93m23[0m:[93m3[0m - [91merror[0m[90m TS1128: [0mDeclaration or statement expected.
+
+[7m23[0m   public create = (req: Request, res: Response, next: NextFunction) => {
+[7m  [0m [91m  ~~~~~~[0m
+[96msrc/user/schemas/user.controller.ts[0m:[93m28[0m:[93m3[0m - [91merror[0m[90m TS1128: [0mDeclaration or statement expected.
+
+[7m28[0m   public put = (req: Request, res: Response, next: NextFunction) => {
+[7m  [0m [91m  ~~~~~~[0m
+[96msrc/user/schemas/user.controller.ts[0m:[93m32[0m:[93m3[0m - [91merror[0m[90m TS1128: [0mDeclaration or statement expected.
+
+[7m32[0m   public delete = (req: Request, res: Response, next: NextFunction) => {
+[7m  [0m [91m  ~~~~~~[0m
+[96msrc/user/schemas/user.controller.ts[0m:[93m32[0m:[93m17[0m - [91merror[0m[90m TS1109: [0mExpression expected.
+
+[7m32[0m   public delete = (req: Request, res: Response, next: NextFunction) => {
+[7m  [0m [91m                ~[0m
+[96msrc/user/schemas/user.controller.ts[0m:[93m35[0m:[93m1[0m - [91merror[0m[90m TS1128: [0mDeclaration or statement expected.
+
+[7m35[0m }
+[7m  [0m [91m~[0m
+
+TSError: ⨯ Unable to compile TypeScript:
+[96msrc/user/schemas/user.controller.ts[0m:[93m17[0m:[93m27[0m - [91merror[0m[90m TS1005: [0m',' expected.
+
+[7m17[0m   public getById =  as(req: Request, res: Response, next: NextFunction) => {
+[7m  [0m [91m                          ~[0m
+[96msrc/user/schemas/user.controller.ts[0m:[93m17[0m:[93m41[0m - [91merror[0m[90m TS1005: [0m',' expected.
+
+[7m17[0m   public getById =  as(req: Request, res: Response, next: NextFunction) => {
+[7m  [0m [91m                                        ~[0m
+[96msrc/user/schemas/user.controller.ts[0m:[93m17[0m:[93m57[0m - [91merror[0m[90m TS1005: [0m',' expected.
+
+[7m17[0m   public getById =  as(req: Request, res: Response, next: NextFunction) => {
+[7m  [0m [91m                                                        ~[0m
+[96msrc/user/schemas/user.controller.ts[0m:[93m17[0m:[93m73[0m - [91merror[0m[90m TS1005: [0m';' expected.
+
+[7m17[0m   public getById =  as(req: Request, res: Response, next: NextFunction) => {
+[7m  [0m [91m                                                                        ~~[0m
+[96msrc/user/schemas/user.controller.ts[0m:[93m17[0m:[93m76[0m - [91merror[0m[90m TS1068: [0mUnexpected token. A constructor, method, accessor, or property was expected.
+
+[7m17[0m   public getById =  as(req: Request, res: Response, next: NextFunction) => {
+[7m  [0m [91m                                                                           ~[0m
+[96msrc/user/schemas/user.controller.ts[0m:[93m23[0m:[93m3[0m - [91merror[0m[90m TS1128: [0mDeclaration or statement expected.
+
+[7m23[0m   public create = (req: Request, res: Response, next: NextFunction) => {
+[7m  [0m [91m  ~~~~~~[0m
+[96msrc/user/schemas/user.controller.ts[0m:[93m28[0m:[93m3[0m - [91merror[0m[90m TS1128: [0mDeclaration or statement expected.
+
+[7m28[0m   public put = (req: Request, res: Response, next: NextFunction) => {
+[7m  [0m [91m  ~~~~~~[0m
+[96msrc/user/schemas/user.controller.ts[0m:[93m32[0m:[93m3[0m - [91merror[0m[90m TS1128: [0mDeclaration or statement expected.
+
+[7m32[0m   public delete = (req: Request, res: Response, next: NextFunction) => {
+[7m  [0m [91m  ~~~~~~[0m
+[96msrc/user/schemas/user.controller.ts[0m:[93m32[0m:[93m17[0m - [91merror[0m[90m TS1109: [0mExpression expected.
+
+[7m32[0m   public delete = (req: Request, res: Response, next: NextFunction) => {
+[7m  [0m [91m                ~[0m
+[96msrc/user/schemas/user.controller.ts[0m:[93m35[0m:[93m1[0m - [91merror[0m[90m TS1128: [0mDeclaration or statement expected.
+
+[7m35[0m }
+[7m  [0m [91m~[0m
+
+    at createTSError (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:859:12)
+    at reportTSError (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:863:19)
+    at C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1379:34
+    at Object.compile (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1458:13)
+    at Module.m._compile (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1617:30)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1613:10)
+    at Object.require.extensions.<computed> [as .ts] (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1621:12)
+    at Module.load (node:internal/modules/cjs/loader:1275:32)
+    at Function.Module._load (node:internal/modules/cjs/loader:1096:12)
+    at Module.require (node:internal/modules/cjs/loader:1298:19)
+2025-05-03 19:13:14 error: uncaughtException: ⨯ Unable to compile TypeScript:
+[96msrc/user/schemas/user.controller.ts[0m:[93m26[0m:[93m8[0m - [91merror[0m[90m TS1005: [0m',' expected.
+
+[7m26[0m     res.status(201).json({message: "POST:User",obj: req.body})
+[7m  [0m [91m       ~[0m
+[96msrc/user/schemas/user.controller.ts[0m:[93m26[0m:[93m15[0m - [91merror[0m[90m TS1005: [0m',' expected.
+
+[7m26[0m     res.status(201).json({message: "POST:User",obj: req.body})
+[7m  [0m [91m              ~[0m
+
+TSError: ⨯ Unable to compile TypeScript:
+[96msrc/user/schemas/user.controller.ts[0m:[93m26[0m:[93m8[0m - [91merror[0m[90m TS1005: [0m',' expected.
+
+[7m26[0m     res.status(201).json({message: "POST:User",obj: req.body})
+[7m  [0m [91m       ~[0m
+[96msrc/user/schemas/user.controller.ts[0m:[93m26[0m:[93m15[0m - [91merror[0m[90m TS1005: [0m',' expected.
+
+[7m26[0m     res.status(201).json({message: "POST:User",obj: req.body})
+[7m  [0m [91m              ~[0m
+
+    at createTSError (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:859:12)
+    at reportTSError (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:863:19)
+    at C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1379:34
+    at Object.compile (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1458:13)
+    at Module.m._compile (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1617:30)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1613:10)
+    at Object.require.extensions.<computed> [as .ts] (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1621:12)
+    at Module.load (node:internal/modules/cjs/loader:1275:32)
+    at Function.Module._load (node:internal/modules/cjs/loader:1096:12)
+    at Module.require (node:internal/modules/cjs/loader:1298:19)
+2025-05-03 19:13:17 error: uncaughtException: Missing initializer in const declaration
+C:\backend-iot\backend-iot\src\user\schemas\user.controller.ts:22
+            const userData;
+                  ^^^^^^^^
+
+SyntaxError: Missing initializer in const declaration
+    at wrapSafe (node:internal/modules/cjs/loader:1472:18)
+    at Module._compile (node:internal/modules/cjs/loader:1501:20)
+    at Module.m._compile (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1618:23)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1613:10)
+    at Object.require.extensions.<computed> [as .ts] (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1621:12)
+    at Module.load (node:internal/modules/cjs/loader:1275:32)
+    at Function.Module._load (node:internal/modules/cjs/loader:1096:12)
+    at Module.require (node:internal/modules/cjs/loader:1298:19)
+    at require (node:internal/modules/helpers:182:18)
+    at Object.<anonymous> (C:\backend-iot\backend-iot\src\user\schemas\user.route.ts:4:1)
+2025-05-03 19:13:51 error: uncaughtException: ⨯ Unable to compile TypeScript:
+[96msrc/user/schemas/user.controller.ts[0m:[93m26[0m:[93m15[0m - [91merror[0m[90m TS1005: [0m',' expected.
+
+[7m26[0m     res.status(201).json({message: "POST:User",obj: req.body})
+[7m  [0m [91m              ~[0m
+
+TSError: ⨯ Unable to compile TypeScript:
+[96msrc/user/schemas/user.controller.ts[0m:[93m26[0m:[93m15[0m - [91merror[0m[90m TS1005: [0m',' expected.
+
+[7m26[0m     res.status(201).json({message: "POST:User",obj: req.body})
+[7m  [0m [91m              ~[0m
+
+    at createTSError (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:859:12)
+    at reportTSError (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:863:19)
+    at C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1379:34
+    at Object.compile (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1458:13)
+    at Module.m._compile (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1617:30)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1613:10)
+    at Object.require.extensions.<computed> [as .ts] (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1621:12)
+    at Module.load (node:internal/modules/cjs/loader:1275:32)
+    at Function.Module._load (node:internal/modules/cjs/loader:1096:12)
+    at Module.require (node:internal/modules/cjs/loader:1298:19)
+2025-05-03 19:13:53 error: uncaughtException: ⨯ Unable to compile TypeScript:
+[96msrc/user/schemas/user.controller.ts[0m:[93m26[0m:[93m15[0m - [91merror[0m[90m TS1005: [0m',' expected.
+
+[7m26[0m     res.status(201).json({message: "POST:User",obj: req.body})
+[7m  [0m [91m              ~[0m
+
+TSError: ⨯ Unable to compile TypeScript:
+[96msrc/user/schemas/user.controller.ts[0m:[93m26[0m:[93m15[0m - [91merror[0m[90m TS1005: [0m',' expected.
+
+[7m26[0m     res.status(201).json({message: "POST:User",obj: req.body})
+[7m  [0m [91m              ~[0m
+
+    at createTSError (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:859:12)
+    at reportTSError (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:863:19)
+    at C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1379:34
+    at Object.compile (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1458:13)
+    at Module.m._compile (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1617:30)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1613:10)
+    at Object.require.extensions.<computed> [as .ts] (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1621:12)
+    at Module.load (node:internal/modules/cjs/loader:1275:32)
+    at Function.Module._load (node:internal/modules/cjs/loader:1096:12)
+    at Module.require (node:internal/modules/cjs/loader:1298:19)
+2025-05-03 19:13:57 error: uncaughtException: Missing initializer in const declaration
+C:\backend-iot\backend-iot\src\user\schemas\user.controller.ts:22
+            const userData;
+                  ^^^^^^^^
+
+SyntaxError: Missing initializer in const declaration
+    at wrapSafe (node:internal/modules/cjs/loader:1472:18)
+    at Module._compile (node:internal/modules/cjs/loader:1501:20)
+    at Module.m._compile (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1618:23)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1613:10)
+    at Object.require.extensions.<computed> [as .ts] (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1621:12)
+    at Module.load (node:internal/modules/cjs/loader:1275:32)
+    at Function.Module._load (node:internal/modules/cjs/loader:1096:12)
+    at Module.require (node:internal/modules/cjs/loader:1298:19)
+    at require (node:internal/modules/helpers:182:18)
+    at Object.<anonymous> (C:\backend-iot\backend-iot\src\user\schemas\user.route.ts:4:1)
+2025-05-03 19:14:17 error: uncaughtException: Missing initializer in const declaration
+C:\backend-iot\backend-iot\src\user\schemas\user.controller.ts:22
+            const userData;
+                  ^^^^^^^^
+
+SyntaxError: Missing initializer in const declaration
+    at wrapSafe (node:internal/modules/cjs/loader:1472:18)
+    at Module._compile (node:internal/modules/cjs/loader:1501:20)
+    at Module.m._compile (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1618:23)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1613:10)
+    at Object.require.extensions.<computed> [as .ts] (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1621:12)
+    at Module.load (node:internal/modules/cjs/loader:1275:32)
+    at Function.Module._load (node:internal/modules/cjs/loader:1096:12)
+    at Module.require (node:internal/modules/cjs/loader:1298:19)
+    at require (node:internal/modules/helpers:182:18)
+    at Object.<anonymous> (C:\backend-iot\backend-iot\src\user\schemas\user.route.ts:4:1)
+2025-05-03 19:14:20 error: uncaughtException: Missing initializer in const declaration
+C:\backend-iot\backend-iot\src\user\schemas\user.controller.ts:22
+            const userData;
+                  ^^^^^^^^
+
+SyntaxError: Missing initializer in const declaration
+    at wrapSafe (node:internal/modules/cjs/loader:1472:18)
+    at Module._compile (node:internal/modules/cjs/loader:1501:20)
+    at Module.m._compile (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1618:23)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1613:10)
+    at Object.require.extensions.<computed> [as .ts] (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1621:12)
+    at Module.load (node:internal/modules/cjs/loader:1275:32)
+    at Function.Module._load (node:internal/modules/cjs/loader:1096:12)
+    at Module.require (node:internal/modules/cjs/loader:1298:19)
+    at require (node:internal/modules/helpers:182:18)
+    at Object.<anonymous> (C:\backend-iot\backend-iot\src\user\schemas\user.route.ts:4:1)
+2025-05-03 19:14:45 error: uncaughtException: ⨯ Unable to compile TypeScript:
+[96msrc/user/schemas/user.controller.ts[0m:[93m28[0m:[93m8[0m - [91merror[0m[90m TS1005: [0m',' expected.
+
+[7m28[0m     res.status(201).json({message: "POST:User",obj: req.body})
+[7m  [0m [91m       ~[0m
+[96msrc/user/schemas/user.controller.ts[0m:[93m28[0m:[93m15[0m - [91merror[0m[90m TS1005: [0m',' expected.
+
+[7m28[0m     res.status(201).json({message: "POST:User",obj: req.body})
+[7m  [0m [91m              ~[0m
+
+TSError: ⨯ Unable to compile TypeScript:
+[96msrc/user/schemas/user.controller.ts[0m:[93m28[0m:[93m8[0m - [91merror[0m[90m TS1005: [0m',' expected.
+
+[7m28[0m     res.status(201).json({message: "POST:User",obj: req.body})
+[7m  [0m [91m       ~[0m
+[96msrc/user/schemas/user.controller.ts[0m:[93m28[0m:[93m15[0m - [91merror[0m[90m TS1005: [0m',' expected.
+
+[7m28[0m     res.status(201).json({message: "POST:User",obj: req.body})
+[7m  [0m [91m              ~[0m
+
+    at createTSError (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:859:12)
+    at reportTSError (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:863:19)
+    at C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1379:34
+    at Object.compile (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1458:13)
+    at Module.m._compile (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1617:30)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1613:10)
+    at Object.require.extensions.<computed> [as .ts] (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1621:12)
+    at Module.load (node:internal/modules/cjs/loader:1275:32)
+    at Function.Module._load (node:internal/modules/cjs/loader:1096:12)
+    at Module.require (node:internal/modules/cjs/loader:1298:19)
+2025-05-03 19:14:47 error: uncaughtException: ⨯ Unable to compile TypeScript:
+[96msrc/user/schemas/user.controller.ts[0m:[93m27[0m:[93m11[0m - [91merror[0m[90m TS1389: [0m'new' is not allowed as a variable declaration name.
+
+[7m27[0m     const new
+[7m  [0m [91m          ~~~[0m
+
+TSError: ⨯ Unable to compile TypeScript:
+[96msrc/user/schemas/user.controller.ts[0m:[93m27[0m:[93m11[0m - [91merror[0m[90m TS1389: [0m'new' is not allowed as a variable declaration name.
+
+[7m27[0m     const new
+[7m  [0m [91m          ~~~[0m
+
+    at createTSError (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:859:12)
+    at reportTSError (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:863:19)
+    at C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1379:34
+    at Object.compile (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1458:13)
+    at Module.m._compile (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1617:30)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1613:10)
+    at Object.require.extensions.<computed> [as .ts] (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1621:12)
+    at Module.load (node:internal/modules/cjs/loader:1275:32)
+    at Function.Module._load (node:internal/modules/cjs/loader:1096:12)
+    at Module.require (node:internal/modules/cjs/loader:1298:19)
+2025-05-03 19:14:51 error: uncaughtException: ⨯ Unable to compile TypeScript:
+[96msrc/user/schemas/user.controller.ts[0m:[93m28[0m:[93m15[0m - [91merror[0m[90m TS1005: [0m',' expected.
+
+[7m28[0m     res.status(201).json({message: "POST:User",obj: req.body})
+[7m  [0m [91m              ~[0m
+
+TSError: ⨯ Unable to compile TypeScript:
+[96msrc/user/schemas/user.controller.ts[0m:[93m28[0m:[93m15[0m - [91merror[0m[90m TS1005: [0m',' expected.
+
+[7m28[0m     res.status(201).json({message: "POST:User",obj: req.body})
+[7m  [0m [91m              ~[0m
+
+    at createTSError (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:859:12)
+    at reportTSError (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:863:19)
+    at C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1379:34
+    at Object.compile (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1458:13)
+    at Module.m._compile (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1617:30)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1613:10)
+    at Object.require.extensions.<computed> [as .ts] (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1621:12)
+    at Module.load (node:internal/modules/cjs/loader:1275:32)
+    at Function.Module._load (node:internal/modules/cjs/loader:1096:12)
+    at Module.require (node:internal/modules/cjs/loader:1298:19)
+2025-05-03 19:14:52 error: uncaughtException: ⨯ Unable to compile TypeScript:
+[96msrc/user/schemas/user.controller.ts[0m:[93m28[0m:[93m15[0m - [91merror[0m[90m TS1005: [0m',' expected.
+
+[7m28[0m     res.status(201).json({message: "POST:User",obj: req.body})
+[7m  [0m [91m              ~[0m
+
+TSError: ⨯ Unable to compile TypeScript:
+[96msrc/user/schemas/user.controller.ts[0m:[93m28[0m:[93m15[0m - [91merror[0m[90m TS1005: [0m',' expected.
+
+[7m28[0m     res.status(201).json({message: "POST:User",obj: req.body})
+[7m  [0m [91m              ~[0m
+
+    at createTSError (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:859:12)
+    at reportTSError (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:863:19)
+    at C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1379:34
+    at Object.compile (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1458:13)
+    at Module.m._compile (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1617:30)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1613:10)
+    at Object.require.extensions.<computed> [as .ts] (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1621:12)
+    at Module.load (node:internal/modules/cjs/loader:1275:32)
+    at Function.Module._load (node:internal/modules/cjs/loader:1096:12)
+    at Module.require (node:internal/modules/cjs/loader:1298:19)
+2025-05-03 19:14:57 error: uncaughtException: Missing initializer in const declaration
+C:\backend-iot\backend-iot\src\user\schemas\user.controller.ts:23
+            const newUser;
+                  ^^^^^^^
+
+SyntaxError: Missing initializer in const declaration
+    at wrapSafe (node:internal/modules/cjs/loader:1472:18)
+    at Module._compile (node:internal/modules/cjs/loader:1501:20)
+    at Module.m._compile (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1618:23)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1613:10)
+    at Object.require.extensions.<computed> [as .ts] (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1621:12)
+    at Module.load (node:internal/modules/cjs/loader:1275:32)
+    at Function.Module._load (node:internal/modules/cjs/loader:1096:12)
+    at Module.require (node:internal/modules/cjs/loader:1298:19)
+    at require (node:internal/modules/helpers:182:18)
+    at Object.<anonymous> (C:\backend-iot\backend-iot\src\user\schemas\user.route.ts:4:1)
+2025-05-03 19:15:05 error: uncaughtException: await is only valid in async functions and the top level bodies of modules
+C:\backend-iot\backend-iot\src\user\schemas\user.controller.ts:23
+            const newUser = await this.service.create(userData);
+                            ^^^^^
+
+SyntaxError: await is only valid in async functions and the top level bodies of modules
+    at wrapSafe (node:internal/modules/cjs/loader:1472:18)
+    at Module._compile (node:internal/modules/cjs/loader:1501:20)
+    at Module.m._compile (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1618:23)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1613:10)
+    at Object.require.extensions.<computed> [as .ts] (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1621:12)
+    at Module.load (node:internal/modules/cjs/loader:1275:32)
+    at Function.Module._load (node:internal/modules/cjs/loader:1096:12)
+    at Module.require (node:internal/modules/cjs/loader:1298:19)
+    at require (node:internal/modules/helpers:182:18)
+    at Object.<anonymous> (C:\backend-iot\backend-iot\src\user\schemas\user.route.ts:4:1)
+2025-05-03 19:15:10 error: uncaughtException: ⨯ Unable to compile TypeScript:
+[96msrc/user/schemas/user.controller.ts[0m:[93m24[0m:[93m30[0m - [91merror[0m[90m TS1005: [0m',' expected.
+
+[7m24[0m   public create =  await (req: Request, res: Response, next: NextFunction) => {
+[7m  [0m [91m                             ~[0m
+[96msrc/user/schemas/user.controller.ts[0m:[93m24[0m:[93m44[0m - [91merror[0m[90m TS1005: [0m',' expected.
+
+[7m24[0m   public create =  await (req: Request, res: Response, next: NextFunction) => {
+[7m  [0m [91m                                           ~[0m
+[96msrc/user/schemas/user.controller.ts[0m:[93m24[0m:[93m60[0m - [91merror[0m[90m TS1005: [0m',' expected.
+
+[7m24[0m   public create =  await (req: Request, res: Response, next: NextFunction) => {
+[7m  [0m [91m                                                           ~[0m
+[96msrc/user/schemas/user.controller.ts[0m:[93m24[0m:[93m76[0m - [91merror[0m[90m TS1005: [0m';' expected.
+
+[7m24[0m   public create =  await (req: Request, res: Response, next: NextFunction) => {
+[7m  [0m [91m                                                                           ~~[0m
+[96msrc/user/schemas/user.controller.ts[0m:[93m24[0m:[93m79[0m - [91merror[0m[90m TS1068: [0mUnexpected token. A constructor, method, accessor, or property was expected.
+
+[7m24[0m   public create =  await (req: Request, res: Response, next: NextFunction) => {
+[7m  [0m [91m                                                                              ~[0m
+[96msrc/user/schemas/user.controller.ts[0m:[93m25[0m:[93m5[0m - [91merror[0m[90m TS1434: [0mUnexpected keyword or identifier.
+
+[7m25[0m     console.log(req.body)
+[7m  [0m [91m    ~~~~~~~[0m
+[96msrc/user/schemas/user.controller.ts[0m:[93m25[0m:[93m12[0m - [91merror[0m[90m TS1068: [0mUnexpected token. A constructor, method, accessor, or property was expected.
+
+[7m25[0m     console.log(req.body)
+[7m  [0m [91m           ~[0m
+[96msrc/user/schemas/user.controller.ts[0m:[93m25[0m:[93m20[0m - [91merror[0m[90m TS1005: [0m',' expected.
+
+[7m25[0m     console.log(req.body)
+[7m  [0m [91m                   ~[0m
+[96msrc/user/schemas/user.controller.ts[0m:[93m28[0m:[93m5[0m - [91merror[0m[90m TS1434: [0mUnexpected keyword or identifier.
+
+[7m28[0m     res.status(201).json({message: "POST:User",obj: req.body})
+[7m  [0m [91m    ~~~[0m
+[96msrc/user/schemas/user.controller.ts[0m:[93m28[0m:[93m8[0m - [91merror[0m[90m TS1068: [0mUnexpected token. A constructor, method, accessor, or property was expected.
+
+[7m28[0m     res.status(201).json({message: "POST:User",obj: req.body})
+[7m  [0m [91m       ~[0m
+[96msrc/user/schemas/user.controller.ts[0m:[93m28[0m:[93m16[0m - [91merror[0m[90m TS1003: [0mIdentifier expected.
+
+[7m28[0m     res.status(201).json({message: "POST:User",obj: req.body})
+[7m  [0m [91m               ~~~[0m
+[96msrc/user/schemas/user.controller.ts[0m:[93m28[0m:[93m20[0m - [91merror[0m[90m TS1144: [0m'{' or ';' expected.
+
+[7m28[0m     res.status(201).json({message: "POST:User",obj: req.body})
+[7m  [0m [91m                   ~[0m
+[96msrc/user/schemas/user.controller.ts[0m:[93m28[0m:[93m36[0m - [91merror[0m[90m TS1003: [0mIdentifier expected.
+
+[7m28[0m     res.status(201).json({message: "POST:User",obj: req.body})
+[7m  [0m [91m                                   ~~~~~~~~~~~[0m
+[96msrc/user/schemas/user.controller.ts[0m:[93m28[0m:[93m47[0m - [91merror[0m[90m TS1005: [0m':' expected.
+
+[7m28[0m     res.status(201).json({message: "POST:User",obj: req.body})
+[7m  [0m [91m                                              ~[0m
+[96msrc/user/schemas/user.controller.ts[0m:[93m28[0m:[93m56[0m - [91merror[0m[90m TS1005: [0m',' expected.
+
+[7m28[0m     res.status(201).json({message: "POST:User",obj: req.body})
+[7m  [0m [91m                                                       ~[0m
+[96msrc/user/schemas/user.controller.ts[0m:[93m31[0m:[93m3[0m - [91merror[0m[90m TS1434: [0mUnexpected keyword or identifier.
+
+[7m31[0m   public put = (req: Request, res: Response, next: NextFunction) => {
+[7m  [0m [91m  ~~~~~~[0m
+[96msrc/user/schemas/user.controller.ts[0m:[93m35[0m:[93m3[0m - [91merror[0m[90m TS1128: [0mDeclaration or statement expected.
+
+[7m35[0m   public delete = (req: Request, res: Response, next: NextFunction) => {
+[7m  [0m [91m  ~~~~~~[0m
+[96msrc/user/schemas/user.controller.ts[0m:[93m35[0m:[93m17[0m - [91merror[0m[90m TS1109: [0mExpression expected.
+
+[7m35[0m   public delete = (req: Request, res: Response, next: NextFunction) => {
+[7m  [0m [91m                ~[0m
+[96msrc/user/schemas/user.controller.ts[0m:[93m38[0m:[93m1[0m - [91merror[0m[90m TS1128: [0mDeclaration or statement expected.
+
+[7m38[0m }
+[7m  [0m [91m~[0m
+
+TSError: ⨯ Unable to compile TypeScript:
+[96msrc/user/schemas/user.controller.ts[0m:[93m24[0m:[93m30[0m - [91merror[0m[90m TS1005: [0m',' expected.
+
+[7m24[0m   public create =  await (req: Request, res: Response, next: NextFunction) => {
+[7m  [0m [91m                             ~[0m
+[96msrc/user/schemas/user.controller.ts[0m:[93m24[0m:[93m44[0m - [91merror[0m[90m TS1005: [0m',' expected.
+
+[7m24[0m   public create =  await (req: Request, res: Response, next: NextFunction) => {
+[7m  [0m [91m                                           ~[0m
+[96msrc/user/schemas/user.controller.ts[0m:[93m24[0m:[93m60[0m - [91merror[0m[90m TS1005: [0m',' expected.
+
+[7m24[0m   public create =  await (req: Request, res: Response, next: NextFunction) => {
+[7m  [0m [91m                                                           ~[0m
+[96msrc/user/schemas/user.controller.ts[0m:[93m24[0m:[93m76[0m - [91merror[0m[90m TS1005: [0m';' expected.
+
+[7m24[0m   public create =  await (req: Request, res: Response, next: NextFunction) => {
+[7m  [0m [91m                                                                           ~~[0m
+[96msrc/user/schemas/user.controller.ts[0m:[93m24[0m:[93m79[0m - [91merror[0m[90m TS1068: [0mUnexpected token. A constructor, method, accessor, or property was expected.
+
+[7m24[0m   public create =  await (req: Request, res: Response, next: NextFunction) => {
+[7m  [0m [91m                                                                              ~[0m
+[96msrc/user/schemas/user.controller.ts[0m:[93m25[0m:[93m5[0m - [91merror[0m[90m TS1434: [0mUnexpected keyword or identifier.
+
+[7m25[0m     console.log(req.body)
+[7m  [0m [91m    ~~~~~~~[0m
+[96msrc/user/schemas/user.controller.ts[0m:[93m25[0m:[93m12[0m - [91merror[0m[90m TS1068: [0mUnexpected token. A constructor, method, accessor, or property was expected.
+
+[7m25[0m     console.log(req.body)
+[7m  [0m [91m           ~[0m
+[96msrc/user/schemas/user.controller.ts[0m:[93m25[0m:[93m20[0m - [91merror[0m[90m TS1005: [0m',' expected.
+
+[7m25[0m     console.log(req.body)
+[7m  [0m [91m                   ~[0m
+[96msrc/user/schemas/user.controller.ts[0m:[93m28[0m:[93m5[0m - [91merror[0m[90m TS1434: [0mUnexpected keyword or identifier.
+
+[7m28[0m     res.status(201).json({message: "POST:User",obj: req.body})
+[7m  [0m [91m    ~~~[0m
+[96msrc/user/schemas/user.controller.ts[0m:[93m28[0m:[93m8[0m - [91merror[0m[90m TS1068: [0mUnexpected token. A constructor, method, accessor, or property was expected.
+
+[7m28[0m     res.status(201).json({message: "POST:User",obj: req.body})
+[7m  [0m [91m       ~[0m
+[96msrc/user/schemas/user.controller.ts[0m:[93m28[0m:[93m16[0m - [91merror[0m[90m TS1003: [0mIdentifier expected.
+
+[7m28[0m     res.status(201).json({message: "POST:User",obj: req.body})
+[7m  [0m [91m               ~~~[0m
+[96msrc/user/schemas/user.controller.ts[0m:[93m28[0m:[93m20[0m - [91merror[0m[90m TS1144: [0m'{' or ';' expected.
+
+[7m28[0m     res.status(201).json({message: "POST:User",obj: req.body})
+[7m  [0m [91m                   ~[0m
+[96msrc/user/schemas/user.controller.ts[0m:[93m28[0m:[93m36[0m - [91merror[0m[90m TS1003: [0mIdentifier expected.
+
+[7m28[0m     res.status(201).json({message: "POST:User",obj: req.body})
+[7m  [0m [91m                                   ~~~~~~~~~~~[0m
+[96msrc/user/schemas/user.controller.ts[0m:[93m28[0m:[93m47[0m - [91merror[0m[90m TS1005: [0m':' expected.
+
+[7m28[0m     res.status(201).json({message: "POST:User",obj: req.body})
+[7m  [0m [91m                                              ~[0m
+[96msrc/user/schemas/user.controller.ts[0m:[93m28[0m:[93m56[0m - [91merror[0m[90m TS1005: [0m',' expected.
+
+[7m28[0m     res.status(201).json({message: "POST:User",obj: req.body})
+[7m  [0m [91m                                                       ~[0m
+[96msrc/user/schemas/user.controller.ts[0m:[93m31[0m:[93m3[0m - [91merror[0m[90m TS1434: [0mUnexpected keyword or identifier.
+
+[7m31[0m   public put = (req: Request, res: Response, next: NextFunction) => {
+[7m  [0m [91m  ~~~~~~[0m
+[96msrc/user/schemas/user.controller.ts[0m:[93m35[0m:[93m3[0m - [91merror[0m[90m TS1128: [0mDeclaration or statement expected.
+
+[7m35[0m   public delete = (req: Request, res: Response, next: NextFunction) => {
+[7m  [0m [91m  ~~~~~~[0m
+[96msrc/user/schemas/user.controller.ts[0m:[93m35[0m:[93m17[0m - [91merror[0m[90m TS1109: [0mExpression expected.
+
+[7m35[0m   public delete = (req: Request, res: Response, next: NextFunction) => {
+[7m  [0m [91m                ~[0m
+[96msrc/user/schemas/user.controller.ts[0m:[93m38[0m:[93m1[0m - [91merror[0m[90m TS1128: [0mDeclaration or statement expected.
+
+[7m38[0m }
+[7m  [0m [91m~[0m
+
+    at createTSError (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:859:12)
+    at reportTSError (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:863:19)
+    at C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1379:34
+    at Object.compile (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1458:13)
+    at Module.m._compile (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1617:30)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1613:10)
+    at Object.require.extensions.<computed> [as .ts] (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1621:12)
+    at Module.load (node:internal/modules/cjs/loader:1275:32)
+    at Function.Module._load (node:internal/modules/cjs/loader:1096:12)
+    at Module.require (node:internal/modules/cjs/loader:1298:19)
+2025-05-03 19:15:13 error: uncaughtException: ⨯ Unable to compile TypeScript:
+[96msrc/user/schemas/user.controller.ts[0m:[93m24[0m:[93m26[0m - [91merror[0m[90m TS1005: [0m',' expected.
+
+[7m24[0m   public create =  as(req: Request, res: Response, next: NextFunction) => {
+[7m  [0m [91m                         ~[0m
+[96msrc/user/schemas/user.controller.ts[0m:[93m24[0m:[93m40[0m - [91merror[0m[90m TS1005: [0m',' expected.
+
+[7m24[0m   public create =  as(req: Request, res: Response, next: NextFunction) => {
+[7m  [0m [91m                                       ~[0m
+[96msrc/user/schemas/user.controller.ts[0m:[93m24[0m:[93m56[0m - [91merror[0m[90m TS1005: [0m',' expected.
+
+[7m24[0m   public create =  as(req: Request, res: Response, next: NextFunction) => {
+[7m  [0m [91m                                                       ~[0m
+[96msrc/user/schemas/user.controller.ts[0m:[93m24[0m:[93m72[0m - [91merror[0m[90m TS1005: [0m';' expected.
+
+[7m24[0m   public create =  as(req: Request, res: Response, next: NextFunction) => {
+[7m  [0m [91m                                                                       ~~[0m
+[96msrc/user/schemas/user.controller.ts[0m:[93m24[0m:[93m75[0m - [91merror[0m[90m TS1068: [0mUnexpected token. A constructor, method, accessor, or property was expected.
+
+[7m24[0m   public create =  as(req: Request, res: Response, next: NextFunction) => {
+[7m  [0m [91m                                                                          ~[0m
+[96msrc/user/schemas/user.controller.ts[0m:[93m31[0m:[93m3[0m - [91merror[0m[90m TS1128: [0mDeclaration or statement expected.
+
+[7m31[0m   public put = (req: Request, res: Response, next: NextFunction) => {
+[7m  [0m [91m  ~~~~~~[0m
+[96msrc/user/schemas/user.controller.ts[0m:[93m35[0m:[93m3[0m - [91merror[0m[90m TS1128: [0mDeclaration or statement expected.
+
+[7m35[0m   public delete = (req: Request, res: Response, next: NextFunction) => {
+[7m  [0m [91m  ~~~~~~[0m
+[96msrc/user/schemas/user.controller.ts[0m:[93m35[0m:[93m17[0m - [91merror[0m[90m TS1109: [0mExpression expected.
+
+[7m35[0m   public delete = (req: Request, res: Response, next: NextFunction) => {
+[7m  [0m [91m                ~[0m
+[96msrc/user/schemas/user.controller.ts[0m:[93m38[0m:[93m1[0m - [91merror[0m[90m TS1128: [0mDeclaration or statement expected.
+
+[7m38[0m }
+[7m  [0m [91m~[0m
+
+TSError: ⨯ Unable to compile TypeScript:
+[96msrc/user/schemas/user.controller.ts[0m:[93m24[0m:[93m26[0m - [91merror[0m[90m TS1005: [0m',' expected.
+
+[7m24[0m   public create =  as(req: Request, res: Response, next: NextFunction) => {
+[7m  [0m [91m                         ~[0m
+[96msrc/user/schemas/user.controller.ts[0m:[93m24[0m:[93m40[0m - [91merror[0m[90m TS1005: [0m',' expected.
+
+[7m24[0m   public create =  as(req: Request, res: Response, next: NextFunction) => {
+[7m  [0m [91m                                       ~[0m
+[96msrc/user/schemas/user.controller.ts[0m:[93m24[0m:[93m56[0m - [91merror[0m[90m TS1005: [0m',' expected.
+
+[7m24[0m   public create =  as(req: Request, res: Response, next: NextFunction) => {
+[7m  [0m [91m                                                       ~[0m
+[96msrc/user/schemas/user.controller.ts[0m:[93m24[0m:[93m72[0m - [91merror[0m[90m TS1005: [0m';' expected.
+
+[7m24[0m   public create =  as(req: Request, res: Response, next: NextFunction) => {
+[7m  [0m [91m                                                                       ~~[0m
+[96msrc/user/schemas/user.controller.ts[0m:[93m24[0m:[93m75[0m - [91merror[0m[90m TS1068: [0mUnexpected token. A constructor, method, accessor, or property was expected.
+
+[7m24[0m   public create =  as(req: Request, res: Response, next: NextFunction) => {
+[7m  [0m [91m                                                                          ~[0m
+[96msrc/user/schemas/user.controller.ts[0m:[93m31[0m:[93m3[0m - [91merror[0m[90m TS1128: [0mDeclaration or statement expected.
+
+[7m31[0m   public put = (req: Request, res: Response, next: NextFunction) => {
+[7m  [0m [91m  ~~~~~~[0m
+[96msrc/user/schemas/user.controller.ts[0m:[93m35[0m:[93m3[0m - [91merror[0m[90m TS1128: [0mDeclaration or statement expected.
+
+[7m35[0m   public delete = (req: Request, res: Response, next: NextFunction) => {
+[7m  [0m [91m  ~~~~~~[0m
+[96msrc/user/schemas/user.controller.ts[0m:[93m35[0m:[93m17[0m - [91merror[0m[90m TS1109: [0mExpression expected.
+
+[7m35[0m   public delete = (req: Request, res: Response, next: NextFunction) => {
+[7m  [0m [91m                ~[0m
+[96msrc/user/schemas/user.controller.ts[0m:[93m38[0m:[93m1[0m - [91merror[0m[90m TS1128: [0mDeclaration or statement expected.
+
+[7m38[0m }
+[7m  [0m [91m~[0m
+
+    at createTSError (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:859:12)
+    at reportTSError (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:863:19)
+    at C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1379:34
+    at Object.compile (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1458:13)
+    at Module.m._compile (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1617:30)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1613:10)
+    at Object.require.extensions.<computed> [as .ts] (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1621:12)
+    at Module.load (node:internal/modules/cjs/loader:1275:32)
+    at Function.Module._load (node:internal/modules/cjs/loader:1096:12)
+    at Module.require (node:internal/modules/cjs/loader:1298:19)
+2025-05-03 19:15:51 error: uncaughtException: Route.put() requires a callback function but got a [object Undefined]
+Error: Route.put() requires a callback function but got a [object Undefined]
+    at Route.<computed> [as put] (C:\backend-iot\backend-iot\node_modules\express\lib\router\route.js:216:15)
+    at Function.proto.<computed> [as put] (C:\backend-iot\backend-iot\node_modules\express\lib\router\index.js:521:19)
+    at UserRoute.initializeRoutes (C:\backend-iot\backend-iot\src\user\schemas\user.route.ts:23:17)
+    at new UserRoute (C:\backend-iot\backend-iot\src\user\schemas\user.route.ts:16:10)
+    at Object.<anonymous> (C:\backend-iot\backend-iot\src\server.ts:10:3)
+    at Module._compile (node:internal/modules/cjs/loader:1529:14)
+    at Module.m._compile (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1618:23)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1613:10)
+    at Object.require.extensions.<computed> [as .ts] (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1621:12)
+    at Module.load (node:internal/modules/cjs/loader:1275:32)
+2025-05-03 19:15:53 error: uncaughtException: Route.put() requires a callback function but got a [object Undefined]
+Error: Route.put() requires a callback function but got a [object Undefined]
+    at Route.<computed> [as put] (C:\backend-iot\backend-iot\node_modules\express\lib\router\route.js:216:15)
+    at Function.proto.<computed> [as put] (C:\backend-iot\backend-iot\node_modules\express\lib\router\index.js:521:19)
+    at UserRoute.initializeRoutes (C:\backend-iot\backend-iot\src\user\schemas\user.route.ts:23:17)
+    at new UserRoute (C:\backend-iot\backend-iot\src\user\schemas\user.route.ts:16:10)
+    at Object.<anonymous> (C:\backend-iot\backend-iot\src\server.ts:10:3)
+    at Module._compile (node:internal/modules/cjs/loader:1529:14)
+    at Module.m._compile (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1618:23)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1613:10)
+    at Object.require.extensions.<computed> [as .ts] (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1621:12)
+    at Module.load (node:internal/modules/cjs/loader:1275:32)
+2025-05-03 19:17:28 error: uncaughtException: Cast to ObjectId failed for value "1234" (type string) at path "_id" for model "User"
+CastError: Cast to ObjectId failed for value "1234" (type string) at path "_id" for model "User"
+    at model.Query.exec (C:\backend-iot\backend-iot\node_modules\mongoose\lib\query.js:4921:21)
+    at model.Query.Query.then (C:\backend-iot\backend-iot\node_modules\mongoose\lib\query.js:5020:15)
+    at processTicksAndRejections (node:internal/process/task_queues:95:5)
+2025-05-03 19:19:35 error: uncaughtException: User validation failed: first_name: Path `first_name` is required.
+ValidationError: User validation failed: first_name: Path `first_name` is required.
+    at model.Document.invalidate (C:\backend-iot\backend-iot\node_modules\mongoose\lib\document.js:3197:32)
+    at C:\backend-iot\backend-iot\node_modules\mongoose\lib\document.js:2985:17
+    at C:\backend-iot\backend-iot\node_modules\mongoose\lib\schematype.js:1350:9
+    at processTicksAndRejections (node:internal/process/task_queues:77:11)
+2025-05-03 19:20:27 error: uncaughtException: User validation failed: first_name: Path `first_name` is required.
+ValidationError: User validation failed: first_name: Path `first_name` is required.
+    at model.Document.invalidate (C:\backend-iot\backend-iot\node_modules\mongoose\lib\document.js:3197:32)
+    at C:\backend-iot\backend-iot\node_modules\mongoose\lib\document.js:2985:17
+    at C:\backend-iot\backend-iot\node_modules\mongoose\lib\schematype.js:1350:9
+    at processTicksAndRejections (node:internal/process/task_queues:77:11)
+2025-05-03 19:21:58 error: [POST] /api/v1/user >> StatusCode:: 409, Message:: frist_name should not be empty,frist_name must be a string
+2025-05-03 19:22:35 error: uncaughtException: User validation failed: first_name: Path `first_name` is required.
+ValidationError: User validation failed: first_name: Path `first_name` is required.
+    at model.Document.invalidate (C:\backend-iot\backend-iot\node_modules\mongoose\lib\document.js:3197:32)
+    at C:\backend-iot\backend-iot\node_modules\mongoose\lib\document.js:2985:17
+    at C:\backend-iot\backend-iot\node_modules\mongoose\lib\schematype.js:1350:9
+    at processTicksAndRejections (node:internal/process/task_queues:77:11)

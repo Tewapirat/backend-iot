@@ -1,0 +1,23 @@
+2025-05-16 08:48:10 info: =================================
+2025-05-16 08:48:10 info: ======= ENV: development =======
+2025-05-16 08:48:10 info: 🚀 App listening on the port 8001
+2025-05-16 08:48:10 info: =================================
+2025-05-16 08:49:51 error: [GET] /api/v1/device >> StatusCode:: 404, Message:: Authentication token missing
+2025-05-16 08:49:51 info: [0mGET /api/v1/device [33m404[0m 8.368 ms - 42[0m
+2025-05-16 08:50:04 error: [POST] /api/v1/device >> StatusCode:: 404, Message:: Authentication token missing
+2025-05-16 08:50:04 info: [0mPOST /api/v1/device [33m404[0m 1.331 ms - 42[0m
+2025-05-16 08:50:08 error: [PUT] /api/v1/device >> StatusCode:: 404, Message:: Authentication token missing
+2025-05-16 08:50:08 info: [0mPUT /api/v1/device [33m404[0m 1.310 ms - 42[0m
+2025-05-16 08:50:13 error: [DELETE] /api/v1/device >> StatusCode:: 404, Message:: Authentication token missing
+2025-05-16 08:50:13 info: [0mDELETE /api/v1/device [33m404[0m 1.059 ms - 42[0m
+2025-05-16 08:51:08 info: [0mPOST /api/v1/auth/login [32m200[0m 199.278 ms - 296[0m
+2025-05-16 08:51:56 error: [GET] /api/v1/device >> StatusCode:: 500, Message:: Method not implemented.
+2025-05-16 08:51:56 info: [0mGET /api/v1/device [31m500[0m 14.306 ms - 37[0m
+2025-05-16 08:52:07 error: [POST] /api/v1/device >> StatusCode:: 409, Message:: id should not be empty,id must be a string, name should not be empty,name must be a string
+2025-05-16 08:52:07 info: [0mPOST /api/v1/device [33m409[0m 3.963 ms - 104[0m
+2025-05-16 08:52:14 error: [PUT] /api/v1/device >> StatusCode:: 409, Message:: _id should not be empty,_id must be a string, id should not be empty,id must be a string, name should not be empty,name must be a string
+2025-05-16 08:52:14 info: [0mPUT /api/v1/device [33m409[0m 3.329 ms - 150[0m
+2025-05-16 08:52:32 error: [DELETE] /api/v1/device >> StatusCode:: 409, Message:: _id should not be empty,_id must be a string
+2025-05-16 08:52:32 info: [0mDELETE /api/v1/device [33m409[0m 3.367 ms - 58[0m
+2025-05-16 08:53:03 error: [GET] /api/v1/device >> StatusCode:: 500, Message:: Method not implemented.
+2025-05-16 08:53:03 info: [0mGET /api/v1/device [31m500[0m 3.611 ms - 37[0m

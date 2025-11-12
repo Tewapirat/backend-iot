@@ -1,0 +1,812 @@
+2025-05-18 20:10:28 error: uncaughtException: Missing initializer in const declaration
+C:\backend-iot\backend-iot\src\device\device.service.ts:14
+        const de;
+              ^^
+
+SyntaxError: Missing initializer in const declaration
+    at wrapSafe (node:internal/modules/cjs/loader:1472:18)
+    at Module._compile (node:internal/modules/cjs/loader:1501:20)
+    at Module.m._compile (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1618:23)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1613:10)
+    at Object.require.extensions.<computed> [as .ts] (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1621:12)
+    at Module.load (node:internal/modules/cjs/loader:1275:32)
+    at Function.Module._load (node:internal/modules/cjs/loader:1096:12)
+    at Module.require (node:internal/modules/cjs/loader:1298:19)
+    at require (node:internal/modules/helpers:182:18)
+    at Object.<anonymous> (C:\backend-iot\backend-iot\src\device\device.controller.ts:5:1)
+2025-05-18 20:10:30 error: uncaughtException: Missing initializer in const declaration
+C:\backend-iot\backend-iot\src\device\device.service.ts:14
+        const device;
+              ^^^^^^
+
+SyntaxError: Missing initializer in const declaration
+    at wrapSafe (node:internal/modules/cjs/loader:1472:18)
+    at Module._compile (node:internal/modules/cjs/loader:1501:20)
+    at Module.m._compile (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1618:23)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1613:10)
+    at Object.require.extensions.<computed> [as .ts] (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1621:12)
+    at Module.load (node:internal/modules/cjs/loader:1275:32)
+    at Function.Module._load (node:internal/modules/cjs/loader:1096:12)
+    at Module.require (node:internal/modules/cjs/loader:1298:19)
+    at require (node:internal/modules/helpers:182:18)
+    at Object.<anonymous> (C:\backend-iot\backend-iot\src\device\device.controller.ts:5:1)
+2025-05-18 20:10:33 error: uncaughtException: Missing initializer in const declaration
+C:\backend-iot\backend-iot\src\device\device.service.ts:14
+        const device;
+              ^^^^^^
+
+SyntaxError: Missing initializer in const declaration
+    at wrapSafe (node:internal/modules/cjs/loader:1472:18)
+    at Module._compile (node:internal/modules/cjs/loader:1501:20)
+    at Module.m._compile (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1618:23)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1613:10)
+    at Object.require.extensions.<computed> [as .ts] (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1621:12)
+    at Module.load (node:internal/modules/cjs/loader:1275:32)
+    at Function.Module._load (node:internal/modules/cjs/loader:1096:12)
+    at Module.require (node:internal/modules/cjs/loader:1298:19)
+    at require (node:internal/modules/helpers:182:18)
+    at Object.<anonymous> (C:\backend-iot\backend-iot\src\device\device.controller.ts:5:1)
+2025-05-18 20:10:36 error: uncaughtException: Missing initializer in const declaration
+C:\backend-iot\backend-iot\src\device\device.service.ts:14
+        const device;
+              ^^^^^^
+
+SyntaxError: Missing initializer in const declaration
+    at wrapSafe (node:internal/modules/cjs/loader:1472:18)
+    at Module._compile (node:internal/modules/cjs/loader:1501:20)
+    at Module.m._compile (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1618:23)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1613:10)
+    at Object.require.extensions.<computed> [as .ts] (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1621:12)
+    at Module.load (node:internal/modules/cjs/loader:1275:32)
+    at Function.Module._load (node:internal/modules/cjs/loader:1096:12)
+    at Module.require (node:internal/modules/cjs/loader:1298:19)
+    at require (node:internal/modules/helpers:182:18)
+    at Object.<anonymous> (C:\backend-iot\backend-iot\src\device\device.controller.ts:5:1)
+2025-05-18 20:10:42 error: uncaughtException: await is only valid in async functions and the top level bodies of modules
+C:\backend-iot\backend-iot\src\device\device.service.ts:15
+        const device = await device_interface_1.Device;
+                       ^^^^^
+
+SyntaxError: await is only valid in async functions and the top level bodies of modules
+    at wrapSafe (node:internal/modules/cjs/loader:1472:18)
+    at Module._compile (node:internal/modules/cjs/loader:1501:20)
+    at Module.m._compile (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1618:23)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1613:10)
+    at Object.require.extensions.<computed> [as .ts] (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1621:12)
+    at Module.load (node:internal/modules/cjs/loader:1275:32)
+    at Function.Module._load (node:internal/modules/cjs/loader:1096:12)
+    at Module.require (node:internal/modules/cjs/loader:1298:19)
+    at require (node:internal/modules/helpers:182:18)
+    at Object.<anonymous> (C:\backend-iot\backend-iot\src\device\device.controller.ts:5:1)
+2025-05-18 20:10:44 error: uncaughtException: await is only valid in async functions and the top level bodies of modules
+C:\backend-iot\backend-iot\src\device\device.service.ts:15
+        const device = await device_interface_1.Device;
+                       ^^^^^
+
+SyntaxError: await is only valid in async functions and the top level bodies of modules
+    at wrapSafe (node:internal/modules/cjs/loader:1472:18)
+    at Module._compile (node:internal/modules/cjs/loader:1501:20)
+    at Module.m._compile (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1618:23)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1613:10)
+    at Object.require.extensions.<computed> [as .ts] (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1621:12)
+    at Module.load (node:internal/modules/cjs/loader:1275:32)
+    at Function.Module._load (node:internal/modules/cjs/loader:1096:12)
+    at Module.require (node:internal/modules/cjs/loader:1298:19)
+    at require (node:internal/modules/helpers:182:18)
+    at Object.<anonymous> (C:\backend-iot\backend-iot\src\device\device.controller.ts:5:1)
+2025-05-18 20:10:48 error: uncaughtException: await is only valid in async functions and the top level bodies of modules
+C:\backend-iot\backend-iot\src\device\device.service.ts:15
+        const device = await device_schema_1.DeviceModel.create(user);
+                       ^^^^^
+
+SyntaxError: await is only valid in async functions and the top level bodies of modules
+    at wrapSafe (node:internal/modules/cjs/loader:1472:18)
+    at Module._compile (node:internal/modules/cjs/loader:1501:20)
+    at Module.m._compile (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1618:23)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1613:10)
+    at Object.require.extensions.<computed> [as .ts] (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1621:12)
+    at Module.load (node:internal/modules/cjs/loader:1275:32)
+    at Function.Module._load (node:internal/modules/cjs/loader:1096:12)
+    at Module.require (node:internal/modules/cjs/loader:1298:19)
+    at require (node:internal/modules/helpers:182:18)
+    at Object.<anonymous> (C:\backend-iot\backend-iot\src\device\device.controller.ts:5:1)
+2025-05-18 20:11:17 error: uncaughtException: await is only valid in async functions and the top level bodies of modules
+C:\backend-iot\backend-iot\src\device\device.service.ts:15
+        const device = await device_schema_1.DeviceModel.create(user);
+                       ^^^^^
+
+SyntaxError: await is only valid in async functions and the top level bodies of modules
+    at wrapSafe (node:internal/modules/cjs/loader:1472:18)
+    at Module._compile (node:internal/modules/cjs/loader:1501:20)
+    at Module.m._compile (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1618:23)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1613:10)
+    at Object.require.extensions.<computed> [as .ts] (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1621:12)
+    at Module.load (node:internal/modules/cjs/loader:1275:32)
+    at Function.Module._load (node:internal/modules/cjs/loader:1096:12)
+    at Module.require (node:internal/modules/cjs/loader:1298:19)
+    at require (node:internal/modules/helpers:182:18)
+    at Object.<anonymous> (C:\backend-iot\backend-iot\src\device\device.controller.ts:5:1)
+2025-05-18 20:13:16 error: uncaughtException: await is only valid in async functions and the top level bodies of modules
+C:\backend-iot\backend-iot\src\device\device.service.ts:15
+        const device = await device_schema_1.DeviceModel.create(user);
+                       ^^^^^
+
+SyntaxError: await is only valid in async functions and the top level bodies of modules
+    at wrapSafe (node:internal/modules/cjs/loader:1472:18)
+    at Module._compile (node:internal/modules/cjs/loader:1501:20)
+    at Module.m._compile (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1618:23)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1613:10)
+    at Object.require.extensions.<computed> [as .ts] (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1621:12)
+    at Module.load (node:internal/modules/cjs/loader:1275:32)
+    at Function.Module._load (node:internal/modules/cjs/loader:1096:12)
+    at Module.require (node:internal/modules/cjs/loader:1298:19)
+    at require (node:internal/modules/helpers:182:18)
+    at Object.<anonymous> (C:\backend-iot\backend-iot\src\device\device.controller.ts:5:1)
+2025-05-18 20:13:19 error: uncaughtException: await is only valid in async functions and the top level bodies of modules
+C:\backend-iot\backend-iot\src\device\device.service.ts:15
+        const device = await device_schema_1.DeviceModel.create(user);
+                       ^^^^^
+
+SyntaxError: await is only valid in async functions and the top level bodies of modules
+    at wrapSafe (node:internal/modules/cjs/loader:1472:18)
+    at Module._compile (node:internal/modules/cjs/loader:1501:20)
+    at Module.m._compile (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1618:23)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1613:10)
+    at Object.require.extensions.<computed> [as .ts] (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1621:12)
+    at Module.load (node:internal/modules/cjs/loader:1275:32)
+    at Function.Module._load (node:internal/modules/cjs/loader:1096:12)
+    at Module.require (node:internal/modules/cjs/loader:1298:19)
+    at require (node:internal/modules/helpers:182:18)
+    at Object.<anonymous> (C:\backend-iot\backend-iot\src\device\device.controller.ts:5:1)
+2025-05-18 20:13:20 error: uncaughtException: await is only valid in async functions and the top level bodies of modules
+C:\backend-iot\backend-iot\src\device\device.service.ts:15
+        const device = await device_schema_1.DeviceModel.create(user);
+                       ^^^^^
+
+SyntaxError: await is only valid in async functions and the top level bodies of modules
+    at wrapSafe (node:internal/modules/cjs/loader:1472:18)
+    at Module._compile (node:internal/modules/cjs/loader:1501:20)
+    at Module.m._compile (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1618:23)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1613:10)
+    at Object.require.extensions.<computed> [as .ts] (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1621:12)
+    at Module.load (node:internal/modules/cjs/loader:1275:32)
+    at Function.Module._load (node:internal/modules/cjs/loader:1096:12)
+    at Module.require (node:internal/modules/cjs/loader:1298:19)
+    at require (node:internal/modules/helpers:182:18)
+    at Object.<anonymous> (C:\backend-iot\backend-iot\src\device\device.controller.ts:5:1)
+2025-05-18 20:13:25 error: uncaughtException: await is only valid in async functions and the top level bodies of modules
+C:\backend-iot\backend-iot\src\device\device.service.ts:15
+        const device = await device_schema_1.DeviceModel.create(user);
+                       ^^^^^
+
+SyntaxError: await is only valid in async functions and the top level bodies of modules
+    at wrapSafe (node:internal/modules/cjs/loader:1472:18)
+    at Module._compile (node:internal/modules/cjs/loader:1501:20)
+    at Module.m._compile (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1618:23)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1613:10)
+    at Object.require.extensions.<computed> [as .ts] (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1621:12)
+    at Module.load (node:internal/modules/cjs/loader:1275:32)
+    at Function.Module._load (node:internal/modules/cjs/loader:1096:12)
+    at Module.require (node:internal/modules/cjs/loader:1298:19)
+    at require (node:internal/modules/helpers:182:18)
+    at Object.<anonymous> (C:\backend-iot\backend-iot\src\device\device.controller.ts:5:1)
+2025-05-18 20:13:27 error: uncaughtException: await is only valid in async functions and the top level bodies of modules
+C:\backend-iot\backend-iot\src\device\device.service.ts:15
+        const device = await device_schema_1.DeviceModel.create(user);
+                       ^^^^^
+
+SyntaxError: await is only valid in async functions and the top level bodies of modules
+    at wrapSafe (node:internal/modules/cjs/loader:1472:18)
+    at Module._compile (node:internal/modules/cjs/loader:1501:20)
+    at Module.m._compile (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1618:23)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1613:10)
+    at Object.require.extensions.<computed> [as .ts] (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1621:12)
+    at Module.load (node:internal/modules/cjs/loader:1275:32)
+    at Function.Module._load (node:internal/modules/cjs/loader:1096:12)
+    at Module.require (node:internal/modules/cjs/loader:1298:19)
+    at require (node:internal/modules/helpers:182:18)
+    at Object.<anonymous> (C:\backend-iot\backend-iot\src\device\device.controller.ts:5:1)
+2025-05-18 20:13:31 error: uncaughtException: await is only valid in async functions and the top level bodies of modules
+C:\backend-iot\backend-iot\src\device\device.service.ts:15
+        const device = await device_schema_1.DeviceModel.create(user);
+                       ^^^^^
+
+SyntaxError: await is only valid in async functions and the top level bodies of modules
+    at wrapSafe (node:internal/modules/cjs/loader:1472:18)
+    at Module._compile (node:internal/modules/cjs/loader:1501:20)
+    at Module.m._compile (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1618:23)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1613:10)
+    at Object.require.extensions.<computed> [as .ts] (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1621:12)
+    at Module.load (node:internal/modules/cjs/loader:1275:32)
+    at Function.Module._load (node:internal/modules/cjs/loader:1096:12)
+    at Module.require (node:internal/modules/cjs/loader:1298:19)
+    at require (node:internal/modules/helpers:182:18)
+    at Object.<anonymous> (C:\backend-iot\backend-iot\src\device\device.controller.ts:5:1)
+2025-05-18 20:13:35 error: uncaughtException: await is only valid in async functions and the top level bodies of modules
+C:\backend-iot\backend-iot\src\device\device.service.ts:15
+        const device = await device_schema_1.DeviceModel.create(user);
+                       ^^^^^
+
+SyntaxError: await is only valid in async functions and the top level bodies of modules
+    at wrapSafe (node:internal/modules/cjs/loader:1472:18)
+    at Module._compile (node:internal/modules/cjs/loader:1501:20)
+    at Module.m._compile (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1618:23)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1613:10)
+    at Object.require.extensions.<computed> [as .ts] (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1621:12)
+    at Module.load (node:internal/modules/cjs/loader:1275:32)
+    at Function.Module._load (node:internal/modules/cjs/loader:1096:12)
+    at Module.require (node:internal/modules/cjs/loader:1298:19)
+    at require (node:internal/modules/helpers:182:18)
+    at Object.<anonymous> (C:\backend-iot\backend-iot\src\device\device.controller.ts:5:1)
+2025-05-18 20:14:49 error: uncaughtException: await is only valid in async functions and the top level bodies of modules
+C:\backend-iot\backend-iot\src\device\device.service.ts:15
+        const device = await device_schema_1.DeviceModel.create(user);
+                       ^^^^^
+
+SyntaxError: await is only valid in async functions and the top level bodies of modules
+    at wrapSafe (node:internal/modules/cjs/loader:1472:18)
+    at Module._compile (node:internal/modules/cjs/loader:1501:20)
+    at Module.m._compile (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1618:23)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1613:10)
+    at Object.require.extensions.<computed> [as .ts] (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1621:12)
+    at Module.load (node:internal/modules/cjs/loader:1275:32)
+    at Function.Module._load (node:internal/modules/cjs/loader:1096:12)
+    at Module.require (node:internal/modules/cjs/loader:1298:19)
+    at require (node:internal/modules/helpers:182:18)
+    at Object.<anonymous> (C:\backend-iot\backend-iot\src\device\device.controller.ts:5:1)
+2025-05-18 20:14:56 error: uncaughtException: ⨯ Unable to compile TypeScript:
+[96msrc/device/device.service.ts[0m:[93m11[0m:[93m3[0m - [91merror[0m[90m TS1109: [0mExpression expected.
+
+[7m11[0m   }
+[7m  [0m [91m  ~[0m
+
+TSError: ⨯ Unable to compile TypeScript:
+[96msrc/device/device.service.ts[0m:[93m11[0m:[93m3[0m - [91merror[0m[90m TS1109: [0mExpression expected.
+
+[7m11[0m   }
+[7m  [0m [91m  ~[0m
+
+    at createTSError (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:859:12)
+    at reportTSError (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:863:19)
+    at C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1379:34
+    at Object.compile (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1458:13)
+    at Module.m._compile (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1617:30)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1613:10)
+    at Object.require.extensions.<computed> [as .ts] (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1621:12)
+    at Module.load (node:internal/modules/cjs/loader:1275:32)
+    at Function.Module._load (node:internal/modules/cjs/loader:1096:12)
+    at Module.require (node:internal/modules/cjs/loader:1298:19)
+2025-05-18 20:15:00 error: uncaughtException: await is only valid in async functions and the top level bodies of modules
+C:\backend-iot\backend-iot\src\device\device.service.ts:16
+        const device = await device_schema_1.DeviceModel.create(user);
+                       ^^^^^
+
+SyntaxError: await is only valid in async functions and the top level bodies of modules
+    at wrapSafe (node:internal/modules/cjs/loader:1472:18)
+    at Module._compile (node:internal/modules/cjs/loader:1501:20)
+    at Module.m._compile (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1618:23)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1613:10)
+    at Object.require.extensions.<computed> [as .ts] (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1621:12)
+    at Module.load (node:internal/modules/cjs/loader:1275:32)
+    at Function.Module._load (node:internal/modules/cjs/loader:1096:12)
+    at Module.require (node:internal/modules/cjs/loader:1298:19)
+    at require (node:internal/modules/helpers:182:18)
+    at Object.<anonymous> (C:\backend-iot\backend-iot\src\device\device.controller.ts:5:1)
+2025-05-18 20:15:03 error: uncaughtException: ⨯ Unable to compile TypeScript:
+[96msrc/device/device.service.ts[0m:[93m11[0m:[93m3[0m - [91merror[0m[90m TS1003: [0mIdentifier expected.
+
+[7m11[0m   }
+[7m  [0m [91m  ~[0m
+
+TSError: ⨯ Unable to compile TypeScript:
+[96msrc/device/device.service.ts[0m:[93m11[0m:[93m3[0m - [91merror[0m[90m TS1003: [0mIdentifier expected.
+
+[7m11[0m   }
+[7m  [0m [91m  ~[0m
+
+    at createTSError (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:859:12)
+    at reportTSError (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:863:19)
+    at C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1379:34
+    at Object.compile (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1458:13)
+    at Module.m._compile (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1617:30)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1613:10)
+    at Object.require.extensions.<computed> [as .ts] (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1621:12)
+    at Module.load (node:internal/modules/cjs/loader:1275:32)
+    at Function.Module._load (node:internal/modules/cjs/loader:1096:12)
+    at Module.require (node:internal/modules/cjs/loader:1298:19)
+2025-05-18 20:15:05 error: uncaughtException: await is only valid in async functions and the top level bodies of modules
+C:\backend-iot\backend-iot\src\device\device.service.ts:15
+        const device = await device_schema_1.DeviceModel.create(user);
+                       ^^^^^
+
+SyntaxError: await is only valid in async functions and the top level bodies of modules
+    at wrapSafe (node:internal/modules/cjs/loader:1472:18)
+    at Module._compile (node:internal/modules/cjs/loader:1501:20)
+    at Module.m._compile (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1618:23)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1613:10)
+    at Object.require.extensions.<computed> [as .ts] (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1621:12)
+    at Module.load (node:internal/modules/cjs/loader:1275:32)
+    at Function.Module._load (node:internal/modules/cjs/loader:1096:12)
+    at Module.require (node:internal/modules/cjs/loader:1298:19)
+    at require (node:internal/modules/helpers:182:18)
+    at Object.<anonymous> (C:\backend-iot\backend-iot\src\device\device.controller.ts:5:1)
+2025-05-18 20:15:08 error: uncaughtException: ⨯ Unable to compile TypeScript:
+[96msrc/device/device.service.ts[0m:[93m10[0m:[93m35[0m - [91merror[0m[90m TS1005: [0m')' expected.
+
+[7m10[0m     return await DeviceModel.find(;)
+[7m  [0m [91m                                  ~[0m
+[96msrc/device/device.service.ts[0m:[93m10[0m:[93m36[0m - [91merror[0m[90m TS1128: [0mDeclaration or statement expected.
+
+[7m10[0m     return await DeviceModel.find(;)
+[7m  [0m [91m                                   ~[0m
+
+TSError: ⨯ Unable to compile TypeScript:
+[96msrc/device/device.service.ts[0m:[93m10[0m:[93m35[0m - [91merror[0m[90m TS1005: [0m')' expected.
+
+[7m10[0m     return await DeviceModel.find(;)
+[7m  [0m [91m                                  ~[0m
+[96msrc/device/device.service.ts[0m:[93m10[0m:[93m36[0m - [91merror[0m[90m TS1128: [0mDeclaration or statement expected.
+
+[7m10[0m     return await DeviceModel.find(;)
+[7m  [0m [91m                                   ~[0m
+
+    at createTSError (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:859:12)
+    at reportTSError (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:863:19)
+    at C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1379:34
+    at Object.compile (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1458:13)
+    at Module.m._compile (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1617:30)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1613:10)
+    at Object.require.extensions.<computed> [as .ts] (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1621:12)
+    at Module.load (node:internal/modules/cjs/loader:1275:32)
+    at Function.Module._load (node:internal/modules/cjs/loader:1096:12)
+    at Module.require (node:internal/modules/cjs/loader:1298:19)
+2025-05-18 20:15:12 error: uncaughtException: await is only valid in async functions and the top level bodies of modules
+C:\backend-iot\backend-iot\src\device\device.service.ts:15
+        const device = await device_schema_1.DeviceModel.create(user);
+                       ^^^^^
+
+SyntaxError: await is only valid in async functions and the top level bodies of modules
+    at wrapSafe (node:internal/modules/cjs/loader:1472:18)
+    at Module._compile (node:internal/modules/cjs/loader:1501:20)
+    at Module.m._compile (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1618:23)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1613:10)
+    at Object.require.extensions.<computed> [as .ts] (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1621:12)
+    at Module.load (node:internal/modules/cjs/loader:1275:32)
+    at Function.Module._load (node:internal/modules/cjs/loader:1096:12)
+    at Module.require (node:internal/modules/cjs/loader:1298:19)
+    at require (node:internal/modules/helpers:182:18)
+    at Object.<anonymous> (C:\backend-iot\backend-iot\src\device\device.controller.ts:5:1)
+2025-05-18 20:15:15 error: uncaughtException: await is only valid in async functions and the top level bodies of modules
+C:\backend-iot\backend-iot\src\device\device.service.ts:15
+        const device = await device_schema_1.DeviceModel.create(user);
+                       ^^^^^
+
+SyntaxError: await is only valid in async functions and the top level bodies of modules
+    at wrapSafe (node:internal/modules/cjs/loader:1472:18)
+    at Module._compile (node:internal/modules/cjs/loader:1501:20)
+    at Module.m._compile (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1618:23)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1613:10)
+    at Object.require.extensions.<computed> [as .ts] (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1621:12)
+    at Module.load (node:internal/modules/cjs/loader:1275:32)
+    at Function.Module._load (node:internal/modules/cjs/loader:1096:12)
+    at Module.require (node:internal/modules/cjs/loader:1298:19)
+    at require (node:internal/modules/helpers:182:18)
+    at Object.<anonymous> (C:\backend-iot\backend-iot\src\device\device.controller.ts:5:1)
+2025-05-18 20:15:24 error: uncaughtException: await is only valid in async functions and the top level bodies of modules
+C:\backend-iot\backend-iot\src\device\device.service.ts:15
+        const device = await device_schema_1.DeviceModel.create(user);
+                       ^^^^^
+
+SyntaxError: await is only valid in async functions and the top level bodies of modules
+    at wrapSafe (node:internal/modules/cjs/loader:1472:18)
+    at Module._compile (node:internal/modules/cjs/loader:1501:20)
+    at Module.m._compile (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1618:23)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1613:10)
+    at Object.require.extensions.<computed> [as .ts] (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1621:12)
+    at Module.load (node:internal/modules/cjs/loader:1275:32)
+    at Function.Module._load (node:internal/modules/cjs/loader:1096:12)
+    at Module.require (node:internal/modules/cjs/loader:1298:19)
+    at require (node:internal/modules/helpers:182:18)
+    at Object.<anonymous> (C:\backend-iot\backend-iot\src\device\device.controller.ts:5:1)
+2025-05-18 20:15:30 error: uncaughtException: await is only valid in async functions and the top level bodies of modules
+C:\backend-iot\backend-iot\src\device\device.service.ts:15
+        const device = await device_schema_1.DeviceModel.create(user);
+                       ^^^^^
+
+SyntaxError: await is only valid in async functions and the top level bodies of modules
+    at wrapSafe (node:internal/modules/cjs/loader:1472:18)
+    at Module._compile (node:internal/modules/cjs/loader:1501:20)
+    at Module.m._compile (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1618:23)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1613:10)
+    at Object.require.extensions.<computed> [as .ts] (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1621:12)
+    at Module.load (node:internal/modules/cjs/loader:1275:32)
+    at Function.Module._load (node:internal/modules/cjs/loader:1096:12)
+    at Module.require (node:internal/modules/cjs/loader:1298:19)
+    at require (node:internal/modules/helpers:182:18)
+    at Object.<anonymous> (C:\backend-iot\backend-iot\src\device\device.controller.ts:5:1)
+2025-05-18 20:15:36 error: uncaughtException: await is only valid in async functions and the top level bodies of modules
+C:\backend-iot\backend-iot\src\device\device.service.ts:15
+        const device = await device_schema_1.DeviceModel.create(user);
+                       ^^^^^
+
+SyntaxError: await is only valid in async functions and the top level bodies of modules
+    at wrapSafe (node:internal/modules/cjs/loader:1472:18)
+    at Module._compile (node:internal/modules/cjs/loader:1501:20)
+    at Module.m._compile (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1618:23)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1613:10)
+    at Object.require.extensions.<computed> [as .ts] (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1621:12)
+    at Module.load (node:internal/modules/cjs/loader:1275:32)
+    at Function.Module._load (node:internal/modules/cjs/loader:1096:12)
+    at Module.require (node:internal/modules/cjs/loader:1298:19)
+    at require (node:internal/modules/helpers:182:18)
+    at Object.<anonymous> (C:\backend-iot\backend-iot\src\device\device.controller.ts:5:1)
+2025-05-18 20:15:40 error: uncaughtException: await is only valid in async functions and the top level bodies of modules
+C:\backend-iot\backend-iot\src\device\device.service.ts:15
+        const device = await device_schema_1.DeviceModel.create(user);
+                       ^^^^^
+
+SyntaxError: await is only valid in async functions and the top level bodies of modules
+    at wrapSafe (node:internal/modules/cjs/loader:1472:18)
+    at Module._compile (node:internal/modules/cjs/loader:1501:20)
+    at Module.m._compile (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1618:23)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1613:10)
+    at Object.require.extensions.<computed> [as .ts] (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1621:12)
+    at Module.load (node:internal/modules/cjs/loader:1275:32)
+    at Function.Module._load (node:internal/modules/cjs/loader:1096:12)
+    at Module.require (node:internal/modules/cjs/loader:1298:19)
+    at require (node:internal/modules/helpers:182:18)
+    at Object.<anonymous> (C:\backend-iot\backend-iot\src\device\device.controller.ts:5:1)
+2025-05-18 20:15:44 error: uncaughtException: ⨯ Unable to compile TypeScript:
+[96msrc/device/device.service.ts[0m:[93m10[0m:[93m41[0m - [91merror[0m[90m TS1005: [0m',' expected.
+
+[7m10[0m     return await DeviceModel.find(userId: userId);
+[7m  [0m [91m                                        ~[0m
+
+TSError: ⨯ Unable to compile TypeScript:
+[96msrc/device/device.service.ts[0m:[93m10[0m:[93m41[0m - [91merror[0m[90m TS1005: [0m',' expected.
+
+[7m10[0m     return await DeviceModel.find(userId: userId);
+[7m  [0m [91m                                        ~[0m
+
+    at createTSError (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:859:12)
+    at reportTSError (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:863:19)
+    at C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1379:34
+    at Object.compile (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1458:13)
+    at Module.m._compile (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1617:30)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1613:10)
+    at Object.require.extensions.<computed> [as .ts] (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1621:12)
+    at Module.load (node:internal/modules/cjs/loader:1275:32)
+    at Function.Module._load (node:internal/modules/cjs/loader:1096:12)
+    at Module.require (node:internal/modules/cjs/loader:1298:19)
+2025-05-18 20:15:53 error: uncaughtException: ⨯ Unable to compile TypeScript:
+[96msrc/device/device.service.ts[0m:[93m10[0m:[93m50[0m - [91merror[0m[90m TS1005: [0m',' expected.
+
+[7m10[0m     return await DeviceModel.find({userId: userId);
+[7m  [0m [91m                                                 ~[0m
+
+TSError: ⨯ Unable to compile TypeScript:
+[96msrc/device/device.service.ts[0m:[93m10[0m:[93m50[0m - [91merror[0m[90m TS1005: [0m',' expected.
+
+[7m10[0m     return await DeviceModel.find({userId: userId);
+[7m  [0m [91m                                                 ~[0m
+
+    at createTSError (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:859:12)
+    at reportTSError (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:863:19)
+    at C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1379:34
+    at Object.compile (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1458:13)
+    at Module.m._compile (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1617:30)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1613:10)
+    at Object.require.extensions.<computed> [as .ts] (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1621:12)
+    at Module.load (node:internal/modules/cjs/loader:1275:32)
+    at Function.Module._load (node:internal/modules/cjs/loader:1096:12)
+    at Module.require (node:internal/modules/cjs/loader:1298:19)
+2025-05-18 20:15:57 error: uncaughtException: await is only valid in async functions and the top level bodies of modules
+C:\backend-iot\backend-iot\src\device\device.service.ts:15
+        const device = await device_schema_1.DeviceModel.create(user);
+                       ^^^^^
+
+SyntaxError: await is only valid in async functions and the top level bodies of modules
+    at wrapSafe (node:internal/modules/cjs/loader:1472:18)
+    at Module._compile (node:internal/modules/cjs/loader:1501:20)
+    at Module.m._compile (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1618:23)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1613:10)
+    at Object.require.extensions.<computed> [as .ts] (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1621:12)
+    at Module.load (node:internal/modules/cjs/loader:1275:32)
+    at Function.Module._load (node:internal/modules/cjs/loader:1096:12)
+    at Module.require (node:internal/modules/cjs/loader:1298:19)
+    at require (node:internal/modules/helpers:182:18)
+    at Object.<anonymous> (C:\backend-iot\backend-iot\src\device\device.controller.ts:5:1)
+2025-05-18 20:16:18 error: uncaughtException: await is only valid in async functions and the top level bodies of modules
+C:\backend-iot\backend-iot\src\device\device.service.ts:15
+        const device = await device_schema_1.DeviceModel.create(user);
+                       ^^^^^
+
+SyntaxError: await is only valid in async functions and the top level bodies of modules
+    at wrapSafe (node:internal/modules/cjs/loader:1472:18)
+    at Module._compile (node:internal/modules/cjs/loader:1501:20)
+    at Module.m._compile (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1618:23)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1613:10)
+    at Object.require.extensions.<computed> [as .ts] (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1621:12)
+    at Module.load (node:internal/modules/cjs/loader:1275:32)
+    at Function.Module._load (node:internal/modules/cjs/loader:1096:12)
+    at Module.require (node:internal/modules/cjs/loader:1298:19)
+    at require (node:internal/modules/helpers:182:18)
+    at Object.<anonymous> (C:\backend-iot\backend-iot\src\device\device.controller.ts:5:1)
+2025-05-18 20:16:26 error: uncaughtException: await is only valid in async functions and the top level bodies of modules
+C:\backend-iot\backend-iot\src\device\device.service.ts:15
+        const device = await device_schema_1.DeviceModel.create(user);
+                       ^^^^^
+
+SyntaxError: await is only valid in async functions and the top level bodies of modules
+    at wrapSafe (node:internal/modules/cjs/loader:1472:18)
+    at Module._compile (node:internal/modules/cjs/loader:1501:20)
+    at Module.m._compile (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1618:23)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1613:10)
+    at Object.require.extensions.<computed> [as .ts] (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1621:12)
+    at Module.load (node:internal/modules/cjs/loader:1275:32)
+    at Function.Module._load (node:internal/modules/cjs/loader:1096:12)
+    at Module.require (node:internal/modules/cjs/loader:1298:19)
+    at require (node:internal/modules/helpers:182:18)
+    at Object.<anonymous> (C:\backend-iot\backend-iot\src\device\device.controller.ts:5:1)
+2025-05-18 20:16:28 error: uncaughtException: await is only valid in async functions and the top level bodies of modules
+C:\backend-iot\backend-iot\src\device\device.service.ts:15
+        const device = await device_schema_1.DeviceModel.create(user);
+                       ^^^^^
+
+SyntaxError: await is only valid in async functions and the top level bodies of modules
+    at wrapSafe (node:internal/modules/cjs/loader:1472:18)
+    at Module._compile (node:internal/modules/cjs/loader:1501:20)
+    at Module.m._compile (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1618:23)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1613:10)
+    at Object.require.extensions.<computed> [as .ts] (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1621:12)
+    at Module.load (node:internal/modules/cjs/loader:1275:32)
+    at Function.Module._load (node:internal/modules/cjs/loader:1096:12)
+    at Module.require (node:internal/modules/cjs/loader:1298:19)
+    at require (node:internal/modules/helpers:182:18)
+    at Object.<anonymous> (C:\backend-iot\backend-iot\src\device\device.controller.ts:5:1)
+2025-05-18 20:16:41 error: uncaughtException: ⨯ Unable to compile TypeScript:
+[96msrc/device/device.service.ts[0m:[93m14[0m:[93m3[0m - [91merror[0m[90m TS1109: [0mExpression expected.
+
+[7m14[0m   }
+[7m  [0m [91m  ~[0m
+
+TSError: ⨯ Unable to compile TypeScript:
+[96msrc/device/device.service.ts[0m:[93m14[0m:[93m3[0m - [91merror[0m[90m TS1109: [0mExpression expected.
+
+[7m14[0m   }
+[7m  [0m [91m  ~[0m
+
+    at createTSError (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:859:12)
+    at reportTSError (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:863:19)
+    at C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1379:34
+    at Object.compile (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1458:13)
+    at Module.m._compile (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1617:30)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1613:10)
+    at Object.require.extensions.<computed> [as .ts] (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1621:12)
+    at Module.load (node:internal/modules/cjs/loader:1275:32)
+    at Function.Module._load (node:internal/modules/cjs/loader:1096:12)
+    at Module.require (node:internal/modules/cjs/loader:1298:19)
+2025-05-18 20:16:46 error: uncaughtException: await is only valid in async functions and the top level bodies of modules
+C:\backend-iot\backend-iot\src\device\device.service.ts:16
+        const device = await device_schema_1.DeviceModel.create(user);
+                       ^^^^^
+
+SyntaxError: await is only valid in async functions and the top level bodies of modules
+    at wrapSafe (node:internal/modules/cjs/loader:1472:18)
+    at Module._compile (node:internal/modules/cjs/loader:1501:20)
+    at Module.m._compile (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1618:23)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1613:10)
+    at Object.require.extensions.<computed> [as .ts] (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1621:12)
+    at Module.load (node:internal/modules/cjs/loader:1275:32)
+    at Function.Module._load (node:internal/modules/cjs/loader:1096:12)
+    at Module.require (node:internal/modules/cjs/loader:1298:19)
+    at require (node:internal/modules/helpers:182:18)
+    at Object.<anonymous> (C:\backend-iot\backend-iot\src\device\device.controller.ts:5:1)
+2025-05-18 20:16:50 error: uncaughtException: await is only valid in async functions and the top level bodies of modules
+C:\backend-iot\backend-iot\src\device\device.service.ts:15
+        const device = await device_schema_1.DeviceModel.create(user);
+                       ^^^^^
+
+SyntaxError: await is only valid in async functions and the top level bodies of modules
+    at wrapSafe (node:internal/modules/cjs/loader:1472:18)
+    at Module._compile (node:internal/modules/cjs/loader:1501:20)
+    at Module.m._compile (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1618:23)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1613:10)
+    at Object.require.extensions.<computed> [as .ts] (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1621:12)
+    at Module.load (node:internal/modules/cjs/loader:1275:32)
+    at Function.Module._load (node:internal/modules/cjs/loader:1096:12)
+    at Module.require (node:internal/modules/cjs/loader:1298:19)
+    at require (node:internal/modules/helpers:182:18)
+    at Object.<anonymous> (C:\backend-iot\backend-iot\src\device\device.controller.ts:5:1)
+2025-05-18 20:16:52 error: uncaughtException: await is only valid in async functions and the top level bodies of modules
+C:\backend-iot\backend-iot\src\device\device.service.ts:15
+        const device = await device_schema_1.DeviceModel.create(user);
+                       ^^^^^
+
+SyntaxError: await is only valid in async functions and the top level bodies of modules
+    at wrapSafe (node:internal/modules/cjs/loader:1472:18)
+    at Module._compile (node:internal/modules/cjs/loader:1501:20)
+    at Module.m._compile (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1618:23)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1613:10)
+    at Object.require.extensions.<computed> [as .ts] (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1621:12)
+    at Module.load (node:internal/modules/cjs/loader:1275:32)
+    at Function.Module._load (node:internal/modules/cjs/loader:1096:12)
+    at Module.require (node:internal/modules/cjs/loader:1298:19)
+    at require (node:internal/modules/helpers:182:18)
+    at Object.<anonymous> (C:\backend-iot\backend-iot\src\device\device.controller.ts:5:1)
+2025-05-18 20:16:57 error: uncaughtException: await is only valid in async functions and the top level bodies of modules
+C:\backend-iot\backend-iot\src\device\device.service.ts:15
+        const device = await device_schema_1.DeviceModel.create(user);
+                       ^^^^^
+
+SyntaxError: await is only valid in async functions and the top level bodies of modules
+    at wrapSafe (node:internal/modules/cjs/loader:1472:18)
+    at Module._compile (node:internal/modules/cjs/loader:1501:20)
+    at Module.m._compile (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1618:23)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1613:10)
+    at Object.require.extensions.<computed> [as .ts] (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1621:12)
+    at Module.load (node:internal/modules/cjs/loader:1275:32)
+    at Function.Module._load (node:internal/modules/cjs/loader:1096:12)
+    at Module.require (node:internal/modules/cjs/loader:1298:19)
+    at require (node:internal/modules/helpers:182:18)
+    at Object.<anonymous> (C:\backend-iot\backend-iot\src\device\device.controller.ts:5:1)
+2025-05-18 20:16:58 error: uncaughtException: await is only valid in async functions and the top level bodies of modules
+C:\backend-iot\backend-iot\src\device\device.service.ts:15
+        const device = await device_schema_1.DeviceModel.create(user);
+                       ^^^^^
+
+SyntaxError: await is only valid in async functions and the top level bodies of modules
+    at wrapSafe (node:internal/modules/cjs/loader:1472:18)
+    at Module._compile (node:internal/modules/cjs/loader:1501:20)
+    at Module.m._compile (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1618:23)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1613:10)
+    at Object.require.extensions.<computed> [as .ts] (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1621:12)
+    at Module.load (node:internal/modules/cjs/loader:1275:32)
+    at Function.Module._load (node:internal/modules/cjs/loader:1096:12)
+    at Module.require (node:internal/modules/cjs/loader:1298:19)
+    at require (node:internal/modules/helpers:182:18)
+    at Object.<anonymous> (C:\backend-iot\backend-iot\src\device\device.controller.ts:5:1)
+2025-05-18 20:17:00 error: uncaughtException: await is only valid in async functions and the top level bodies of modules
+C:\backend-iot\backend-iot\src\device\device.service.ts:15
+        const device = await device_schema_1.DeviceModel.create(user);
+                       ^^^^^
+
+SyntaxError: await is only valid in async functions and the top level bodies of modules
+    at wrapSafe (node:internal/modules/cjs/loader:1472:18)
+    at Module._compile (node:internal/modules/cjs/loader:1501:20)
+    at Module.m._compile (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1618:23)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1613:10)
+    at Object.require.extensions.<computed> [as .ts] (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1621:12)
+    at Module.load (node:internal/modules/cjs/loader:1275:32)
+    at Function.Module._load (node:internal/modules/cjs/loader:1096:12)
+    at Module.require (node:internal/modules/cjs/loader:1298:19)
+    at require (node:internal/modules/helpers:182:18)
+    at Object.<anonymous> (C:\backend-iot\backend-iot\src\device\device.controller.ts:5:1)
+2025-05-18 20:17:03 error: uncaughtException: await is only valid in async functions and the top level bodies of modules
+C:\backend-iot\backend-iot\src\device\device.service.ts:15
+        const device = await device_schema_1.DeviceModel.create(user);
+                       ^^^^^
+
+SyntaxError: await is only valid in async functions and the top level bodies of modules
+    at wrapSafe (node:internal/modules/cjs/loader:1472:18)
+    at Module._compile (node:internal/modules/cjs/loader:1501:20)
+    at Module.m._compile (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1618:23)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1613:10)
+    at Object.require.extensions.<computed> [as .ts] (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1621:12)
+    at Module.load (node:internal/modules/cjs/loader:1275:32)
+    at Function.Module._load (node:internal/modules/cjs/loader:1096:12)
+    at Module.require (node:internal/modules/cjs/loader:1298:19)
+    at require (node:internal/modules/helpers:182:18)
+    at Object.<anonymous> (C:\backend-iot\backend-iot\src\device\device.controller.ts:5:1)
+2025-05-18 20:17:06 error: uncaughtException: await is only valid in async functions and the top level bodies of modules
+C:\backend-iot\backend-iot\src\device\device.service.ts:15
+        const device = await device_schema_1.DeviceModel.create(user);
+                       ^^^^^
+
+SyntaxError: await is only valid in async functions and the top level bodies of modules
+    at wrapSafe (node:internal/modules/cjs/loader:1472:18)
+    at Module._compile (node:internal/modules/cjs/loader:1501:20)
+    at Module.m._compile (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1618:23)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1613:10)
+    at Object.require.extensions.<computed> [as .ts] (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1621:12)
+    at Module.load (node:internal/modules/cjs/loader:1275:32)
+    at Function.Module._load (node:internal/modules/cjs/loader:1096:12)
+    at Module.require (node:internal/modules/cjs/loader:1298:19)
+    at require (node:internal/modules/helpers:182:18)
+    at Object.<anonymous> (C:\backend-iot\backend-iot\src\device\device.controller.ts:5:1)
+2025-05-18 20:17:09 error: uncaughtException: await is only valid in async functions and the top level bodies of modules
+C:\backend-iot\backend-iot\src\device\device.service.ts:15
+        const device = await device_schema_1.DeviceModel.create(user);
+                       ^^^^^
+
+SyntaxError: await is only valid in async functions and the top level bodies of modules
+    at wrapSafe (node:internal/modules/cjs/loader:1472:18)
+    at Module._compile (node:internal/modules/cjs/loader:1501:20)
+    at Module.m._compile (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1618:23)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1613:10)
+    at Object.require.extensions.<computed> [as .ts] (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1621:12)
+    at Module.load (node:internal/modules/cjs/loader:1275:32)
+    at Function.Module._load (node:internal/modules/cjs/loader:1096:12)
+    at Module.require (node:internal/modules/cjs/loader:1298:19)
+    at require (node:internal/modules/helpers:182:18)
+    at Object.<anonymous> (C:\backend-iot\backend-iot\src\device\device.controller.ts:5:1)
+2025-05-18 20:17:23 error: uncaughtException: await is only valid in async functions and the top level bodies of modules
+C:\backend-iot\backend-iot\src\device\device.service.ts:15
+        const device = await device_schema_1.DeviceModel.create(user);
+                       ^^^^^
+
+SyntaxError: await is only valid in async functions and the top level bodies of modules
+    at wrapSafe (node:internal/modules/cjs/loader:1472:18)
+    at Module._compile (node:internal/modules/cjs/loader:1501:20)
+    at Module.m._compile (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1618:23)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1613:10)
+    at Object.require.extensions.<computed> [as .ts] (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1621:12)
+    at Module.load (node:internal/modules/cjs/loader:1275:32)
+    at Function.Module._load (node:internal/modules/cjs/loader:1096:12)
+    at Module.require (node:internal/modules/cjs/loader:1298:19)
+    at require (node:internal/modules/helpers:182:18)
+    at Object.<anonymous> (C:\backend-iot\backend-iot\src\device\device.controller.ts:5:1)
+2025-05-18 20:17:41 error: uncaughtException: await is only valid in async functions and the top level bodies of modules
+C:\backend-iot\backend-iot\src\device\device.service.ts:15
+        const device = await device_schema_1.DeviceModel.create(user);
+                       ^^^^^
+
+SyntaxError: await is only valid in async functions and the top level bodies of modules
+    at wrapSafe (node:internal/modules/cjs/loader:1472:18)
+    at Module._compile (node:internal/modules/cjs/loader:1501:20)
+    at Module.m._compile (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1618:23)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1613:10)
+    at Object.require.extensions.<computed> [as .ts] (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1621:12)
+    at Module.load (node:internal/modules/cjs/loader:1275:32)
+    at Function.Module._load (node:internal/modules/cjs/loader:1096:12)
+    at Module.require (node:internal/modules/cjs/loader:1298:19)
+    at require (node:internal/modules/helpers:182:18)
+    at Object.<anonymous> (C:\backend-iot\backend-iot\src\device\device.controller.ts:5:1)
+2025-05-18 20:21:19 error: uncaughtException: await is only valid in async functions and the top level bodies of modules
+C:\backend-iot\backend-iot\src\device\device.service.ts:15
+        const device = await device_schema_1.DeviceModel.create(user);
+                       ^^^^^
+
+SyntaxError: await is only valid in async functions and the top level bodies of modules
+    at wrapSafe (node:internal/modules/cjs/loader:1472:18)
+    at Module._compile (node:internal/modules/cjs/loader:1501:20)
+    at Module.m._compile (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1618:23)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1613:10)
+    at Object.require.extensions.<computed> [as .ts] (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1621:12)
+    at Module.load (node:internal/modules/cjs/loader:1275:32)
+    at Function.Module._load (node:internal/modules/cjs/loader:1096:12)
+    at Module.require (node:internal/modules/cjs/loader:1298:19)
+    at require (node:internal/modules/helpers:182:18)
+    at Object.<anonymous> (C:\backend-iot\backend-iot\src\device\device.controller.ts:5:1)
+2025-05-18 20:23:55 error: uncaughtException: ⨯ Unable to compile TypeScript:
+[96msrc/device/device.service.ts[0m:[93m17[0m:[93m11[0m - [91merror[0m[90m TS1005: [0m';' expected.
+
+[7m17[0m     const device: Device = await DeviceModel.create(deviceData);
+[7m  [0m [91m          ~~~~~~[0m
+
+TSError: ⨯ Unable to compile TypeScript:
+[96msrc/device/device.service.ts[0m:[93m17[0m:[93m11[0m - [91merror[0m[90m TS1005: [0m';' expected.
+
+[7m17[0m     const device: Device = await DeviceModel.create(deviceData);
+[7m  [0m [91m          ~~~~~~[0m
+
+    at createTSError (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:859:12)
+    at reportTSError (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:863:19)
+    at C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1379:34
+    at Object.compile (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1458:13)
+    at Module.m._compile (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1617:30)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1613:10)
+    at Object.require.extensions.<computed> [as .ts] (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1621:12)
+    at Module.load (node:internal/modules/cjs/loader:1275:32)
+    at Function.Module._load (node:internal/modules/cjs/loader:1096:12)
+    at Module.require (node:internal/modules/cjs/loader:1298:19)
+2025-05-18 20:30:26 error: [GET] /api/v1/device >> StatusCode:: 401, Message:: Wrong authentication token
+2025-05-18 20:30:58 error: [GET] /api/v1/device >> StatusCode:: 404, Message:: Authentication token missing
+2025-05-18 20:31:53 error: [GET] /api/v1/device >> StatusCode:: 401, Message:: Wrong authentication token
+2025-05-18 22:11:21 error: [GET] /api/v1/device/1234 >> StatusCode:: 500, Message:: Cast to ObjectId failed for value "1234" (type string) at path "_id" for model "Device"
+2025-05-18 22:13:17 error: [POST] /api/v1/device >> StatusCode:: 409, Message:: id must be a string
+2025-05-18 22:13:39 error: [POST] /api/v1/device >> StatusCode:: 400, Message:: Expected double-quoted property name in JSON at position 27
+2025-05-18 22:13:44 error: [POST] /api/v1/device >> StatusCode:: 409, Message:: name should not be empty,name must be a string
+2025-05-18 22:20:03 error: [POST] /api/v1/auth/login >> StatusCode:: 404, Message:: this email yyyyyy@gmail.com not found
+2025-05-18 22:21:36 error: [GET] /api/v1/user >> StatusCode:: 404, Message:: Authentication token missing
+2025-05-18 22:22:08 error: [POST] /api/v1/user >> StatusCode:: 409, Message:: frist_name should not be empty,frist_name must be a string, last_name should not be empty,last_name must be a string

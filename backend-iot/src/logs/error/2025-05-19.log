@@ -1,0 +1,1036 @@
+2025-05-19 08:32:24 error: uncaughtException: Unexpected token ';'
+C:\backend-iot\backend-iot\src\device\device.service.ts:19
+        const ;
+              ^
+
+SyntaxError: Unexpected token ';'
+    at wrapSafe (node:internal/modules/cjs/loader:1472:18)
+    at Module._compile (node:internal/modules/cjs/loader:1501:20)
+    at Module.m._compile (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1618:23)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1613:10)
+    at Object.require.extensions.<computed> [as .ts] (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1621:12)
+    at Module.load (node:internal/modules/cjs/loader:1275:32)
+    at Function.Module._load (node:internal/modules/cjs/loader:1096:12)
+    at Module.require (node:internal/modules/cjs/loader:1298:19)
+    at require (node:internal/modules/helpers:182:18)
+    at Object.<anonymous> (C:\backend-iot\backend-iot\src\device\device.controller.ts:5:1)
+2025-05-19 08:32:26 error: uncaughtException: Missing initializer in const declaration
+C:\backend-iot\backend-iot\src\device\device.service.ts:19
+        const findDe;
+              ^^^^^^
+
+SyntaxError: Missing initializer in const declaration
+    at wrapSafe (node:internal/modules/cjs/loader:1472:18)
+    at Module._compile (node:internal/modules/cjs/loader:1501:20)
+    at Module.m._compile (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1618:23)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1613:10)
+    at Object.require.extensions.<computed> [as .ts] (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1621:12)
+    at Module.load (node:internal/modules/cjs/loader:1275:32)
+    at Function.Module._load (node:internal/modules/cjs/loader:1096:12)
+    at Module.require (node:internal/modules/cjs/loader:1298:19)
+    at require (node:internal/modules/helpers:182:18)
+    at Object.<anonymous> (C:\backend-iot\backend-iot\src\device\device.controller.ts:5:1)
+2025-05-19 08:32:28 error: uncaughtException: Missing initializer in const declaration
+C:\backend-iot\backend-iot\src\device\device.service.ts:19
+        const findDe;
+              ^^^^^^
+
+SyntaxError: Missing initializer in const declaration
+    at wrapSafe (node:internal/modules/cjs/loader:1472:18)
+    at Module._compile (node:internal/modules/cjs/loader:1501:20)
+    at Module.m._compile (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1618:23)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1613:10)
+    at Object.require.extensions.<computed> [as .ts] (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1621:12)
+    at Module.load (node:internal/modules/cjs/loader:1275:32)
+    at Function.Module._load (node:internal/modules/cjs/loader:1096:12)
+    at Module.require (node:internal/modules/cjs/loader:1298:19)
+    at require (node:internal/modules/helpers:182:18)
+    at Object.<anonymous> (C:\backend-iot\backend-iot\src\device\device.controller.ts:5:1)
+2025-05-19 08:32:32 error: uncaughtException: Missing initializer in const declaration
+C:\backend-iot\backend-iot\src\device\device.service.ts:19
+        const findDei;
+              ^^^^^^^
+
+SyntaxError: Missing initializer in const declaration
+    at wrapSafe (node:internal/modules/cjs/loader:1472:18)
+    at Module._compile (node:internal/modules/cjs/loader:1501:20)
+    at Module.m._compile (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1618:23)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1613:10)
+    at Object.require.extensions.<computed> [as .ts] (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1621:12)
+    at Module.load (node:internal/modules/cjs/loader:1275:32)
+    at Function.Module._load (node:internal/modules/cjs/loader:1096:12)
+    at Module.require (node:internal/modules/cjs/loader:1298:19)
+    at require (node:internal/modules/helpers:182:18)
+    at Object.<anonymous> (C:\backend-iot\backend-iot\src\device\device.controller.ts:5:1)
+2025-05-19 08:32:35 error: uncaughtException: Missing initializer in const declaration
+C:\backend-iot\backend-iot\src\device\device.service.ts:19
+        const findDevice;
+              ^^^^^^^^^^
+
+SyntaxError: Missing initializer in const declaration
+    at wrapSafe (node:internal/modules/cjs/loader:1472:18)
+    at Module._compile (node:internal/modules/cjs/loader:1501:20)
+    at Module.m._compile (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1618:23)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1613:10)
+    at Object.require.extensions.<computed> [as .ts] (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1621:12)
+    at Module.load (node:internal/modules/cjs/loader:1275:32)
+    at Function.Module._load (node:internal/modules/cjs/loader:1096:12)
+    at Module.require (node:internal/modules/cjs/loader:1298:19)
+    at require (node:internal/modules/helpers:182:18)
+    at Object.<anonymous> (C:\backend-iot\backend-iot\src\device\device.controller.ts:5:1)
+2025-05-19 08:32:38 error: uncaughtException: Missing initializer in const declaration
+C:\backend-iot\backend-iot\src\device\device.service.ts:19
+        const findDevice;
+              ^^^^^^^^^^
+
+SyntaxError: Missing initializer in const declaration
+    at wrapSafe (node:internal/modules/cjs/loader:1472:18)
+    at Module._compile (node:internal/modules/cjs/loader:1501:20)
+    at Module.m._compile (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1618:23)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1613:10)
+    at Object.require.extensions.<computed> [as .ts] (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1621:12)
+    at Module.load (node:internal/modules/cjs/loader:1275:32)
+    at Function.Module._load (node:internal/modules/cjs/loader:1096:12)
+    at Module.require (node:internal/modules/cjs/loader:1298:19)
+    at require (node:internal/modules/helpers:182:18)
+    at Object.<anonymous> (C:\backend-iot\backend-iot\src\device\device.controller.ts:5:1)
+2025-05-19 08:32:40 error: uncaughtException: Missing initializer in const declaration
+C:\backend-iot\backend-iot\src\device\device.service.ts:19
+        const findDevice;
+              ^^^^^^^^^^
+
+SyntaxError: Missing initializer in const declaration
+    at wrapSafe (node:internal/modules/cjs/loader:1472:18)
+    at Module._compile (node:internal/modules/cjs/loader:1501:20)
+    at Module.m._compile (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1618:23)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1613:10)
+    at Object.require.extensions.<computed> [as .ts] (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1621:12)
+    at Module.load (node:internal/modules/cjs/loader:1275:32)
+    at Function.Module._load (node:internal/modules/cjs/loader:1096:12)
+    at Module.require (node:internal/modules/cjs/loader:1298:19)
+    at require (node:internal/modules/helpers:182:18)
+    at Object.<anonymous> (C:\backend-iot\backend-iot\src\device\device.controller.ts:5:1)
+2025-05-19 08:32:46 error: uncaughtException: await is only valid in async functions and the top level bodies of modules
+C:\backend-iot\backend-iot\src\device\device.service.ts:19
+        const findDevice = await device_schema_1.DeviceModel;
+                           ^^^^^
+
+SyntaxError: await is only valid in async functions and the top level bodies of modules
+    at wrapSafe (node:internal/modules/cjs/loader:1472:18)
+    at Module._compile (node:internal/modules/cjs/loader:1501:20)
+    at Module.m._compile (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1618:23)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1613:10)
+    at Object.require.extensions.<computed> [as .ts] (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1621:12)
+    at Module.load (node:internal/modules/cjs/loader:1275:32)
+    at Function.Module._load (node:internal/modules/cjs/loader:1096:12)
+    at Module.require (node:internal/modules/cjs/loader:1298:19)
+    at require (node:internal/modules/helpers:182:18)
+    at Object.<anonymous> (C:\backend-iot\backend-iot\src\device\device.controller.ts:5:1)
+2025-05-19 08:32:49 error: uncaughtException: await is only valid in async functions and the top level bodies of modules
+C:\backend-iot\backend-iot\src\device\device.service.ts:19
+        const findDevice = await device_schema_1.DeviceModel.find;
+                           ^^^^^
+
+SyntaxError: await is only valid in async functions and the top level bodies of modules
+    at wrapSafe (node:internal/modules/cjs/loader:1472:18)
+    at Module._compile (node:internal/modules/cjs/loader:1501:20)
+    at Module.m._compile (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1618:23)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1613:10)
+    at Object.require.extensions.<computed> [as .ts] (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1621:12)
+    at Module.load (node:internal/modules/cjs/loader:1275:32)
+    at Function.Module._load (node:internal/modules/cjs/loader:1096:12)
+    at Module.require (node:internal/modules/cjs/loader:1298:19)
+    at require (node:internal/modules/helpers:182:18)
+    at Object.<anonymous> (C:\backend-iot\backend-iot\src\device\device.controller.ts:5:1)
+2025-05-19 08:32:53 error: uncaughtException: ⨯ Unable to compile TypeScript:
+[96msrc/device/device.service.ts[0m:[93m23[0m:[93m3[0m - [91merror[0m[90m TS1005: [0m',' expected.
+
+[7m23[0m   }
+[7m  [0m [91m  ~[0m
+
+TSError: ⨯ Unable to compile TypeScript:
+[96msrc/device/device.service.ts[0m:[93m23[0m:[93m3[0m - [91merror[0m[90m TS1005: [0m',' expected.
+
+[7m23[0m   }
+[7m  [0m [91m  ~[0m
+
+    at createTSError (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:859:12)
+    at reportTSError (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:863:19)
+    at C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1379:34
+    at Object.compile (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1458:13)
+    at Module.m._compile (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1617:30)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1613:10)
+    at Object.require.extensions.<computed> [as .ts] (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1621:12)
+    at Module.load (node:internal/modules/cjs/loader:1275:32)
+    at Function.Module._load (node:internal/modules/cjs/loader:1096:12)
+    at Module.require (node:internal/modules/cjs/loader:1298:19)
+2025-05-19 08:32:56 error: uncaughtException: await is only valid in async functions and the top level bodies of modules
+C:\backend-iot\backend-iot\src\device\device.service.ts:19
+        const findDevice = await device_schema_1.DeviceModel.findById(deviceData._id);
+                           ^^^^^
+
+SyntaxError: await is only valid in async functions and the top level bodies of modules
+    at wrapSafe (node:internal/modules/cjs/loader:1472:18)
+    at Module._compile (node:internal/modules/cjs/loader:1501:20)
+    at Module.m._compile (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1618:23)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1613:10)
+    at Object.require.extensions.<computed> [as .ts] (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1621:12)
+    at Module.load (node:internal/modules/cjs/loader:1275:32)
+    at Function.Module._load (node:internal/modules/cjs/loader:1096:12)
+    at Module.require (node:internal/modules/cjs/loader:1298:19)
+    at require (node:internal/modules/helpers:182:18)
+    at Object.<anonymous> (C:\backend-iot\backend-iot\src\device\device.controller.ts:5:1)
+2025-05-19 08:33:01 error: uncaughtException: ⨯ Unable to compile TypeScript:
+[96msrc/device/device.service.ts[0m:[93m24[0m:[93m3[0m - [91merror[0m[90m TS1005: [0m'(' expected.
+
+[7m24[0m   }
+[7m  [0m [91m  ~[0m
+
+TSError: ⨯ Unable to compile TypeScript:
+[96msrc/device/device.service.ts[0m:[93m24[0m:[93m3[0m - [91merror[0m[90m TS1005: [0m'(' expected.
+
+[7m24[0m   }
+[7m  [0m [91m  ~[0m
+
+    at createTSError (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:859:12)
+    at reportTSError (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:863:19)
+    at C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1379:34
+    at Object.compile (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1458:13)
+    at Module.m._compile (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1617:30)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1613:10)
+    at Object.require.extensions.<computed> [as .ts] (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1621:12)
+    at Module.load (node:internal/modules/cjs/loader:1275:32)
+    at Function.Module._load (node:internal/modules/cjs/loader:1096:12)
+    at Module.require (node:internal/modules/cjs/loader:1298:19)
+2025-05-19 08:33:02 error: uncaughtException: ⨯ Unable to compile TypeScript:
+[96msrc/device/device.service.ts[0m:[93m23[0m:[93m8[0m - [91merror[0m[90m TS1109: [0mExpression expected.
+
+[7m23[0m     if()
+[7m  [0m [91m       ~[0m
+[96msrc/device/device.service.ts[0m:[93m24[0m:[93m3[0m - [91merror[0m[90m TS1109: [0mExpression expected.
+
+[7m24[0m   }
+[7m  [0m [91m  ~[0m
+
+TSError: ⨯ Unable to compile TypeScript:
+[96msrc/device/device.service.ts[0m:[93m23[0m:[93m8[0m - [91merror[0m[90m TS1109: [0mExpression expected.
+
+[7m23[0m     if()
+[7m  [0m [91m       ~[0m
+[96msrc/device/device.service.ts[0m:[93m24[0m:[93m3[0m - [91merror[0m[90m TS1109: [0mExpression expected.
+
+[7m24[0m   }
+[7m  [0m [91m  ~[0m
+
+    at createTSError (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:859:12)
+    at reportTSError (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:863:19)
+    at C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1379:34
+    at Object.compile (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1458:13)
+    at Module.m._compile (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1617:30)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1613:10)
+    at Object.require.extensions.<computed> [as .ts] (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1621:12)
+    at Module.load (node:internal/modules/cjs/loader:1275:32)
+    at Function.Module._load (node:internal/modules/cjs/loader:1096:12)
+    at Module.require (node:internal/modules/cjs/loader:1298:19)
+2025-05-19 08:33:04 error: uncaughtException: ⨯ Unable to compile TypeScript:
+[96msrc/device/device.service.ts[0m:[93m25[0m:[93m20[0m - [91merror[0m[90m TS1005: [0m')' expected.
+
+[7m25[0m   delete(deleteUser: any): Promise<any> {
+[7m  [0m [91m                   ~[0m
+[96msrc/device/device.service.ts[0m:[93m25[0m:[93m22[0m - [91merror[0m[90m TS1434: [0mUnexpected keyword or identifier.
+
+[7m25[0m   delete(deleteUser: any): Promise<any> {
+[7m  [0m [91m                     ~~~[0m
+[96msrc/device/device.service.ts[0m:[93m25[0m:[93m25[0m - [91merror[0m[90m TS1128: [0mDeclaration or statement expected.
+
+[7m25[0m   delete(deleteUser: any): Promise<any> {
+[7m  [0m [91m                        ~[0m
+[96msrc/device/device.service.ts[0m:[93m25[0m:[93m26[0m - [91merror[0m[90m TS1128: [0mDeclaration or statement expected.
+
+[7m25[0m   delete(deleteUser: any): Promise<any> {
+[7m  [0m [91m                         ~[0m
+[96msrc/device/device.service.ts[0m:[93m26[0m:[93m11[0m - [91merror[0m[90m TS1005: [0m':' expected.
+
+[7m26[0m     throw new Error("Method not implemented.");
+[7m  [0m [91m          ~~~[0m
+[96msrc/device/device.service.ts[0m:[93m26[0m:[93m47[0m - [91merror[0m[90m TS1005: [0m',' expected.
+
+[7m26[0m     throw new Error("Method not implemented.");
+[7m  [0m [91m                                              ~[0m
+[96msrc/device/device.service.ts[0m:[93m31[0m:[93m1[0m - [91merror[0m[90m TS1005: [0m'}' expected.
+
+[7m31[0m 
+[7m  [0m [91m[0m
+
+TSError: ⨯ Unable to compile TypeScript:
+[96msrc/device/device.service.ts[0m:[93m25[0m:[93m20[0m - [91merror[0m[90m TS1005: [0m')' expected.
+
+[7m25[0m   delete(deleteUser: any): Promise<any> {
+[7m  [0m [91m                   ~[0m
+[96msrc/device/device.service.ts[0m:[93m25[0m:[93m22[0m - [91merror[0m[90m TS1434: [0mUnexpected keyword or identifier.
+
+[7m25[0m   delete(deleteUser: any): Promise<any> {
+[7m  [0m [91m                     ~~~[0m
+[96msrc/device/device.service.ts[0m:[93m25[0m:[93m25[0m - [91merror[0m[90m TS1128: [0mDeclaration or statement expected.
+
+[7m25[0m   delete(deleteUser: any): Promise<any> {
+[7m  [0m [91m                        ~[0m
+[96msrc/device/device.service.ts[0m:[93m25[0m:[93m26[0m - [91merror[0m[90m TS1128: [0mDeclaration or statement expected.
+
+[7m25[0m   delete(deleteUser: any): Promise<any> {
+[7m  [0m [91m                         ~[0m
+[96msrc/device/device.service.ts[0m:[93m26[0m:[93m11[0m - [91merror[0m[90m TS1005: [0m':' expected.
+
+[7m26[0m     throw new Error("Method not implemented.");
+[7m  [0m [91m          ~~~[0m
+[96msrc/device/device.service.ts[0m:[93m26[0m:[93m47[0m - [91merror[0m[90m TS1005: [0m',' expected.
+
+[7m26[0m     throw new Error("Method not implemented.");
+[7m  [0m [91m                                              ~[0m
+[96msrc/device/device.service.ts[0m:[93m31[0m:[93m1[0m - [91merror[0m[90m TS1005: [0m'}' expected.
+
+[7m31[0m 
+[7m  [0m [91m[0m
+
+    at createTSError (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:859:12)
+    at reportTSError (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:863:19)
+    at C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1379:34
+    at Object.compile (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1458:13)
+    at Module.m._compile (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1617:30)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1613:10)
+    at Object.require.extensions.<computed> [as .ts] (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1621:12)
+    at Module.load (node:internal/modules/cjs/loader:1275:32)
+    at Function.Module._load (node:internal/modules/cjs/loader:1096:12)
+    at Module.require (node:internal/modules/cjs/loader:1298:19)
+2025-05-19 08:33:06 error: uncaughtException: ⨯ Unable to compile TypeScript:
+[96msrc/device/device.service.ts[0m:[93m26[0m:[93m20[0m - [91merror[0m[90m TS1005: [0m')' expected.
+
+[7m26[0m   delete(deleteUser: any): Promise<any> {
+[7m  [0m [91m                   ~[0m
+[96msrc/device/device.service.ts[0m:[93m26[0m:[93m22[0m - [91merror[0m[90m TS1434: [0mUnexpected keyword or identifier.
+
+[7m26[0m   delete(deleteUser: any): Promise<any> {
+[7m  [0m [91m                     ~~~[0m
+[96msrc/device/device.service.ts[0m:[93m26[0m:[93m25[0m - [91merror[0m[90m TS1128: [0mDeclaration or statement expected.
+
+[7m26[0m   delete(deleteUser: any): Promise<any> {
+[7m  [0m [91m                        ~[0m
+[96msrc/device/device.service.ts[0m:[93m26[0m:[93m26[0m - [91merror[0m[90m TS1128: [0mDeclaration or statement expected.
+
+[7m26[0m   delete(deleteUser: any): Promise<any> {
+[7m  [0m [91m                         ~[0m
+[96msrc/device/device.service.ts[0m:[93m27[0m:[93m11[0m - [91merror[0m[90m TS1005: [0m':' expected.
+
+[7m27[0m     throw new Error("Method not implemented.");
+[7m  [0m [91m          ~~~[0m
+[96msrc/device/device.service.ts[0m:[93m27[0m:[93m47[0m - [91merror[0m[90m TS1005: [0m',' expected.
+
+[7m27[0m     throw new Error("Method not implemented.");
+[7m  [0m [91m                                              ~[0m
+[96msrc/device/device.service.ts[0m:[93m32[0m:[93m1[0m - [91merror[0m[90m TS1005: [0m'}' expected.
+
+[7m32[0m 
+[7m  [0m [91m[0m
+
+TSError: ⨯ Unable to compile TypeScript:
+[96msrc/device/device.service.ts[0m:[93m26[0m:[93m20[0m - [91merror[0m[90m TS1005: [0m')' expected.
+
+[7m26[0m   delete(deleteUser: any): Promise<any> {
+[7m  [0m [91m                   ~[0m
+[96msrc/device/device.service.ts[0m:[93m26[0m:[93m22[0m - [91merror[0m[90m TS1434: [0mUnexpected keyword or identifier.
+
+[7m26[0m   delete(deleteUser: any): Promise<any> {
+[7m  [0m [91m                     ~~~[0m
+[96msrc/device/device.service.ts[0m:[93m26[0m:[93m25[0m - [91merror[0m[90m TS1128: [0mDeclaration or statement expected.
+
+[7m26[0m   delete(deleteUser: any): Promise<any> {
+[7m  [0m [91m                        ~[0m
+[96msrc/device/device.service.ts[0m:[93m26[0m:[93m26[0m - [91merror[0m[90m TS1128: [0mDeclaration or statement expected.
+
+[7m26[0m   delete(deleteUser: any): Promise<any> {
+[7m  [0m [91m                         ~[0m
+[96msrc/device/device.service.ts[0m:[93m27[0m:[93m11[0m - [91merror[0m[90m TS1005: [0m':' expected.
+
+[7m27[0m     throw new Error("Method not implemented.");
+[7m  [0m [91m          ~~~[0m
+[96msrc/device/device.service.ts[0m:[93m27[0m:[93m47[0m - [91merror[0m[90m TS1005: [0m',' expected.
+
+[7m27[0m     throw new Error("Method not implemented.");
+[7m  [0m [91m                                              ~[0m
+[96msrc/device/device.service.ts[0m:[93m32[0m:[93m1[0m - [91merror[0m[90m TS1005: [0m'}' expected.
+
+[7m32[0m 
+[7m  [0m [91m[0m
+
+    at createTSError (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:859:12)
+    at reportTSError (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:863:19)
+    at C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1379:34
+    at Object.compile (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1458:13)
+    at Module.m._compile (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1617:30)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1613:10)
+    at Object.require.extensions.<computed> [as .ts] (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1621:12)
+    at Module.load (node:internal/modules/cjs/loader:1275:32)
+    at Function.Module._load (node:internal/modules/cjs/loader:1096:12)
+    at Module.require (node:internal/modules/cjs/loader:1298:19)
+2025-05-19 08:33:08 error: uncaughtException: ⨯ Unable to compile TypeScript:
+[96msrc/device/device.service.ts[0m:[93m26[0m:[93m20[0m - [91merror[0m[90m TS1005: [0m')' expected.
+
+[7m26[0m   delete(deleteUser: any): Promise<any> {
+[7m  [0m [91m                   ~[0m
+[96msrc/device/device.service.ts[0m:[93m26[0m:[93m22[0m - [91merror[0m[90m TS1434: [0mUnexpected keyword or identifier.
+
+[7m26[0m   delete(deleteUser: any): Promise<any> {
+[7m  [0m [91m                     ~~~[0m
+[96msrc/device/device.service.ts[0m:[93m26[0m:[93m25[0m - [91merror[0m[90m TS1128: [0mDeclaration or statement expected.
+
+[7m26[0m   delete(deleteUser: any): Promise<any> {
+[7m  [0m [91m                        ~[0m
+[96msrc/device/device.service.ts[0m:[93m26[0m:[93m26[0m - [91merror[0m[90m TS1128: [0mDeclaration or statement expected.
+
+[7m26[0m   delete(deleteUser: any): Promise<any> {
+[7m  [0m [91m                         ~[0m
+[96msrc/device/device.service.ts[0m:[93m27[0m:[93m11[0m - [91merror[0m[90m TS1005: [0m':' expected.
+
+[7m27[0m     throw new Error("Method not implemented.");
+[7m  [0m [91m          ~~~[0m
+[96msrc/device/device.service.ts[0m:[93m27[0m:[93m47[0m - [91merror[0m[90m TS1005: [0m',' expected.
+
+[7m27[0m     throw new Error("Method not implemented.");
+[7m  [0m [91m                                              ~[0m
+[96msrc/device/device.service.ts[0m:[93m32[0m:[93m1[0m - [91merror[0m[90m TS1005: [0m'}' expected.
+
+[7m32[0m 
+[7m  [0m [91m[0m
+
+TSError: ⨯ Unable to compile TypeScript:
+[96msrc/device/device.service.ts[0m:[93m26[0m:[93m20[0m - [91merror[0m[90m TS1005: [0m')' expected.
+
+[7m26[0m   delete(deleteUser: any): Promise<any> {
+[7m  [0m [91m                   ~[0m
+[96msrc/device/device.service.ts[0m:[93m26[0m:[93m22[0m - [91merror[0m[90m TS1434: [0mUnexpected keyword or identifier.
+
+[7m26[0m   delete(deleteUser: any): Promise<any> {
+[7m  [0m [91m                     ~~~[0m
+[96msrc/device/device.service.ts[0m:[93m26[0m:[93m25[0m - [91merror[0m[90m TS1128: [0mDeclaration or statement expected.
+
+[7m26[0m   delete(deleteUser: any): Promise<any> {
+[7m  [0m [91m                        ~[0m
+[96msrc/device/device.service.ts[0m:[93m26[0m:[93m26[0m - [91merror[0m[90m TS1128: [0mDeclaration or statement expected.
+
+[7m26[0m   delete(deleteUser: any): Promise<any> {
+[7m  [0m [91m                         ~[0m
+[96msrc/device/device.service.ts[0m:[93m27[0m:[93m11[0m - [91merror[0m[90m TS1005: [0m':' expected.
+
+[7m27[0m     throw new Error("Method not implemented.");
+[7m  [0m [91m          ~~~[0m
+[96msrc/device/device.service.ts[0m:[93m27[0m:[93m47[0m - [91merror[0m[90m TS1005: [0m',' expected.
+
+[7m27[0m     throw new Error("Method not implemented.");
+[7m  [0m [91m                                              ~[0m
+[96msrc/device/device.service.ts[0m:[93m32[0m:[93m1[0m - [91merror[0m[90m TS1005: [0m'}' expected.
+
+[7m32[0m 
+[7m  [0m [91m[0m
+
+    at createTSError (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:859:12)
+    at reportTSError (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:863:19)
+    at C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1379:34
+    at Object.compile (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1458:13)
+    at Module.m._compile (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1617:30)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1613:10)
+    at Object.require.extensions.<computed> [as .ts] (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1621:12)
+    at Module.load (node:internal/modules/cjs/loader:1275:32)
+    at Function.Module._load (node:internal/modules/cjs/loader:1096:12)
+    at Module.require (node:internal/modules/cjs/loader:1298:19)
+2025-05-19 08:33:12 error: uncaughtException: ⨯ Unable to compile TypeScript:
+[96msrc/device/device.service.ts[0m:[93m26[0m:[93m20[0m - [91merror[0m[90m TS1005: [0m')' expected.
+
+[7m26[0m   delete(deleteUser: any): Promise<any> {
+[7m  [0m [91m                   ~[0m
+[96msrc/device/device.service.ts[0m:[93m26[0m:[93m22[0m - [91merror[0m[90m TS1434: [0mUnexpected keyword or identifier.
+
+[7m26[0m   delete(deleteUser: any): Promise<any> {
+[7m  [0m [91m                     ~~~[0m
+[96msrc/device/device.service.ts[0m:[93m26[0m:[93m25[0m - [91merror[0m[90m TS1128: [0mDeclaration or statement expected.
+
+[7m26[0m   delete(deleteUser: any): Promise<any> {
+[7m  [0m [91m                        ~[0m
+[96msrc/device/device.service.ts[0m:[93m26[0m:[93m26[0m - [91merror[0m[90m TS1128: [0mDeclaration or statement expected.
+
+[7m26[0m   delete(deleteUser: any): Promise<any> {
+[7m  [0m [91m                         ~[0m
+[96msrc/device/device.service.ts[0m:[93m27[0m:[93m11[0m - [91merror[0m[90m TS1005: [0m':' expected.
+
+[7m27[0m     throw new Error("Method not implemented.");
+[7m  [0m [91m          ~~~[0m
+[96msrc/device/device.service.ts[0m:[93m27[0m:[93m47[0m - [91merror[0m[90m TS1005: [0m',' expected.
+
+[7m27[0m     throw new Error("Method not implemented.");
+[7m  [0m [91m                                              ~[0m
+[96msrc/device/device.service.ts[0m:[93m32[0m:[93m1[0m - [91merror[0m[90m TS1005: [0m'}' expected.
+
+[7m32[0m 
+[7m  [0m [91m[0m
+
+TSError: ⨯ Unable to compile TypeScript:
+[96msrc/device/device.service.ts[0m:[93m26[0m:[93m20[0m - [91merror[0m[90m TS1005: [0m')' expected.
+
+[7m26[0m   delete(deleteUser: any): Promise<any> {
+[7m  [0m [91m                   ~[0m
+[96msrc/device/device.service.ts[0m:[93m26[0m:[93m22[0m - [91merror[0m[90m TS1434: [0mUnexpected keyword or identifier.
+
+[7m26[0m   delete(deleteUser: any): Promise<any> {
+[7m  [0m [91m                     ~~~[0m
+[96msrc/device/device.service.ts[0m:[93m26[0m:[93m25[0m - [91merror[0m[90m TS1128: [0mDeclaration or statement expected.
+
+[7m26[0m   delete(deleteUser: any): Promise<any> {
+[7m  [0m [91m                        ~[0m
+[96msrc/device/device.service.ts[0m:[93m26[0m:[93m26[0m - [91merror[0m[90m TS1128: [0mDeclaration or statement expected.
+
+[7m26[0m   delete(deleteUser: any): Promise<any> {
+[7m  [0m [91m                         ~[0m
+[96msrc/device/device.service.ts[0m:[93m27[0m:[93m11[0m - [91merror[0m[90m TS1005: [0m':' expected.
+
+[7m27[0m     throw new Error("Method not implemented.");
+[7m  [0m [91m          ~~~[0m
+[96msrc/device/device.service.ts[0m:[93m27[0m:[93m47[0m - [91merror[0m[90m TS1005: [0m',' expected.
+
+[7m27[0m     throw new Error("Method not implemented.");
+[7m  [0m [91m                                              ~[0m
+[96msrc/device/device.service.ts[0m:[93m32[0m:[93m1[0m - [91merror[0m[90m TS1005: [0m'}' expected.
+
+[7m32[0m 
+[7m  [0m [91m[0m
+
+    at createTSError (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:859:12)
+    at reportTSError (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:863:19)
+    at C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1379:34
+    at Object.compile (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1458:13)
+    at Module.m._compile (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1617:30)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1613:10)
+    at Object.require.extensions.<computed> [as .ts] (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1621:12)
+    at Module.load (node:internal/modules/cjs/loader:1275:32)
+    at Function.Module._load (node:internal/modules/cjs/loader:1096:12)
+    at Module.require (node:internal/modules/cjs/loader:1298:19)
+2025-05-19 08:33:15 error: uncaughtException: ⨯ Unable to compile TypeScript:
+[96msrc/device/device.service.ts[0m:[93m26[0m:[93m20[0m - [91merror[0m[90m TS1005: [0m')' expected.
+
+[7m26[0m   delete(deleteUser: any): Promise<any> {
+[7m  [0m [91m                   ~[0m
+[96msrc/device/device.service.ts[0m:[93m26[0m:[93m22[0m - [91merror[0m[90m TS1434: [0mUnexpected keyword or identifier.
+
+[7m26[0m   delete(deleteUser: any): Promise<any> {
+[7m  [0m [91m                     ~~~[0m
+[96msrc/device/device.service.ts[0m:[93m26[0m:[93m25[0m - [91merror[0m[90m TS1128: [0mDeclaration or statement expected.
+
+[7m26[0m   delete(deleteUser: any): Promise<any> {
+[7m  [0m [91m                        ~[0m
+[96msrc/device/device.service.ts[0m:[93m26[0m:[93m26[0m - [91merror[0m[90m TS1128: [0mDeclaration or statement expected.
+
+[7m26[0m   delete(deleteUser: any): Promise<any> {
+[7m  [0m [91m                         ~[0m
+[96msrc/device/device.service.ts[0m:[93m27[0m:[93m11[0m - [91merror[0m[90m TS1005: [0m':' expected.
+
+[7m27[0m     throw new Error("Method not implemented.");
+[7m  [0m [91m          ~~~[0m
+[96msrc/device/device.service.ts[0m:[93m27[0m:[93m47[0m - [91merror[0m[90m TS1005: [0m',' expected.
+
+[7m27[0m     throw new Error("Method not implemented.");
+[7m  [0m [91m                                              ~[0m
+[96msrc/device/device.service.ts[0m:[93m32[0m:[93m1[0m - [91merror[0m[90m TS1005: [0m'}' expected.
+
+[7m32[0m 
+[7m  [0m [91m[0m
+
+TSError: ⨯ Unable to compile TypeScript:
+[96msrc/device/device.service.ts[0m:[93m26[0m:[93m20[0m - [91merror[0m[90m TS1005: [0m')' expected.
+
+[7m26[0m   delete(deleteUser: any): Promise<any> {
+[7m  [0m [91m                   ~[0m
+[96msrc/device/device.service.ts[0m:[93m26[0m:[93m22[0m - [91merror[0m[90m TS1434: [0mUnexpected keyword or identifier.
+
+[7m26[0m   delete(deleteUser: any): Promise<any> {
+[7m  [0m [91m                     ~~~[0m
+[96msrc/device/device.service.ts[0m:[93m26[0m:[93m25[0m - [91merror[0m[90m TS1128: [0mDeclaration or statement expected.
+
+[7m26[0m   delete(deleteUser: any): Promise<any> {
+[7m  [0m [91m                        ~[0m
+[96msrc/device/device.service.ts[0m:[93m26[0m:[93m26[0m - [91merror[0m[90m TS1128: [0mDeclaration or statement expected.
+
+[7m26[0m   delete(deleteUser: any): Promise<any> {
+[7m  [0m [91m                         ~[0m
+[96msrc/device/device.service.ts[0m:[93m27[0m:[93m11[0m - [91merror[0m[90m TS1005: [0m':' expected.
+
+[7m27[0m     throw new Error("Method not implemented.");
+[7m  [0m [91m          ~~~[0m
+[96msrc/device/device.service.ts[0m:[93m27[0m:[93m47[0m - [91merror[0m[90m TS1005: [0m',' expected.
+
+[7m27[0m     throw new Error("Method not implemented.");
+[7m  [0m [91m                                              ~[0m
+[96msrc/device/device.service.ts[0m:[93m32[0m:[93m1[0m - [91merror[0m[90m TS1005: [0m'}' expected.
+
+[7m32[0m 
+[7m  [0m [91m[0m
+
+    at createTSError (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:859:12)
+    at reportTSError (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:863:19)
+    at C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1379:34
+    at Object.compile (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1458:13)
+    at Module.m._compile (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1617:30)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1613:10)
+    at Object.require.extensions.<computed> [as .ts] (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1621:12)
+    at Module.load (node:internal/modules/cjs/loader:1275:32)
+    at Function.Module._load (node:internal/modules/cjs/loader:1096:12)
+    at Module.require (node:internal/modules/cjs/loader:1298:19)
+2025-05-19 08:33:17 error: uncaughtException: ⨯ Unable to compile TypeScript:
+[96msrc/device/device.service.ts[0m:[93m26[0m:[93m20[0m - [91merror[0m[90m TS1005: [0m')' expected.
+
+[7m26[0m   delete(deleteUser: any): Promise<any> {
+[7m  [0m [91m                   ~[0m
+[96msrc/device/device.service.ts[0m:[93m26[0m:[93m22[0m - [91merror[0m[90m TS1434: [0mUnexpected keyword or identifier.
+
+[7m26[0m   delete(deleteUser: any): Promise<any> {
+[7m  [0m [91m                     ~~~[0m
+[96msrc/device/device.service.ts[0m:[93m26[0m:[93m25[0m - [91merror[0m[90m TS1128: [0mDeclaration or statement expected.
+
+[7m26[0m   delete(deleteUser: any): Promise<any> {
+[7m  [0m [91m                        ~[0m
+[96msrc/device/device.service.ts[0m:[93m26[0m:[93m26[0m - [91merror[0m[90m TS1128: [0mDeclaration or statement expected.
+
+[7m26[0m   delete(deleteUser: any): Promise<any> {
+[7m  [0m [91m                         ~[0m
+[96msrc/device/device.service.ts[0m:[93m27[0m:[93m11[0m - [91merror[0m[90m TS1005: [0m':' expected.
+
+[7m27[0m     throw new Error("Method not implemented.");
+[7m  [0m [91m          ~~~[0m
+[96msrc/device/device.service.ts[0m:[93m27[0m:[93m47[0m - [91merror[0m[90m TS1005: [0m',' expected.
+
+[7m27[0m     throw new Error("Method not implemented.");
+[7m  [0m [91m                                              ~[0m
+[96msrc/device/device.service.ts[0m:[93m32[0m:[93m1[0m - [91merror[0m[90m TS1005: [0m'}' expected.
+
+[7m32[0m 
+[7m  [0m [91m[0m
+
+TSError: ⨯ Unable to compile TypeScript:
+[96msrc/device/device.service.ts[0m:[93m26[0m:[93m20[0m - [91merror[0m[90m TS1005: [0m')' expected.
+
+[7m26[0m   delete(deleteUser: any): Promise<any> {
+[7m  [0m [91m                   ~[0m
+[96msrc/device/device.service.ts[0m:[93m26[0m:[93m22[0m - [91merror[0m[90m TS1434: [0mUnexpected keyword or identifier.
+
+[7m26[0m   delete(deleteUser: any): Promise<any> {
+[7m  [0m [91m                     ~~~[0m
+[96msrc/device/device.service.ts[0m:[93m26[0m:[93m25[0m - [91merror[0m[90m TS1128: [0mDeclaration or statement expected.
+
+[7m26[0m   delete(deleteUser: any): Promise<any> {
+[7m  [0m [91m                        ~[0m
+[96msrc/device/device.service.ts[0m:[93m26[0m:[93m26[0m - [91merror[0m[90m TS1128: [0mDeclaration or statement expected.
+
+[7m26[0m   delete(deleteUser: any): Promise<any> {
+[7m  [0m [91m                         ~[0m
+[96msrc/device/device.service.ts[0m:[93m27[0m:[93m11[0m - [91merror[0m[90m TS1005: [0m':' expected.
+
+[7m27[0m     throw new Error("Method not implemented.");
+[7m  [0m [91m          ~~~[0m
+[96msrc/device/device.service.ts[0m:[93m27[0m:[93m47[0m - [91merror[0m[90m TS1005: [0m',' expected.
+
+[7m27[0m     throw new Error("Method not implemented.");
+[7m  [0m [91m                                              ~[0m
+[96msrc/device/device.service.ts[0m:[93m32[0m:[93m1[0m - [91merror[0m[90m TS1005: [0m'}' expected.
+
+[7m32[0m 
+[7m  [0m [91m[0m
+
+    at createTSError (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:859:12)
+    at reportTSError (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:863:19)
+    at C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1379:34
+    at Object.compile (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1458:13)
+    at Module.m._compile (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1617:30)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1613:10)
+    at Object.require.extensions.<computed> [as .ts] (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1621:12)
+    at Module.load (node:internal/modules/cjs/loader:1275:32)
+    at Function.Module._load (node:internal/modules/cjs/loader:1096:12)
+    at Module.require (node:internal/modules/cjs/loader:1298:19)
+2025-05-19 08:33:23 error: uncaughtException: ⨯ Unable to compile TypeScript:
+[96msrc/device/device.service.ts[0m:[93m27[0m:[93m20[0m - [91merror[0m[90m TS1005: [0m')' expected.
+
+[7m27[0m   delete(deleteUser: any): Promise<any> {
+[7m  [0m [91m                   ~[0m
+[96msrc/device/device.service.ts[0m:[93m27[0m:[93m22[0m - [91merror[0m[90m TS1434: [0mUnexpected keyword or identifier.
+
+[7m27[0m   delete(deleteUser: any): Promise<any> {
+[7m  [0m [91m                     ~~~[0m
+[96msrc/device/device.service.ts[0m:[93m27[0m:[93m25[0m - [91merror[0m[90m TS1128: [0mDeclaration or statement expected.
+
+[7m27[0m   delete(deleteUser: any): Promise<any> {
+[7m  [0m [91m                        ~[0m
+[96msrc/device/device.service.ts[0m:[93m27[0m:[93m26[0m - [91merror[0m[90m TS1128: [0mDeclaration or statement expected.
+
+[7m27[0m   delete(deleteUser: any): Promise<any> {
+[7m  [0m [91m                         ~[0m
+[96msrc/device/device.service.ts[0m:[93m28[0m:[93m11[0m - [91merror[0m[90m TS1005: [0m':' expected.
+
+[7m28[0m     throw new Error("Method not implemented.");
+[7m  [0m [91m          ~~~[0m
+[96msrc/device/device.service.ts[0m:[93m28[0m:[93m47[0m - [91merror[0m[90m TS1005: [0m',' expected.
+
+[7m28[0m     throw new Error("Method not implemented.");
+[7m  [0m [91m                                              ~[0m
+[96msrc/device/device.service.ts[0m:[93m33[0m:[93m1[0m - [91merror[0m[90m TS1005: [0m'}' expected.
+
+[7m33[0m 
+[7m  [0m [91m[0m
+
+TSError: ⨯ Unable to compile TypeScript:
+[96msrc/device/device.service.ts[0m:[93m27[0m:[93m20[0m - [91merror[0m[90m TS1005: [0m')' expected.
+
+[7m27[0m   delete(deleteUser: any): Promise<any> {
+[7m  [0m [91m                   ~[0m
+[96msrc/device/device.service.ts[0m:[93m27[0m:[93m22[0m - [91merror[0m[90m TS1434: [0mUnexpected keyword or identifier.
+
+[7m27[0m   delete(deleteUser: any): Promise<any> {
+[7m  [0m [91m                     ~~~[0m
+[96msrc/device/device.service.ts[0m:[93m27[0m:[93m25[0m - [91merror[0m[90m TS1128: [0mDeclaration or statement expected.
+
+[7m27[0m   delete(deleteUser: any): Promise<any> {
+[7m  [0m [91m                        ~[0m
+[96msrc/device/device.service.ts[0m:[93m27[0m:[93m26[0m - [91merror[0m[90m TS1128: [0mDeclaration or statement expected.
+
+[7m27[0m   delete(deleteUser: any): Promise<any> {
+[7m  [0m [91m                         ~[0m
+[96msrc/device/device.service.ts[0m:[93m28[0m:[93m11[0m - [91merror[0m[90m TS1005: [0m':' expected.
+
+[7m28[0m     throw new Error("Method not implemented.");
+[7m  [0m [91m          ~~~[0m
+[96msrc/device/device.service.ts[0m:[93m28[0m:[93m47[0m - [91merror[0m[90m TS1005: [0m',' expected.
+
+[7m28[0m     throw new Error("Method not implemented.");
+[7m  [0m [91m                                              ~[0m
+[96msrc/device/device.service.ts[0m:[93m33[0m:[93m1[0m - [91merror[0m[90m TS1005: [0m'}' expected.
+
+[7m33[0m 
+[7m  [0m [91m[0m
+
+    at createTSError (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:859:12)
+    at reportTSError (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:863:19)
+    at C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1379:34
+    at Object.compile (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1458:13)
+    at Module.m._compile (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1617:30)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1613:10)
+    at Object.require.extensions.<computed> [as .ts] (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1621:12)
+    at Module.load (node:internal/modules/cjs/loader:1275:32)
+    at Function.Module._load (node:internal/modules/cjs/loader:1096:12)
+    at Module.require (node:internal/modules/cjs/loader:1298:19)
+2025-05-19 08:33:25 error: uncaughtException: await is only valid in async functions and the top level bodies of modules
+C:\backend-iot\backend-iot\src\device\device.service.ts:19
+        const findDevice = await device_schema_1.DeviceModel.findById(deviceData._id);
+                           ^^^^^
+
+SyntaxError: await is only valid in async functions and the top level bodies of modules
+    at wrapSafe (node:internal/modules/cjs/loader:1472:18)
+    at Module._compile (node:internal/modules/cjs/loader:1501:20)
+    at Module.m._compile (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1618:23)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1613:10)
+    at Object.require.extensions.<computed> [as .ts] (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1621:12)
+    at Module.load (node:internal/modules/cjs/loader:1275:32)
+    at Function.Module._load (node:internal/modules/cjs/loader:1096:12)
+    at Module.require (node:internal/modules/cjs/loader:1298:19)
+    at require (node:internal/modules/helpers:182:18)
+    at Object.<anonymous> (C:\backend-iot\backend-iot\src\device\device.controller.ts:5:1)
+2025-05-19 08:33:32 error: uncaughtException: await is only valid in async functions and the top level bodies of modules
+C:\backend-iot\backend-iot\src\device\device.service.ts:19
+        const findDevice = await device_schema_1.DeviceModel.findById(deviceData._id);
+                           ^^^^^
+
+SyntaxError: await is only valid in async functions and the top level bodies of modules
+    at wrapSafe (node:internal/modules/cjs/loader:1472:18)
+    at Module._compile (node:internal/modules/cjs/loader:1501:20)
+    at Module.m._compile (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1618:23)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1613:10)
+    at Object.require.extensions.<computed> [as .ts] (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1621:12)
+    at Module.load (node:internal/modules/cjs/loader:1275:32)
+    at Function.Module._load (node:internal/modules/cjs/loader:1096:12)
+    at Module.require (node:internal/modules/cjs/loader:1298:19)
+    at require (node:internal/modules/helpers:182:18)
+    at Object.<anonymous> (C:\backend-iot\backend-iot\src\device\device.controller.ts:5:1)
+2025-05-19 08:33:42 error: uncaughtException: ⨯ Unable to compile TypeScript:
+[96msrc/device/device.service.ts[0m:[93m21[0m:[93m10[0m - [91merror[0m[90m TS1434: [0mUnexpected keyword or identifier.
+
+[7m21[0m   public update as(deviceData: UpdateDeviceDto): Promise<Device> {
+[7m  [0m [91m         ~~~~~~[0m
+
+TSError: ⨯ Unable to compile TypeScript:
+[96msrc/device/device.service.ts[0m:[93m21[0m:[93m10[0m - [91merror[0m[90m TS1434: [0mUnexpected keyword or identifier.
+
+[7m21[0m   public update as(deviceData: UpdateDeviceDto): Promise<Device> {
+[7m  [0m [91m         ~~~~~~[0m
+
+    at createTSError (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:859:12)
+    at reportTSError (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:863:19)
+    at C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1379:34
+    at Object.compile (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1458:13)
+    at Module.m._compile (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1617:30)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1613:10)
+    at Object.require.extensions.<computed> [as .ts] (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1621:12)
+    at Module.load (node:internal/modules/cjs/loader:1275:32)
+    at Function.Module._load (node:internal/modules/cjs/loader:1096:12)
+    at Module.require (node:internal/modules/cjs/loader:1298:19)
+2025-05-19 08:33:45 error: uncaughtException: ⨯ Unable to compile TypeScript:
+[96msrc/device/device.service.ts[0m:[93m21[0m:[93m10[0m - [91merror[0m[90m TS1434: [0mUnexpected keyword or identifier.
+
+[7m21[0m   public update async(deviceData: UpdateDeviceDto): Promise<Device> {
+[7m  [0m [91m         ~~~~~~[0m
+
+TSError: ⨯ Unable to compile TypeScript:
+[96msrc/device/device.service.ts[0m:[93m21[0m:[93m10[0m - [91merror[0m[90m TS1434: [0mUnexpected keyword or identifier.
+
+[7m21[0m   public update async(deviceData: UpdateDeviceDto): Promise<Device> {
+[7m  [0m [91m         ~~~~~~[0m
+
+    at createTSError (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:859:12)
+    at reportTSError (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:863:19)
+    at C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1379:34
+    at Object.compile (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1458:13)
+    at Module.m._compile (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1617:30)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1613:10)
+    at Object.require.extensions.<computed> [as .ts] (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1621:12)
+    at Module.load (node:internal/modules/cjs/loader:1275:32)
+    at Function.Module._load (node:internal/modules/cjs/loader:1096:12)
+    at Module.require (node:internal/modules/cjs/loader:1298:19)
+2025-05-19 08:33:49 error: uncaughtException: await is only valid in async functions and the top level bodies of modules
+C:\backend-iot\backend-iot\src\device\device.service.ts:19
+        const findDevice = await device_schema_1.DeviceModel.findById(deviceData._id);
+                           ^^^^^
+
+SyntaxError: await is only valid in async functions and the top level bodies of modules
+    at wrapSafe (node:internal/modules/cjs/loader:1472:18)
+    at Module._compile (node:internal/modules/cjs/loader:1501:20)
+    at Module.m._compile (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1618:23)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1613:10)
+    at Object.require.extensions.<computed> [as .ts] (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1621:12)
+    at Module.load (node:internal/modules/cjs/loader:1275:32)
+    at Function.Module._load (node:internal/modules/cjs/loader:1096:12)
+    at Module.require (node:internal/modules/cjs/loader:1298:19)
+    at require (node:internal/modules/helpers:182:18)
+    at Object.<anonymous> (C:\backend-iot\backend-iot\src\device\device.controller.ts:5:1)
+2025-05-19 08:35:27 error: uncaughtException: ⨯ Unable to compile TypeScript:
+[96msrc/device/device.service.ts[0m:[93m28[0m:[93m3[0m - [91merror[0m[90m TS1003: [0mIdentifier expected.
+
+[7m28[0m   }
+[7m  [0m [91m  ~[0m
+
+TSError: ⨯ Unable to compile TypeScript:
+[96msrc/device/device.service.ts[0m:[93m28[0m:[93m3[0m - [91merror[0m[90m TS1003: [0mIdentifier expected.
+
+[7m28[0m   }
+[7m  [0m [91m  ~[0m
+
+    at createTSError (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:859:12)
+    at reportTSError (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:863:19)
+    at C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1379:34
+    at Object.compile (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1458:13)
+    at Module.m._compile (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1617:30)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1613:10)
+    at Object.require.extensions.<computed> [as .ts] (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1621:12)
+    at Module.load (node:internal/modules/cjs/loader:1275:32)
+    at Function.Module._load (node:internal/modules/cjs/loader:1096:12)
+    at Module.require (node:internal/modules/cjs/loader:1298:19)
+2025-05-19 08:35:42 error: uncaughtException: ⨯ Unable to compile TypeScript:
+[96msrc/device/device.service.ts[0m:[93m30[0m:[93m3[0m - [91merror[0m[90m TS1109: [0mExpression expected.
+
+[7m30[0m   }
+[7m  [0m [91m  ~[0m
+
+TSError: ⨯ Unable to compile TypeScript:
+[96msrc/device/device.service.ts[0m:[93m30[0m:[93m3[0m - [91merror[0m[90m TS1109: [0mExpression expected.
+
+[7m30[0m   }
+[7m  [0m [91m  ~[0m
+
+    at createTSError (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:859:12)
+    at reportTSError (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:863:19)
+    at C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1379:34
+    at Object.compile (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1458:13)
+    at Module.m._compile (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1617:30)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1613:10)
+    at Object.require.extensions.<computed> [as .ts] (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1621:12)
+    at Module.load (node:internal/modules/cjs/loader:1275:32)
+    at Function.Module._load (node:internal/modules/cjs/loader:1096:12)
+    at Module.require (node:internal/modules/cjs/loader:1298:19)
+2025-05-19 08:38:00 error: uncaughtException: ⨯ Unable to compile TypeScript:
+[96msrc/device/device.service.ts[0m:[93m34[0m:[93m17[0m - [91merror[0m[90m TS1390: [0m'delete' is not allowed as a parameter name.
+
+[7m34[0m   public delete(delete: DeleteDeviceDto): Promise<Device> {
+[7m  [0m [91m                ~~~~~~[0m
+[96msrc/device/device.service.ts[0m:[93m34[0m:[93m40[0m - [91merror[0m[90m TS1442: [0mExpected '=' for property initializer.
+
+[7m34[0m   public delete(delete: DeleteDeviceDto): Promise<Device> {
+[7m  [0m [91m                                       ~[0m
+[96msrc/device/device.service.ts[0m:[93m34[0m:[93m41[0m - [91merror[0m[90m TS1068: [0mUnexpected token. A constructor, method, accessor, or property was expected.
+
+[7m34[0m   public delete(delete: DeleteDeviceDto): Promise<Device> {
+[7m  [0m [91m                                        ~[0m
+[96msrc/device/device.service.ts[0m:[93m34[0m:[93m59[0m - [91merror[0m[90m TS1005: [0m'(' expected.
+
+[7m34[0m   public delete(delete: DeleteDeviceDto): Promise<Device> {
+[7m  [0m [91m                                                          ~[0m
+
+TSError: ⨯ Unable to compile TypeScript:
+[96msrc/device/device.service.ts[0m:[93m34[0m:[93m17[0m - [91merror[0m[90m TS1390: [0m'delete' is not allowed as a parameter name.
+
+[7m34[0m   public delete(delete: DeleteDeviceDto): Promise<Device> {
+[7m  [0m [91m                ~~~~~~[0m
+[96msrc/device/device.service.ts[0m:[93m34[0m:[93m40[0m - [91merror[0m[90m TS1442: [0mExpected '=' for property initializer.
+
+[7m34[0m   public delete(delete: DeleteDeviceDto): Promise<Device> {
+[7m  [0m [91m                                       ~[0m
+[96msrc/device/device.service.ts[0m:[93m34[0m:[93m41[0m - [91merror[0m[90m TS1068: [0mUnexpected token. A constructor, method, accessor, or property was expected.
+
+[7m34[0m   public delete(delete: DeleteDeviceDto): Promise<Device> {
+[7m  [0m [91m                                        ~[0m
+[96msrc/device/device.service.ts[0m:[93m34[0m:[93m59[0m - [91merror[0m[90m TS1005: [0m'(' expected.
+
+[7m34[0m   public delete(delete: DeleteDeviceDto): Promise<Device> {
+[7m  [0m [91m                                                          ~[0m
+
+    at createTSError (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:859:12)
+    at reportTSError (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:863:19)
+    at C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1379:34
+    at Object.compile (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1458:13)
+    at Module.m._compile (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1617:30)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1613:10)
+    at Object.require.extensions.<computed> [as .ts] (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1621:12)
+    at Module.load (node:internal/modules/cjs/loader:1275:32)
+    at Function.Module._load (node:internal/modules/cjs/loader:1096:12)
+    at Module.require (node:internal/modules/cjs/loader:1298:19)
+2025-05-19 08:38:32 error: uncaughtException: await is only valid in async functions and the top level bodies of modules
+C:\backend-iot\backend-iot\src\device\device.service.ts:30
+        const findDevice = await device_schema_1.DeviceModel.findById(deviceData._id);
+                           ^^^^^
+
+SyntaxError: await is only valid in async functions and the top level bodies of modules
+    at wrapSafe (node:internal/modules/cjs/loader:1472:18)
+    at Module._compile (node:internal/modules/cjs/loader:1501:20)
+    at Module.m._compile (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1618:23)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1613:10)
+    at Object.require.extensions.<computed> [as .ts] (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1621:12)
+    at Module.load (node:internal/modules/cjs/loader:1275:32)
+    at Function.Module._load (node:internal/modules/cjs/loader:1096:12)
+    at Module.require (node:internal/modules/cjs/loader:1298:19)
+    at require (node:internal/modules/helpers:182:18)
+    at Object.<anonymous> (C:\backend-iot\backend-iot\src\device\device.controller.ts:5:1)
+2025-05-19 08:38:39 error: uncaughtException: await is only valid in async functions and the top level bodies of modules
+C:\backend-iot\backend-iot\src\device\device.service.ts:30
+        const findDevice = await device_schema_1.DeviceModel.findById(de._id);
+                           ^^^^^
+
+SyntaxError: await is only valid in async functions and the top level bodies of modules
+    at wrapSafe (node:internal/modules/cjs/loader:1472:18)
+    at Module._compile (node:internal/modules/cjs/loader:1501:20)
+    at Module.m._compile (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1618:23)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1613:10)
+    at Object.require.extensions.<computed> [as .ts] (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1621:12)
+    at Module.load (node:internal/modules/cjs/loader:1275:32)
+    at Function.Module._load (node:internal/modules/cjs/loader:1096:12)
+    at Module.require (node:internal/modules/cjs/loader:1298:19)
+    at require (node:internal/modules/helpers:182:18)
+    at Object.<anonymous> (C:\backend-iot\backend-iot\src\device\device.controller.ts:5:1)
+2025-05-19 08:38:43 error: uncaughtException: await is only valid in async functions and the top level bodies of modules
+C:\backend-iot\backend-iot\src\device\device.service.ts:30
+        const findDevice = await device_schema_1.DeviceModel.findById(deleteDevice._id);
+                           ^^^^^
+
+SyntaxError: await is only valid in async functions and the top level bodies of modules
+    at wrapSafe (node:internal/modules/cjs/loader:1472:18)
+    at Module._compile (node:internal/modules/cjs/loader:1501:20)
+    at Module.m._compile (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1618:23)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1613:10)
+    at Object.require.extensions.<computed> [as .ts] (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1621:12)
+    at Module.load (node:internal/modules/cjs/loader:1275:32)
+    at Function.Module._load (node:internal/modules/cjs/loader:1096:12)
+    at Module.require (node:internal/modules/cjs/loader:1298:19)
+    at require (node:internal/modules/helpers:182:18)
+    at Object.<anonymous> (C:\backend-iot\backend-iot\src\device\device.controller.ts:5:1)
+2025-05-19 08:38:52 error: uncaughtException: await is only valid in async functions and the top level bodies of modules
+C:\backend-iot\backend-iot\src\device\device.service.ts:30
+        const findDevice = await device_schema_1.DeviceModel.findById(deleteDevice._id);
+                           ^^^^^
+
+SyntaxError: await is only valid in async functions and the top level bodies of modules
+    at wrapSafe (node:internal/modules/cjs/loader:1472:18)
+    at Module._compile (node:internal/modules/cjs/loader:1501:20)
+    at Module.m._compile (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1618:23)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1613:10)
+    at Object.require.extensions.<computed> [as .ts] (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1621:12)
+    at Module.load (node:internal/modules/cjs/loader:1275:32)
+    at Function.Module._load (node:internal/modules/cjs/loader:1096:12)
+    at Module.require (node:internal/modules/cjs/loader:1298:19)
+    at require (node:internal/modules/helpers:182:18)
+    at Object.<anonymous> (C:\backend-iot\backend-iot\src\device\device.controller.ts:5:1)
+2025-05-19 08:38:53 error: uncaughtException: await is only valid in async functions and the top level bodies of modules
+C:\backend-iot\backend-iot\src\device\device.service.ts:30
+        const findDevice = await device_schema_1.DeviceModel.findById(deleteDevice._id);
+                           ^^^^^
+
+SyntaxError: await is only valid in async functions and the top level bodies of modules
+    at wrapSafe (node:internal/modules/cjs/loader:1472:18)
+    at Module._compile (node:internal/modules/cjs/loader:1501:20)
+    at Module.m._compile (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1618:23)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1613:10)
+    at Object.require.extensions.<computed> [as .ts] (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1621:12)
+    at Module.load (node:internal/modules/cjs/loader:1275:32)
+    at Function.Module._load (node:internal/modules/cjs/loader:1096:12)
+    at Module.require (node:internal/modules/cjs/loader:1298:19)
+    at require (node:internal/modules/helpers:182:18)
+    at Object.<anonymous> (C:\backend-iot\backend-iot\src\device\device.controller.ts:5:1)
+2025-05-19 08:38:57 error: uncaughtException: await is only valid in async functions and the top level bodies of modules
+C:\backend-iot\backend-iot\src\device\device.service.ts:30
+        const findDevice = await device_schema_1.DeviceModel.findById(deleteDevice._id);
+                           ^^^^^
+
+SyntaxError: await is only valid in async functions and the top level bodies of modules
+    at wrapSafe (node:internal/modules/cjs/loader:1472:18)
+    at Module._compile (node:internal/modules/cjs/loader:1501:20)
+    at Module.m._compile (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1618:23)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1613:10)
+    at Object.require.extensions.<computed> [as .ts] (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1621:12)
+    at Module.load (node:internal/modules/cjs/loader:1275:32)
+    at Function.Module._load (node:internal/modules/cjs/loader:1096:12)
+    at Module.require (node:internal/modules/cjs/loader:1298:19)
+    at require (node:internal/modules/helpers:182:18)
+    at Object.<anonymous> (C:\backend-iot\backend-iot\src\device\device.controller.ts:5:1)
+2025-05-19 08:38:59 error: uncaughtException: await is only valid in async functions and the top level bodies of modules
+C:\backend-iot\backend-iot\src\device\device.service.ts:30
+        const findDevice = await device_schema_1.DeviceModel.findById(deleteDevice._id);
+                           ^^^^^
+
+SyntaxError: await is only valid in async functions and the top level bodies of modules
+    at wrapSafe (node:internal/modules/cjs/loader:1472:18)
+    at Module._compile (node:internal/modules/cjs/loader:1501:20)
+    at Module.m._compile (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1618:23)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1613:10)
+    at Object.require.extensions.<computed> [as .ts] (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1621:12)
+    at Module.load (node:internal/modules/cjs/loader:1275:32)
+    at Function.Module._load (node:internal/modules/cjs/loader:1096:12)
+    at Module.require (node:internal/modules/cjs/loader:1298:19)
+    at require (node:internal/modules/helpers:182:18)
+    at Object.<anonymous> (C:\backend-iot\backend-iot\src\device\device.controller.ts:5:1)
+2025-05-19 08:39:25 error: uncaughtException: await is only valid in async functions and the top level bodies of modules
+C:\backend-iot\backend-iot\src\device\device.service.ts:30
+        const findDevice = await device_schema_1.DeviceModel.findById(deleteDevice._id);
+                           ^^^^^
+
+SyntaxError: await is only valid in async functions and the top level bodies of modules
+    at wrapSafe (node:internal/modules/cjs/loader:1472:18)
+    at Module._compile (node:internal/modules/cjs/loader:1501:20)
+    at Module.m._compile (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1618:23)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1613:10)
+    at Object.require.extensions.<computed> [as .ts] (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1621:12)
+    at Module.load (node:internal/modules/cjs/loader:1275:32)
+    at Function.Module._load (node:internal/modules/cjs/loader:1096:12)
+    at Module.require (node:internal/modules/cjs/loader:1298:19)
+    at require (node:internal/modules/helpers:182:18)
+    at Object.<anonymous> (C:\backend-iot\backend-iot\src\device\device.controller.ts:5:1)
+2025-05-19 08:41:48 error: [DELETE] /api/v1/device >> StatusCode:: 404, Message:: Device not found
+2025-05-19 08:42:57 error: [PUT] /api/v1/device >> StatusCode:: 404, Message:: Device not found

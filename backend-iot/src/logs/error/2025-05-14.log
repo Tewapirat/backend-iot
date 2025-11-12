@@ -1,0 +1,81 @@
+2025-05-14 08:55:03 error: uncaughtException: ⨯ Unable to compile TypeScript:
+[96msrc/user/user.route.ts[0m:[93m24[0m:[93m72[0m - [91merror[0m[90m TS1005: [0m',' expected.
+
+[7m24[0m     this.router.put(`${this.path}`, ValidationMiddleware(CreateUserDto)this.controller.update);
+[7m  [0m [91m                                                                       ~~~~[0m
+
+TSError: ⨯ Unable to compile TypeScript:
+[96msrc/user/user.route.ts[0m:[93m24[0m:[93m72[0m - [91merror[0m[90m TS1005: [0m',' expected.
+
+[7m24[0m     this.router.put(`${this.path}`, ValidationMiddleware(CreateUserDto)this.controller.update);
+[7m  [0m [91m                                                                       ~~~~[0m
+
+    at createTSError (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:859:12)
+    at reportTSError (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:863:19)
+    at C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1379:34
+    at Object.compile (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1458:13)
+    at Module.m._compile (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1617:30)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1613:10)
+    at Object.require.extensions.<computed> [as .ts] (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1621:12)
+    at Module.load (node:internal/modules/cjs/loader:1275:32)
+    at Function.Module._load (node:internal/modules/cjs/loader:1096:12)
+    at Module.require (node:internal/modules/cjs/loader:1298:19)
+2025-05-14 08:55:11 error: uncaughtException: UpUserDto is not defined
+ReferenceError: UpUserDto is not defined
+    at UserRoute.initializeRoutes (C:\backend-iot\backend-iot\src\user\user.route.ts:24:58)
+    at new UserRoute (C:\backend-iot\backend-iot\src\user\user.route.ts:17:10)
+    at Object.<anonymous> (C:\backend-iot\backend-iot\src\server.ts:10:3)
+    at Module._compile (node:internal/modules/cjs/loader:1529:14)
+    at Module.m._compile (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1618:23)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1613:10)
+    at Object.require.extensions.<computed> [as .ts] (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1621:12)
+    at Module.load (node:internal/modules/cjs/loader:1275:32)
+    at Function.Module._load (node:internal/modules/cjs/loader:1096:12)
+    at Function.executeUserEntryPoint [as runMain] (node:internal/modules/run_main:164:12)
+2025-05-14 08:55:12 error: uncaughtException: UpdateUserDtoUserDto is not defined
+ReferenceError: UpdateUserDtoUserDto is not defined
+    at UserRoute.initializeRoutes (C:\backend-iot\backend-iot\src\user\user.route.ts:25:58)
+    at new UserRoute (C:\backend-iot\backend-iot\src\user\user.route.ts:18:10)
+    at Object.<anonymous> (C:\backend-iot\backend-iot\src\server.ts:10:3)
+    at Module._compile (node:internal/modules/cjs/loader:1529:14)
+    at Module.m._compile (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1618:23)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1613:10)
+    at Object.require.extensions.<computed> [as .ts] (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1621:12)
+    at Module.load (node:internal/modules/cjs/loader:1275:32)
+    at Function.Module._load (node:internal/modules/cjs/loader:1096:12)
+    at Function.executeUserEntryPoint [as runMain] (node:internal/modules/run_main:164:12)
+2025-05-14 08:55:24 error: uncaughtException: ⨯ Unable to compile TypeScript:
+[96msrc/user/user.route.ts[0m:[93m26[0m:[93m39[0m - [91merror[0m[90m TS1135: [0mArgument expression expected.
+
+[7m26[0m     this.router.delete(`${this.path}`,, ValidationMiddleware(UpdateUserDto), this.controller.delete);
+[7m  [0m [91m                                      ~[0m
+
+TSError: ⨯ Unable to compile TypeScript:
+[96msrc/user/user.route.ts[0m:[93m26[0m:[93m39[0m - [91merror[0m[90m TS1135: [0mArgument expression expected.
+
+[7m26[0m     this.router.delete(`${this.path}`,, ValidationMiddleware(UpdateUserDto), this.controller.delete);
+[7m  [0m [91m                                      ~[0m
+
+    at createTSError (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:859:12)
+    at reportTSError (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:863:19)
+    at C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1379:34
+    at Object.compile (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1458:13)
+    at Module.m._compile (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1617:30)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1613:10)
+    at Object.require.extensions.<computed> [as .ts] (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1621:12)
+    at Module.load (node:internal/modules/cjs/loader:1275:32)
+    at Function.Module._load (node:internal/modules/cjs/loader:1096:12)
+    at Module.require (node:internal/modules/cjs/loader:1298:19)
+2025-05-14 08:55:34 error: uncaughtException: DeleteUserDtoUserDto is not defined
+ReferenceError: DeleteUserDtoUserDto is not defined
+    at UserRoute.initializeRoutes (C:\backend-iot\backend-iot\src\user\user.route.ts:27:60)
+    at new UserRoute (C:\backend-iot\backend-iot\src\user\user.route.ts:19:10)
+    at Object.<anonymous> (C:\backend-iot\backend-iot\src\server.ts:10:3)
+    at Module._compile (node:internal/modules/cjs/loader:1529:14)
+    at Module.m._compile (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1618:23)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1613:10)
+    at Object.require.extensions.<computed> [as .ts] (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1621:12)
+    at Module.load (node:internal/modules/cjs/loader:1275:32)
+    at Function.Module._load (node:internal/modules/cjs/loader:1096:12)
+    at Function.executeUserEntryPoint [as runMain] (node:internal/modules/run_main:164:12)
+2025-05-14 13:28:17 error: [POST] /api/v1/auth/login >> StatusCode:: 409, Message:: email should not be empty,email must be a string,email must be an email, password should not be empty,password must be a string

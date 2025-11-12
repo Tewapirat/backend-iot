@@ -1,0 +1,63 @@
+2025-05-15 08:49:24 error: [POST] /api/v1/auth/login >> StatusCode:: 404, Message:: this email aaaaa@gmail.com not found
+2025-05-15 08:51:43 error: [POST] /api/v1/auth/login >> StatusCode:: 409, Message:: This email xxxxxxx@gmail.com password is not matching
+2025-05-15 15:54:45 error: [GET] /api/v1/user >> StatusCode:: 404, Message:: Authentication token missing
+2025-05-15 15:59:57 error: [GET] /api/v1/user >> StatusCode:: 404, Message:: Authentication token missing
+2025-05-15 16:00:11 error: [GET] /api/v1/user >> StatusCode:: 401, Message:: Wrong authentication token
+2025-05-15 16:02:10 error: uncaughtException: ⨯ Unable to compile TypeScript:
+[96msrc/user/user.route.ts[0m:[93m27[0m:[93m37[0m - [91merror[0m[90m TS1135: [0mArgument expression expected.
+
+[7m27[0m     this.router.put(`${this.path}`, ,ValidationMiddleware(UpdateUserDto),this.controller.update);
+[7m  [0m [91m                                    ~[0m
+
+TSError: ⨯ Unable to compile TypeScript:
+[96msrc/user/user.route.ts[0m:[93m27[0m:[93m37[0m - [91merror[0m[90m TS1135: [0mArgument expression expected.
+
+[7m27[0m     this.router.put(`${this.path}`, ,ValidationMiddleware(UpdateUserDto),this.controller.update);
+[7m  [0m [91m                                    ~[0m
+
+    at createTSError (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:859:12)
+    at reportTSError (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:863:19)
+    at C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1379:34
+    at Object.compile (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1458:13)
+    at Module.m._compile (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1617:30)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1613:10)
+    at Object.require.extensions.<computed> [as .ts] (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1621:12)
+    at Module.load (node:internal/modules/cjs/loader:1275:32)
+    at Function.Module._load (node:internal/modules/cjs/loader:1096:12)
+    at Module.require (node:internal/modules/cjs/loader:1298:19)
+2025-05-15 16:02:13 error: uncaughtException: A is not defined
+ReferenceError: A is not defined
+    at UserRoute.initializeRoutes (C:\backend-iot\backend-iot\src\user\user.route.ts:27:36)
+    at new UserRoute (C:\backend-iot\backend-iot\src\user\user.route.ts:20:10)
+    at Object.<anonymous> (C:\backend-iot\backend-iot\src\server.ts:11:3)
+    at Module._compile (node:internal/modules/cjs/loader:1529:14)
+    at Module.m._compile (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1618:23)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1613:10)
+    at Object.require.extensions.<computed> [as .ts] (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1621:12)
+    at Module.load (node:internal/modules/cjs/loader:1275:32)
+    at Function.Module._load (node:internal/modules/cjs/loader:1096:12)
+    at Function.executeUserEntryPoint [as runMain] (node:internal/modules/run_main:164:12)
+2025-05-15 16:02:17 error: uncaughtException: ⨯ Unable to compile TypeScript:
+[96msrc/user/user.route.ts[0m:[93m28[0m:[93m39[0m - [91merror[0m[90m TS1135: [0mArgument expression expected.
+
+[7m28[0m     this.router.delete(`${this.path}`,,ValidationMiddleware(DeleteUserDto), this.controller.delete);
+[7m  [0m [91m                                      ~[0m
+
+TSError: ⨯ Unable to compile TypeScript:
+[96msrc/user/user.route.ts[0m:[93m28[0m:[93m39[0m - [91merror[0m[90m TS1135: [0mArgument expression expected.
+
+[7m28[0m     this.router.delete(`${this.path}`,,ValidationMiddleware(DeleteUserDto), this.controller.delete);
+[7m  [0m [91m                                      ~[0m
+
+    at createTSError (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:859:12)
+    at reportTSError (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:863:19)
+    at C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1379:34
+    at Object.compile (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1458:13)
+    at Module.m._compile (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1617:30)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1613:10)
+    at Object.require.extensions.<computed> [as .ts] (C:\backend-iot\backend-iot\node_modules\ts-node\src\index.ts:1621:12)
+    at Module.load (node:internal/modules/cjs/loader:1275:32)
+    at Function.Module._load (node:internal/modules/cjs/loader:1096:12)
+    at Module.require (node:internal/modules/cjs/loader:1298:19)
+2025-05-15 16:10:14 error: [PUT] /api/v1/user >> StatusCode:: 404, Message:: Authentication token missing
+2025-05-15 16:10:26 error: [DELETE] /api/v1/user >> StatusCode:: 404, Message:: Authentication token missing

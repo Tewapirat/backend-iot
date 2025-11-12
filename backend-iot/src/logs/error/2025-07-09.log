@@ -1,0 +1,24 @@
+2025-07-09 09:38:40 error: uncaughtException: connect ECONNREFUSED 127.0.0.1:27017
+MongooseServerSelectionError: connect ECONNREFUSED 127.0.0.1:27017
+    at NativeConnection.Connection.openUri (C:\backend-iot\backend-iot\node_modules\mongoose\lib\connection.js:825:32)
+    at C:\backend-iot\backend-iot\node_modules\mongoose\lib\index.js:414:10
+    at C:\backend-iot\backend-iot\node_modules\mongoose\lib\helpers\promiseOrCallback.js:41:5
+    at new Promise (<anonymous>)
+    at promiseOrCallback (C:\backend-iot\backend-iot\node_modules\mongoose\lib\helpers\promiseOrCallback.js:40:10)
+    at Mongoose._promiseOrCallback (C:\backend-iot\backend-iot\node_modules\mongoose\lib\index.js:1290:10)
+    at Mongoose.connect (C:\backend-iot\backend-iot\node_modules\mongoose\lib\index.js:413:20)
+    at dbConnection (C:\backend-iot\backend-iot\src\common\database\index.ts:18:16)
+    at App.connectToDatabase (C:\backend-iot\backend-iot\src\app.ts:58:23)
+    at new App (C:\backend-iot\backend-iot\src\app.ts:36:10)
+2025-07-09 09:39:27 error: uncaughtException: connect ECONNREFUSED 127.0.0.1:27017
+MongooseServerSelectionError: connect ECONNREFUSED 127.0.0.1:27017
+    at NativeConnection.Connection.openUri (C:\backend-iot\backend-iot\node_modules\mongoose\lib\connection.js:825:32)
+    at C:\backend-iot\backend-iot\node_modules\mongoose\lib\index.js:414:10
+    at C:\backend-iot\backend-iot\node_modules\mongoose\lib\helpers\promiseOrCallback.js:41:5
+    at new Promise (<anonymous>)
+    at promiseOrCallback (C:\backend-iot\backend-iot\node_modules\mongoose\lib\helpers\promiseOrCallback.js:40:10)
+    at Mongoose._promiseOrCallback (C:\backend-iot\backend-iot\node_modules\mongoose\lib\index.js:1290:10)
+    at Mongoose.connect (C:\backend-iot\backend-iot\node_modules\mongoose\lib\index.js:413:20)
+    at dbConnection (C:\backend-iot\backend-iot\src\common\database\index.ts:18:16)
+    at App.connectToDatabase (C:\backend-iot\backend-iot\src\app.ts:58:23)
+    at new App (C:\backend-iot\backend-iot\src\app.ts:36:10)
